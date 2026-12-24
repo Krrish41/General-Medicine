@@ -232,58 +232,7 @@ def generate_svg_schematic(ch_id, title):
             <text x="400" y="362" fill="#94a3b8" font-size="10" text-anchor="middle">No prophylaxis required for: Routine dental anesthetic injection through non-infected tissue, radiographs, or shed deciduous teeth.</text>
         </svg>'''
 
-    else:
-        # Universal clinical algorithm schematic
-        return f'''<svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0f172a; border-radius:12px;">
-            <rect width="800" height="360" fill="#0b1329" rx="12"/>
-            <text x="400" y="36" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">{title.upper()}: CLINICAL DECISION &amp; MANAGEMENT ALGORITHM</text>
-            
-            <!-- Step 1: Presentation -->
-            <rect x="50" y="70" width="200" height="90" fill="#1e293b" stroke="#38bdf8" rx="8"/>
-            <text x="150" y="95" fill="#38bdf8" font-size="11.5" font-weight="700" text-anchor="middle">1. CLINICAL PRESENTATION</text>
-            <text x="150" y="118" fill="#cbd5e1" font-size="10" text-anchor="middle">Bedside Physical Examination</text>
-            <text x="150" y="136" fill="#94a3b8" font-size="9.5" text-anchor="middle">Vital Signs, Symptoms, Signs</text>
-
-            <line x1="250" y1="115" x2="300" y2="115" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrow)"/>
-
-            <!-- Step 2: Workup -->
-            <rect x="300" y="70" width="200" height="90" fill="#1e293b" stroke="#f59e0b" rx="8"/>
-            <text x="400" y="95" fill="#f59e0b" font-size="11.5" font-weight="700" text-anchor="middle">2. DIAGNOSTIC WORKUP</text>
-            <text x="400" y="118" fill="#cbd5e1" font-size="10" text-anchor="middle">Confirmatory Lab Panels</text>
-            <text x="400" y="136" fill="#94a3b8" font-size="9.5" text-anchor="middle">Imaging &amp; Gold Standard Criteria</text>
-
-            <line x1="500" y1="115" x2="550" y2="115" stroke="#f59e0b" stroke-width="2.5"/>
-
-            <!-- Step 3: Stratification -->
-            <rect x="550" y="70" width="200" height="90" fill="#1e293b" stroke="#ef4444" rx="8"/>
-            <text x="650" y="95" fill="#ef4444" font-size="11.5" font-weight="700" text-anchor="middle">3. SEVERITY STAGING</text>
-            <text x="650" y="118" fill="#cbd5e1" font-size="10" text-anchor="middle">Risk Stratification Criteria</text>
-            <text x="650" y="136" fill="#94a3b8" font-size="9.5" text-anchor="middle">Acute vs Chronic / Outpatient vs ICU</text>
-
-            <line x1="650" y1="160" x2="650" y2="210" stroke="#ef4444" stroke-width="2.5"/>
-
-            <!-- Step 4: Resuscitation & Therapeutics -->
-            <rect x="50" y="210" width="700" height="110" fill="#1e293b" stroke="#10b981" rx="8"/>
-            <text x="400" y="238" fill="#34d399" font-size="13" font-weight="700" text-anchor="middle">4. DEFINITIVE PHARMACOTHERAPY &amp; CHAIRSIDE DENTAL MANAGEMENT</text>
-            
-            <g transform="translate(70, 255)">
-                <rect x="0" y="0" width="200" height="48" fill="#0f172a" rx="6"/>
-                <text x="100" y="20" fill="#38bdf8" font-size="10.5" font-weight="700" text-anchor="middle">EMERGENCY ABCs</text>
-                <text x="100" y="38" fill="#94a3b8" font-size="9" text-anchor="middle">IV access, oxygen, vitals stabilization</text>
-            </g>
-
-            <g transform="translate(300, 255)">
-                <rect x="0" y="0" width="200" height="48" fill="#0f172a" rx="6"/>
-                <text x="100" y="20" fill="#a7f3d0" font-size="10.5" font-weight="700" text-anchor="middle">FIRST-LINE MEDICAL DRUGS</text>
-                <text x="100" y="38" fill="#94a3b8" font-size="9" text-anchor="middle">Evidence-based dosage regimens</text>
-            </g>
-
-            <g transform="translate(530, 255)">
-                <rect x="0" y="0" width="200" height="48" fill="#0f172a" rx="6"/>
-                <text x="100" y="20" fill="#fde68a" font-size="10.5" font-weight="700" text-anchor="middle">DENTAL CONSIDERATIONS</text>
-                <text x="100" y="38" fill="#94a3b8" font-size="9" text-anchor="middle">Bleeding cutoffs &amp; precautions</text>
-            </g>
-        </svg>'''
+    return None  # no hand-drawn diagram: the build draws an answer map from the topic's key points
 
 
 LAYMAN_ANALOGIES = {

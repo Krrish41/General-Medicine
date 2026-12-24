@@ -197,7 +197,7 @@ Decades of recurrent low-grade inflammation cause progressive valvular fibrosis:
             "Diagnostic Standard: Modified Duke Criteria requires 2 Major, or 1 Major + 3 Minor, or 5 Minor Criteria (Major: Typical blood culture positive from 2 separate venipunctures + Positive 2D-Echocardiogram showing oscillating intracardiac vegetation/abscess/dehiscence).",
             "Peripheral Immune-Vascular Signs: Osler's Nodes (painful, tender erythematous nodules on finger pulps), Janeway Lesions (painless hemorrhagic macules on palms/soles), Roth's Spots (retinal hemorrhages with pale fibrin centers), Splinter Hemorrhages.",
             "AHA 2021 Dental Prophylaxis Guidelines: Mandatory ONLY in highest-risk cardiac conditions (prosthetic heart valves, prior history of IE, unrepaired cyanotic congenital heart disease, or repaired CHD with residual defects) undergoing procedures involving manipulation of gingival tissue or periapical region of teeth.",
-            "Prophylactic Regimen: Amoxicillin 2.0 g orally 30 to 60 minutes before the procedure (in penicillin allergy: Clindamycin 600 mg, Azithromycin 500 mg, or Cephalexin 2.0 g)."
+            "Prophylactic Regimen: Amoxicillin 2.0 g orally 30 to 60 minutes before the procedure (in penicillin allergy: Cephalexin 2.0 g, Azithromycin or Clarithromycin 500 mg, or Doxycycline 100 mg; Clindamycin is no longer recommended)."
         ],
         "clinical_pearl": "Janeway lesions are PAINLESS, erythematous macules on the palms and soles caused by septic emboli. In contrast, Osler's nodes are EXQUISITELY PAINFUL, tender, violaceous subcutaneous nodules on the pulps of fingers and toes caused by immune complex deposition (type III hypersensitivity). Remember: 'O' for Osler = 'O' for Ouch (Painful)! 'J' for Janeway = Just painless emboli.",
         "sections": [
@@ -334,8 +334,11 @@ All dental procedures that involve:
 | :--- | :--- | :--- | :--- |
 | **Standard Oral Regimen** | **Amoxicillin** | **2.0 g orally** | 50 mg/kg orally |
 | **Unable to take Oral Meds** | **Ampicillin** OR **Cefazolin / Ceftriaxone** | 2.0 g IM/IV<br>1.0 g IM/IV | 50 mg/kg IM/IV<br>50 mg/kg IM/IV |
-| **Allergic to Penicillin (Oral)** | **Clindamycin**<br>OR **Azithromycin / Clarithromycin**<br>OR **Cephalexin** | **600 mg orally**<br>**500 mg orally**<br>2.0 g orally | 20 mg/kg orally<br>15 mg/kg orally<br>50 mg/kg orally |
-| **Allergic to Penicillin (IV)** | **Clindamycin** OR **Cefazolin** | 600 mg IV<br>1.0 g IM/IV | 20 mg/kg IV<br>50 mg/kg IM/IV |"""
+| **Allergic to Penicillin (Oral)** | **Cephalexin**<br>OR **Azithromycin / Clarithromycin**<br>OR **Doxycycline** | **2.0 g orally**<br>**500 mg orally**<br>100 mg orally | 50 mg/kg orally<br>15 mg/kg orally<br>2.2 mg/kg orally if under 45 kg, 100 mg if over |
+| **Allergic to Penicillin (IV)** | **Cefazolin OR Ceftriaxone** | 1.0 g IM/IV | 50 mg/kg IM/IV |
+
+* **Clindamycin is no longer recommended** (AHA 2021), because of severe *Clostridioides difficile* infection.
+* **Do not give a cephalosporin** if penicillin has caused anaphylaxis, angioedema or urticaria."""
             }
         ],
         "comparisons": [

@@ -572,7 +572,7 @@ Focuses on reversing immediate life threats without overwhelming metabolic reser
 4. **Correct Electrolyte Imbalances**: All severely malnourished children have excess total body sodium with severe intracellular **Potassium and Magnesium depletion**. Supplements added to feeds (Potassium 3–4 mmol/kg/day, Magnesium 0.4–0.6 mmol/kg/day).
 5. **Treat / Prevent Infections**: Routine broad-spectrum antibiotics even in the absence of fever: Oral Amoxicillin (15 mg/kg 8-hourly) for 5 days or IV Ampicillin + Gentamicin if lethargic.
 6. **Correct Micronutrient Deficiencies**: High-dose **Vitamin A** on Day 1, Day 2, and Day 14. Daily Folic Acid (5 mg Day 1, then 1 mg/day), Zinc (2 mg/kg/day), Copper. **Do NOT give Iron in Phase 1** (free iron promotes bacterial sepsis and oxidative cellular death).
-7. **Initiate Starter Feeds (F-75 Milk)**: Low-protein, low-energy formula (75 kcal/100 mL, 0.9 g protein/100 mL) administered at 100 mL/kg/day in 8 to 12 feeds.
+7. **Initiate Starter Feeds (F-75 Milk)**: Low-protein, low-energy formula (75 kcal/100 mL, 0.9 g protein/100 mL) administered at 130 mL/kg/day (100 mL/kg/day if there is severe oedema) in 8 to 12 feeds.
 
 ### Phase 2: Transition (Days 8 to 14)
 * Switch from F-75 to **F-100 Formula** (100 kcal/100 mL, 2.9 g protein/100 mL).
