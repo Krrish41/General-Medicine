@@ -2,6 +2,14 @@
 
 *Comprehensive Clinical Internal Medicine Study Guide for BDS (3rd Year) & MBBS Examinations based on Davidson, Harrison & Clinical Lecture Blueprints*
 
+**[Star BDS Clinical Vault on GitHub](https://github.com/Krrish41/bds-vault)** if these notes help you.
+
+**Books behind these notes**
+
+- Davidson's Principles and Practice of Medicine
+- Harrison's Principles of Internal Medicine
+- Chugh, Clinical Medicine
+
 ## Curriculum Table of Contents
 1. [Acute Viral Hepatitis & Chronic Viral Hepatitis](#chap1_viral_hepatitis) - *Gastroenterology & Hepatology*
 2. [Acute Liver Failure & Hepatic Encephalopathy](#chap2_acute_liver_failure) - *Gastroenterology & Hepatology*
@@ -637,7 +645,7 @@ Focuses on reversing immediate life threats without overwhelming metabolic reser
 4. **Correct Electrolyte Imbalances**: All severely malnourished children have excess total body sodium with severe intracellular **Potassium and Magnesium depletion**. Supplements added to feeds (Potassium 3–4 mmol/kg/day, Magnesium 0.4–0.6 mmol/kg/day).
 5. **Treat / Prevent Infections**: Routine broad-spectrum antibiotics even in the absence of fever: Oral Amoxicillin (15 mg/kg 8-hourly) for 5 days or IV Ampicillin + Gentamicin if lethargic.
 6. **Correct Micronutrient Deficiencies**: High-dose **Vitamin A** on Day 1, Day 2, and Day 14. Daily Folic Acid (5 mg Day 1, then 1 mg/day), Zinc (2 mg/kg/day), Copper. **Do NOT give Iron in Phase 1** (free iron promotes bacterial sepsis and oxidative cellular death).
-7. **Initiate Starter Feeds (F-75 Milk)**: Low-protein, low-energy formula (75 kcal/100 mL, 0.9 g protein/100 mL) administered at 100 mL/kg/day in 8 to 12 feeds.
+7. **Initiate Starter Feeds (F-75 Milk)**: Low-protein, low-energy formula (75 kcal/100 mL, 0.9 g protein/100 mL) administered at 130 mL/kg/day (100 mL/kg/day if there is severe oedema) in 8 to 12 feeds.
 
 ### Phase 2: Transition (Days 8 to 14)
 * Switch from F-75 to **F-100 Formula** (100 kcal/100 mL, 2.9 g protein/100 mL).
@@ -1042,7 +1050,7 @@ Decades of recurrent low-grade inflammation cause progressive valvular fibrosis:
 - Diagnostic Standard: Modified Duke Criteria requires 2 Major, or 1 Major + 3 Minor, or 5 Minor Criteria (Major: Typical blood culture positive from 2 separate venipunctures + Positive 2D-Echocardiogram showing oscillating intracardiac vegetation/abscess/dehiscence).
 - Peripheral Immune-Vascular Signs: Osler's Nodes (painful, tender erythematous nodules on finger pulps), Janeway Lesions (painless hemorrhagic macules on palms/soles), Roth's Spots (retinal hemorrhages with pale fibrin centers), Splinter Hemorrhages.
 - AHA 2021 Dental Prophylaxis Guidelines: Mandatory ONLY in highest-risk cardiac conditions (prosthetic heart valves, prior history of IE, unrepaired cyanotic congenital heart disease, or repaired CHD with residual defects) undergoing procedures involving manipulation of gingival tissue or periapical region of teeth.
-- Prophylactic Regimen: Amoxicillin 2.0 g orally 30 to 60 minutes before the procedure (in penicillin allergy: Clindamycin 600 mg, Azithromycin 500 mg, or Cephalexin 2.0 g).
+- Prophylactic Regimen: Amoxicillin 2.0 g orally 30 to 60 minutes before the procedure (in penicillin allergy: Cephalexin 2.0 g, Azithromycin or Clarithromycin 500 mg, or Doxycycline 100 mg; Clindamycin is no longer recommended).
 
 > [!TIP]
 > **Clinical Pearl:** Janeway lesions are PAINLESS, erythematous macules on the palms and soles caused by septic emboli. In contrast, Osler's nodes are EXQUISITELY PAINFUL, tender, violaceous subcutaneous nodules on the pulps of fingers and toes caused by immune complex deposition (type III hypersensitivity). Remember: 'O' for Osler = 'O' for Ouch (Painful)! 'J' for Janeway = Just painless emboli.
@@ -1191,8 +1199,11 @@ All dental procedures that involve:
 | :--- | :--- | :--- | :--- |
 | **Standard Oral Regimen** | **Amoxicillin** | **2.0 g orally** | 50 mg/kg orally |
 | **Unable to take Oral Meds** | **Ampicillin** OR **Cefazolin / Ceftriaxone** | 2.0 g IM/IV<br>1.0 g IM/IV | 50 mg/kg IM/IV<br>50 mg/kg IM/IV |
-| **Allergic to Penicillin (Oral)** | **Clindamycin**<br>OR **Azithromycin / Clarithromycin**<br>OR **Cephalexin** | **600 mg orally**<br>**500 mg orally**<br>2.0 g orally | 20 mg/kg orally<br>15 mg/kg orally<br>50 mg/kg orally |
-| **Allergic to Penicillin (IV)** | **Clindamycin** OR **Cefazolin** | 600 mg IV<br>1.0 g IM/IV | 20 mg/kg IV<br>50 mg/kg IM/IV |
+| **Allergic to Penicillin (Oral)** | **Cephalexin**<br>OR **Azithromycin / Clarithromycin**<br>OR **Doxycycline** | **2.0 g orally**<br>**500 mg orally**<br>100 mg orally | 50 mg/kg orally<br>15 mg/kg orally<br>2.2 mg/kg orally if under 45 kg, 100 mg if over |
+| **Allergic to Penicillin (IV)** | **Cefazolin OR Ceftriaxone** | 1.0 g IM/IV | 50 mg/kg IM/IV |
+
+* **Clindamycin is no longer recommended** (AHA 2021), because of severe *Clostridioides difficile* infection.
+* **Do not give a cephalosporin** if penicillin has caused anaphylaxis, angioedema or urticaria.
 
 
 ### Structured Differential Diagnosis & Comparisons

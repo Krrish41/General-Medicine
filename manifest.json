@@ -1,7 +1,7 @@
 {
-  "name": "Medicine Pro — University Exam Monograph | BDS Clinical Vault",
+  "name": "General Medicine Pro | BDS Clinical Vault",
   "short_name": "Medicine Pro",
-  "description": "Paper II: General Medicine University Exam Preparation Suite & Clinical Monograph",
+  "description": "Internal medicine diagnostics: modified Duke criteria for IE, Jones criteria, viral hepatitis, diabetic ketoacidosis, and chairside pharmacotherapy.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
