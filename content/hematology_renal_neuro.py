@@ -346,7 +346,7 @@ UREMIC STOMATITIS
 
 ```
 Left Motor Cortex                         Right Motor Cortex
-       │        \                               /       │
+       │        \\                               /       │
        │         \                             /        │
        │          ──────┐               ┌──────         │
        ▼                ▼               ▼               ▼
@@ -604,7 +604,7 @@ VASCULITIS & THROMBOSIS OF CEREBRAL VESSELS     OBSTRUCTION OF CSF OUTFLOW AT AR
 | **Neurogenic** | **Low or Normal** | **Low** | **Very Low** | Variable | Warm and dry below spinal cord lesion; **Bradycardia** |
 
 * **Pathophysiological Cascade of Cellular Shock**:
-  Hypoperfusion ──► Cellular Hypoxia ──► Halts Mitochondrial Oxidative Phosphorylation ──► Switch to Anaerobic Glycolysis ──► Massive **Lactate accumulation** + ATP depletion ──► Failure of $Na^+/K^+$ ATPase pumps ──► Cellular edema, lysosomal rupture, and cell necrosis."""
+  Hypoperfusion ──► Cellular Hypoxia ──► Halts Mitochondrial Oxidative Phosphorylation ──► Switch to Anaerobic Glycolysis ──► Massive **Lactate accumulation** + ATP depletion ──► Failure of Na⁺/K⁺ ATPase pumps ──► Cellular edema, lysosomal rupture, and cell necrosis."""
             },
             {
                 "title": "2. Clinical Stages of Shock",

@@ -466,7 +466,7 @@ COMPLETE CORONARY OCCLUSION ──► Transmural Ischemia (ST-Elevation MI)
 2. **P2Y12 Receptor Inhibitor (Dual Antiplatelet Therapy - DAPT)**: **Ticagrelor 180 mg loading dose** (or Prasugrel 60 mg, or Clopidogrel 600 mg).
 3. **Nitrates**: **Sublingual Nitroglycerin (0.4 mg)** every 5 minutes (up to 3 doses) for ischemic pain. *Contraindications: Systolic BP < 90 mmHg, suspected Right Ventricular MI, or recent use of Phosphodiesterase-5 inhibitors (Sildenafil within 24h)*.
 4. **Analgesia**: **IV Morphine Sulfate (2 to 4 mg IV)** with antiemetic (Metoclopramide 10 mg) for intractable chest pain and anxiety.
-5. **Oxygen**: Supplemental $O_2$ indicated **ONLY if oxygen saturation ($SpO_2$) < 90%** (hyperoxia causes reactive coronary vasoconstriction and free radical generation!).
+5. **Oxygen**: Supplemental O₂ indicated **ONLY if oxygen saturation (SpO₂) < 90%** (hyperoxia causes reactive coronary vasoconstriction and free radical generation!).
 6. **Beta-Blockers**: Oral Metoprolol (25–50 mg) started within 24 hours if hemodynamically stable.
 7. **High-Intensity Statin**: **Atorvastatin 80 mg orally OD** immediately.
 

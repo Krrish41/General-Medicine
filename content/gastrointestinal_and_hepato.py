@@ -280,7 +280,7 @@ Increased Intracranial Pressure (ICP) ──► Brainstem Herniation (Leading ca
    * Dose: 30–60 mL orally or via NG tube every 2–4 hours initially, titrated to achieve **2 to 3 soft bowel movements per day**.
    * Mechanisms of Action:
      * *Osmotic Laxative*: Flushes nitrogenous waste and bacteria out of the colon.
-     * *Colonic Acidification*: Gut colonic bacteria ferment lactulose into lactic and acetic acids, dropping colonic pH below 5.0. This converts diffusible ammonia ($NH_3$) into non-absorbable ammonium ions ($NH_4^+$), trapping them in the stool (**ion trapping**).
+     * *Colonic Acidification*: Gut colonic bacteria ferment lactulose into lactic and acetic acids, dropping colonic pH below 5.0. This converts diffusible ammonia (NH₃) into non-absorbable ammonium ions (NH₄⁺), trapping them in the stool (**ion trapping**).
      * *Inhibition of Urease-producing Bacteria*.
 2. **Gut-Targeted Non-absorbable Antibiotics**:
    * **Rifaximin**: 550 mg orally twice daily. Minimally absorbed (<0.4%) rifamycin derivative that eradicates ammoniagenic gut bacteria with minimal systemic toxicity.
@@ -676,19 +676,19 @@ LUMINAL     COMPRESSION                                 (Transfer)    (Transit)
                 "content": """PUD is a chronic excoriation of the gastroduodenal mucosa extending through the muscularis mucosae into deeper layers, caused by an imbalance between aggressive luminal factors and defensive mucosal barriers.
 
 ### Aggressive vs Defensive Factors (Shay's Balance Concept)
-* **Aggressive Forces**: Gastric acid ($HCl$), Pepsin, *Helicobacter pylori* infection, NSAIDs, cigarette smoking, alcohol, bile reflux, ischemia.
-* **Defensive Forces**: Mucus-bicarbonate gel layer (secreted by surface foveolar cells), mucosal blood flow (clears back-diffused acid), apical epithelial tight junctions, epithelial restitution, endogenous prostaglandins ($PGE_2$ and $PGI_2$).
+* **Aggressive Forces**: Gastric acid (HCl), Pepsin, *Helicobacter pylori* infection, NSAIDs, cigarette smoking, alcohol, bile reflux, ischemia.
+* **Defensive Forces**: Mucus-bicarbonate gel layer (secreted by surface foveolar cells), mucosal blood flow (clears back-diffused acid), apical epithelial tight junctions, epithelial restitution, endogenous prostaglandins (PGE₂ and PGI₂).
 
 ### Role of Helicobacter pylori
 * Gram-negative, microaerophilic, flagellated spiral bacillus colonizing gastric antrum.
 * **Virulence Factors**:
-  * **Urease Enzyme**: Converts urea into ammonia ($NH_3$) and $CO_2$, creating a protective alkaline micro-cloud buffering against gastric acid.
+  * **Urease Enzyme**: Converts urea into ammonia (NH₃) and CO₂, creating a protective alkaline micro-cloud buffering against gastric acid.
   * **VacA (Vacuolating cytotoxin A)**: Induces epithelial vacuolation and apoptosis.
   * **CagA (Cytotoxin-associated gene A)**: Injected via Type IV secretion system into host epithelial cells, disrupting cytoskeleton and inducing IL-8 cytokine release, driving intense neutrophil recruitment.
   * Antral-predominant gastritis inhibits somatostatin secretion from D-cells ──► uninhibited Gastrin release from G-cells ──► hyperchlorhydria ──► duodenal gastric metaplasia ──► **Duodenal Ulceration**.
 
 ### Role of NSAIDs
-* Systemic inhibition of Cyclooxygenase-1 (**COX-1**) blocks protective mucosal prostaglandin ($PGE_2$) synthesis, decreasing bicarbonate and mucus secretion and reducing mucosal microvascular blood flow."""
+* Systemic inhibition of Cyclooxygenase-1 (**COX-1**) blocks protective mucosal prostaglandin (PGE₂) synthesis, decreasing bicarbonate and mucus secretion and reducing mucosal microvascular blood flow."""
             },
             {
                 "title": "3. Clinical Presentation: Gastric vs Duodenal Ulcers",
@@ -710,7 +710,7 @@ LUMINAL     COMPRESSION                                 (Transfer)    (Transit)
    * **Mandatory rule**: Always take at least 6–8 radial mucosal biopsies from the margins of every **gastric ulcer** to exclude adenocarcinoma.
 2. **Helicobacter pylori Diagnostics**:
    * *Invasive (Endoscopic)*: Rapid Urease Test (RUT / CLO test: turns pink within 1 hour), histology (Warthin-Starry silver stain), culture.
-   * *Non-Invasive*: $^{13}C$ or $^{14}C$ **Urea Breath Test (UBT)** (gold standard for confirming post-treatment eradication), Stool Antigen Test (HpSA), serology.
+   * *Non-Invasive*: ¹³C or ¹⁴C **Urea Breath Test (UBT)** (gold standard for confirming post-treatment eradication), Stool Antigen Test (HpSA), serology.
 
 ### Forrest Classification of Upper GI Bleeding
 * **Forrest Ia**: Spurting arterial hemorrhage (Rebleed risk: 90%; Immediate endoscopic therapy).

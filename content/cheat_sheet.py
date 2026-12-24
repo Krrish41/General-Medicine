@@ -53,20 +53,20 @@ CHAPTERS = [
   2. Evidence of endocardial involvement on echocardiography (oscillating intracardiac mass/vegetation on valve or supporting structures, abscess, or new partial dehiscence of prosthetic valve) or new valvular regurgitation.
 * **Minor Criteria:**
   1. Predisposition: Predisposing heart condition (prosthetic valve, prior IE) or IV drug abuse.
-  2. Fever: Temperature $\\ge 38.0^\\circ\\text{C}$ ($100.4^\\circ\\text{F}$).
+  2. Fever: Temperature ≥ 38.0°C (100.4°F).
   3. Vascular phenomena: Major arterial emboli, septic pulmonary infarcts, mycotic aneurysms, intracranial hemorrhage, conjunctival hemorrhages, **Janeway lesions** (nontender macular hemorrhagic lesions on palms/soles).
   4. Immunologic phenomena: Glomerulonephritis, **Osler nodes** (tender subcutaneous nodules on finger pads), **Roth spots** (oval retinal hemorrhages with pale centers), positive Rheumatoid Factor.
   5. Microbiologic evidence: Positive blood culture not meeting major criteria.
 
 ### Revised Jones Criteria for Acute Rheumatic Fever (ARF)
-* **Diagnosis:** 2 Major criteria OR 1 Major + 2 Minor criteria + Evidence of antecedent Group A Streptococcal (GAS) infection (elevated/rising ASO titer $\\ge 200\\text{ Todd units}$ or positive throat culture).
+* **Diagnosis:** 2 Major criteria OR 1 Major + 2 Minor criteria + Evidence of antecedent Group A Streptococcal (GAS) infection (elevated/rising ASO titer ≥ 200 Todd units or positive throat culture).
 * **Major Criteria (JONES):**
   * **J**oints: Migratory polyarthritis (flitting inflammation of large joints: knees, ankles, elbows, wrists).
   * **O** (Heart): Carditis and Valvulitis (pancarditis, mitral regurgitation murmur [Carey Coombs murmur]).
   * **N**odules: Subcutaneous nodules (firm, painless over bony prominences/tendons).
   * **E**rythema marginatum: Non-pruritic, serpiginous, macular rash with clear center on trunk and limbs (spares face).
   * **S**ydenham chorea: Rapid, involuntary purposeless movements of face, hands, and feet (St. Vitus' dance).
-* **Minor Criteria:** Arthralgia, Fever ($\\ge 38.5^\\circ\\text{C}$), Elevated ESR ($\\ge 60\\text{ mm/hr}$) or CRP ($\\ge 3.0\\text{ mg/dL}$), Prolonged PR interval on ECG (unless carditis is scored as a major criterion).
+* **Minor Criteria:** Arthralgia, Fever (≥ 38.5°C), Elevated ESR (≥ 60 mm/hr) or CRP (≥ 3.0 mg/dL), Prolonged PR interval on ECG (unless carditis is scored as a major criterion).
 
 ### NYHA Functional Classification of Heart Failure
 * **Class I:** Cardiac disease without limitation of physical activity. Ordinary activity does not cause undue fatigue, palpitations, or dyspnea.
@@ -80,19 +80,19 @@ CHAPTERS = [
 * *Mnemonic:* **P**our **A**nother **B**eer **A**t **E**leven (**P**T/INR, **A**scites, **B**ilirubin, **A**lbumin, **E**ncephalopathy).
 | Parameter | 1 Point | 2 Points | 3 Points |
 | :--- | :--- | :--- | :--- |
-| **Total Bilirubin (mg/dL)** | $< 2.0$ | $2.0 - 3.0$ | $> 3.0$ |
-| **Serum Albumin (g/dL)** | $> 3.5$ | $2.8 - 3.5$ | $< 2.8$ |
-| **PT prolongation (sec) / INR** | $< 4.0\\text{ sec}$ / $< 1.7$ | $4.0 - 6.0\\text{ sec}$ / $1.7 - 2.3$ | $> 6.0\\text{ sec}$ / $> 2.3$ |
+| **Total Bilirubin (mg/dL)** | < 2.0 | 2.0 - 3.0 | > 3.0 |
+| **Serum Albumin (g/dL)** | > 3.5 | 2.8 - 3.5 | < 2.8 |
+| **PT prolongation (sec) / INR** | < 4.0 sec / < 1.7 | 4.0 - 6.0 sec / 1.7 - 2.3 | > 6.0 sec / > 2.3 |
 | **Ascites** | None | Mild / Controlled on diuretics | Moderate to Severe / Refractory |
 | **Hepatic Encephalopathy** | None | Grade 1 - 2 (mild lethargy/confusion) | Grade 3 - 4 (stupor / deep coma) |
 
 * **Child-Pugh Grades & Surgical Mortality:**
-  * **Class A (5-6 points):** Well-compensated disease. 1-year survival 100%, perioperative mortality $< 10\\%$.
-  * **Class B (7-9 points):** Significant functional compromise. 1-year survival 80%, perioperative mortality $\\sim 30\\%$.
-  * **Class C (10-15 points):** Decompensated liver disease. 1-year survival 45%, perioperative mortality $> 75-80\\%$ (elective oral surgery contraindicated).
+  * **Class A (5-6 points):** Well-compensated disease. 1-year survival 100%, perioperative mortality < 10%.
+  * **Class B (7-9 points):** Significant functional compromise. 1-year survival 80%, perioperative mortality ~30%.
+  * **Class C (10-15 points):** Decompensated liver disease. 1-year survival 45%, perioperative mortality > 75-80% (elective oral surgery contraindicated).
 
 ### Model for End-Stage Liver Disease (MELD Score)
-* Formula: $\\text{MELD} = 3.78 \\times \\ln(\\text{Bilirubin}) + 11.2 \\times \\ln(\\text{INR}) + 9.57 \\times \\ln(\\text{Creatinine}) + 6.43$. Scores range from 6 to 40; used globally for liver transplant prioritization.
+* Formula: MELD = 3.78 × ln(Bilirubin) + 11.2 × ln(INR) + 9.57 × ln(Creatinine) + 6.43. Scores range from 6 to 40; used globally for liver transplant prioritization.
 
 ### Hepatitis B Serological Interpretation Matrix
 | Clinical State | HBsAg | Anti-HBs | Anti-HBc IgM | Anti-HBc IgG | HBeAg | Anti-HBe | Clinical Interpretation |
@@ -109,12 +109,12 @@ CHAPTERS = [
                 "content": """### Comparative Matrix: Acute vs. Chronic Leukemias
 | Feature | Acute Myeloid (AML) | Acute Lymphoblastic (ALL) | Chronic Myeloid (CML) | Chronic Lymphocytic (CLL) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Peak Age** | Adults ($> 60\\text{ yrs}$) | Children ($2-5\\text{ yrs}$) | Adults ($40-60\\text{ yrs}$) | Elderly ($> 65\\text{ yrs}$) |
-| **Dominant Cells** | Myeloblasts ($\\ge 20\\%$) | Lymphoblasts ($\\ge 20\\%$) | Full granulocytic spectrum | Small, mature lymphocytes |
+| **Peak Age** | Adults (> 60 yrs) | Children (2-5 yrs) | Adults (40-60 yrs) | Elderly (> 65 yrs) |
+| **Dominant Cells** | Myeloblasts (≥ 20%) | Lymphoblasts (≥ 20%) | Full granulocytic spectrum | Small, mature lymphocytes |
 | **Cytochemical Stains** | **Myeloperoxidase (MPO) (+)**, Sudan Black B (+) | **PAS (+)**, TdT (+), CALLA (CD10) (+) | Low Leukocyte Alkaline Phosphatase (LAP score) | Co-express CD5 and CD23 B-cell markers |
-| **Pathognomonic Finding** | **Auer rods** (crystalline rods) | Starry sky in Burkitt; Mediastinal mass | **Philadelphia Chromosome $t(9;22)$ BCR-ABL1** | **Smudge / Basket cells** on smear |
+| **Pathognomonic Finding** | **Auer rods** (crystalline rods) | Starry sky in Burkitt; Mediastinal mass | **Philadelphia Chromosome t(9;22) BCR-ABL1** | **Smudge / Basket cells** on smear |
 | **Key Clinical Sign** | **Gingival hypertrophy** (M4/M5), DIC (M3) | Bone pain, hepatosplenomegaly | **Massive Splenomegaly** (crosses midline) | Generalized painless lymphadenopathy |
-| **Targeted Therapy** | $7+3$ Regimen (Cytarabine + Daunorubicin); ATRA in M3 | Multi-agent protocol (Vincristine + Prednisone) | **Imatinib (Gleevec)** (Tyrosine kinase inhibitor) | Ibrutinib (BTK inhibitor), Venetoclax |
+| **Targeted Therapy** | 7+3 Regimen (Cytarabine + Daunorubicin); ATRA in M3 | Multi-agent protocol (Vincristine + Prednisone) | **Imatinib (Gleevec)** (Tyrosine kinase inhibitor) | Ibrutinib (BTK inhibitor), Venetoclax |
 
 ### Hemostasis Pathways & Diagnostic Coagulation Profiles
 * **Prothrombin Time (PT / INR):** Evaluates **Extrinsic** (Factor VII) and **Common** (Factors X, V, II, I) pathways. Monitored for **Warfarin** therapy.
@@ -127,41 +127,41 @@ CHAPTERS = [
 | :--- | :--- | :--- | :--- |
 | **Warfarin** | Vitamin K antagonist (Factors II, VII, IX, X) | **4-Factor PCC (Kcentra)** + **Vitamin K1 (Phytonadione)** | 4F-PCC: 25-50 U/kg IV immediate reversal; Vitamin K1: 5-10 mg slow IV |
 | **Unfractionated Heparin** | Activates Antithrombin III | **Protamine Sulfate** | 1 mg per 100 units of Heparin (max single dose 50 mg) |
-| **Enoxaparin (LMWH)** | Inhibits Factor Xa > IIa | **Protamine Sulfate** (Partial $\\sim 60\\%$) | 1 mg per 1 mg Enoxaparin if given within 8 hours |
+| **Enoxaparin (LMWH)** | Inhibits Factor Xa > IIa | **Protamine Sulfate** (Partial ~60%) | 1 mg per 1 mg Enoxaparin if given within 8 hours |
 | **Dabigatran (Pradaxa)** | Direct Thrombin (Factor IIa) Inhibitor | **Idarucizumab (Praxbind)** | 5 g IV (two consecutive 2.5 g infusions) |
 | **Rivaroxaban / Apixaban** | Direct Factor Xa Inhibitors | **Andexanet alfa (Andexxa)** | Low or high dose IV bolus followed by 2-hour infusion |"""
             },
             {
                 "title": "4. Endocrine & Metabolic Cutoffs",
                 "content": """### ADA Diagnostic Criteria for Diabetes Mellitus (2024 Standards)
-* **Fasting Plasma Glucose (FPG):** $\\ge 126\\text{ mg/dL}$ ($7.0\\text{ mmol/L}$) after an 8-hour fast.
-* **2-Hour Post-Load Plasma Glucose:** $\\ge 200\\text{ mg/dL}$ ($11.1\\text{ mmol/L}$) during standard 75g OGTT.
-* **Glycated Hemoglobin ($HbA_{1c}$):** $\\ge 6.5\\%$ ($48\\text{ mmol/mol}$) standardized by NGSP/DCCT assay.
-* **Random Plasma Glucose:** $\\ge 200\\text{ mg/dL}$ ($11.1\\text{ mmol/L}$) with classic symptoms of hyperglycemia (polyuria, polydipsia, weight loss).
+* **Fasting Plasma Glucose (FPG):** ≥ 126 mg/dL (7.0 mmol/L) after an 8-hour fast.
+* **2-Hour Post-Load Plasma Glucose:** ≥ 200 mg/dL (11.1 mmol/L) during standard 75g OGTT.
+* **Glycated Hemoglobin (HbA1c):** ≥ 6.5% (48 mmol/mol) standardized by NGSP/DCCT assay.
+* **Random Plasma Glucose:** ≥ 200 mg/dL (11.1 mmol/L) with classic symptoms of hyperglycemia (polyuria, polydipsia, weight loss).
 
 ### Emergency Differential: Diabetic Ketoacidosis (DKA) vs. Hyperosmolar Hyperglycemic State (HHS)
 | Feature | Diabetic Ketoacidosis (DKA) | Hyperosmolar Hyperglycemic State (HHS) |
 | :--- | :--- | :--- |
 | **Patient Population** | Type 1 Diabetes Mellitus (younger, lean) | Type 2 Diabetes Mellitus (elderly, infirm) |
-| **Onset Speed** | Rapid ($< 24\\text{ hours}$) | Insidious over days to weeks |
-| **Plasma Glucose** | $250 - 600\\text{ mg/dL}$ ($13.9 - 33.3\\text{ mmol/L}$) | Markedly elevated: $> 600\\text{ mg/dL}$ ($> 33.3\\text{ mmol/L}$) |
-| **Arterial pH** | **Acidic: $< 7.30$** (Severe: $< 7.00$) | Normal to mildly acidic: $> 7.30$ |
-| **Serum Bicarbonate ($HCO_3^-$)**| **Low: $< 18\\text{ mEq/L}$** (Severe: $< 10\\text{ mEq/L}$) | Normal: $> 18\\text{ mEq/L}$ |
-| **Serum Anion Gap** | **High ($> 12\\text{ mEq/L}$)** | Normal to mildly elevated ($< 12\\text{ mEq/L}$) |
+| **Onset Speed** | Rapid (< 24 hours) | Insidious over days to weeks |
+| **Plasma Glucose** | 250 - 600 mg/dL (13.9 - 33.3 mmol/L) | Markedly elevated: > 600 mg/dL (> 33.3 mmol/L) |
+| **Arterial pH** | **Acidic: < 7.30** (Severe: < 7.00) | Normal to mildly acidic: > 7.30 |
+| **Serum Bicarbonate (HCO₃⁻)**| **Low: < 18 mEq/L** (Severe: < 10 mEq/L) | Normal: > 18 mEq/L |
+| **Serum Anion Gap** | **High (> 12 mEq/L)** | Normal to mildly elevated (< 12 mEq/L) |
 | **Serum / Urine Ketones**| **Strongly Positive (+++)** (Beta-hydroxybutyrate) | Absent or trace |
-| **Serum Osmolality** | Variable ($< 320\\text{ mOsm/kg}$) | **Markedly elevated: $> 320\\text{ mOsm/kg}$** |
+| **Serum Osmolality** | Variable (< 320 mOsm/kg) | **Markedly elevated: > 320 mOsm/kg** |
 | **Clinical Presentation** | **Kussmaul breathing**, acetone breath, abdominal pain | Profound dehydration, stupor, coma, focal deficits |
-| **Fluid Deficit** | $\\sim 5-7\\text{ Liters}$ (100 mL/kg) | **Severe: $\\sim 8-12\\text{ Liters}$ (100-200 mL/kg)** |
+| **Fluid Deficit** | ~5-7 Liters (100 mL/kg) | **Severe: ~8-12 Liters (100-200 mL/kg)** |
 
 ### Thyroid Emergency Protocol: Thyroid Storm vs. Myxedema Coma
 * **Thyroid Storm (Thyrotoxic Crisis):**
-  1. **Propylthiouracil (PTU):** $500-1000\\text{ mg}$ loading orally/NG tube, then $250\\text{ mg}$ every 4 hours (blocks hormone synthesis and peripheral $T_4 \\to T_3$ conversion).
+  1. **Propylthiouracil (PTU):** 500-1000 mg loading orally/NG tube, then 250 mg every 4 hours (blocks hormone synthesis and peripheral T₄ → T₃ conversion).
   2. **Lugol's Iodine / SSKI:** Give **1 hour AFTER PTU** (prevents iodine from serving as new hormone substrate).
-  3. **Beta-Blocker:** Propranolol $60-80\\text{ mg}$ orally q4h or $1-2\\text{ mg}$ slow IV q15m (titrate HR $< 90\\text{ bpm}$).
-  4. **Hydrocortisone:** $100\\text{ mg}$ IV every 8 hours.
+  3. **Beta-Blocker:** Propranolol 60-80 mg orally q4h or 1-2 mg slow IV q15m (titrate HR < 90 bpm).
+  4. **Hydrocortisone:** 100 mg IV every 8 hours.
 * **Myxedema Coma:**
-  1. **IV Hydrocortisone:** $100\\text{ mg}$ IV immediately (MUST precede levothyroxine to prevent acute adrenal crisis).
-  2. **IV Levothyroxine ($T_4$):** $200-400\\text{ mcg}$ IV loading over 30 mins, then $50-100\\text{ mcg}$ IV daily.
+  1. **IV Hydrocortisone:** 100 mg IV immediately (MUST precede levothyroxine to prevent acute adrenal crisis).
+  2. **IV Levothyroxine (T₄):** 200-400 mcg IV loading over 30 mins, then 50-100 mcg IV daily.
   3. Passive external rewarming with blankets."""
             },
             {
@@ -169,46 +169,46 @@ CHAPTERS = [
                 "content": """### CURB-65 Pneumonia Severity Score (British Thoracic Society)
 | Criteria | Description | Score Point |
 | :--- | :--- | :--- |
-| **C** | **Confusion** (Mental Test Score $\\le 8$, or new disorientation) | 1 Point |
-| **U** | **Urea** $> 7.0\\text{ mmol/L}$ (Blood Urea Nitrogen $> 19\\text{ mg/dL}$) | 1 Point |
-| **R** | **Respiratory Rate** $\\ge 30\\text{ breaths/min}$ | 1 Point |
-| **B** | **Blood Pressure**: Systolic $< 90\\text{ mmHg}$ OR Diastolic $\\le 60\\text{ mmHg}$ | 1 Point |
-| **65**| **Age** $\\ge 65\\text{ years}$ | 1 Point |
+| **C** | **Confusion** (Mental Test Score ≤ 8, or new disorientation) | 1 Point |
+| **U** | **Urea** > 7.0 mmol/L (Blood Urea Nitrogen > 19 mg/dL) | 1 Point |
+| **R** | **Respiratory Rate** ≥ 30 breaths/min | 1 Point |
+| **B** | **Blood Pressure**: Systolic < 90 mmHg OR Diastolic ≤ 60 mmHg | 1 Point |
+| **65**| **Age** ≥ 65 years | 1 Point |
 
 * **CURB-65 Triage & Management:**
-  * **Score 0 - 1:** Low risk ($< 3\\%\\text{ mortality}$). Outpatient oral therapy (Amoxicillin or Macrolide).
-  * **Score 2:** Intermediate risk ($9\\%\\text{ mortality}$). Short inpatient admission or supervised outpatient hospital-at-home.
-  * **Score 3 - 5:** High risk ($15-40\\%\\text{ mortality}$). Immediate hospital admission; score 4-5 warrants urgent ICU admission.
+  * **Score 0 - 1:** Low risk (< 3% mortality). Outpatient oral therapy (Amoxicillin or Macrolide).
+  * **Score 2:** Intermediate risk (9% mortality). Short inpatient admission or supervised outpatient hospital-at-home.
+  * **Score 3 - 5:** High risk (15-40% mortality). Immediate hospital admission; score 4-5 warrants urgent ICU admission.
 
 ### KDIGO Criteria for Acute Kidney Injury (AKI)
-* Rise in Serum Creatinine $\\ge 0.3\\text{ mg/dL}$ within 48 hours, OR rise $\\ge 1.5\\times$ baseline within 7 days, OR urine volume $< 0.5\\text{ mL/kg/h}$ for 6 hours.
-* **Stage 1:** Serum Cr $1.5-1.9\\times$ baseline OR increase $\\ge 0.3\\text{ mg/dL}$; Urine output $< 0.5\\text{ mL/kg/h}$ for 6-12 hours.
-* **Stage 2:** Serum Cr $2.0-2.9\\times$ baseline; Urine output $< 0.5\\text{ mL/kg/h}$ for $\\ge 12\\text{ hours}$.
-* **Stage 3:** Serum Cr $3.0\\times$ baseline OR $\\ge 4.0\\text{ mg/dL}$ OR initiation of RRT; Urine output $< 0.3\\text{ mL/kg/h}$ for $\\ge 24\\text{ hours}$ or Anuria for $\\ge 12\\text{ hours}$.
+* Rise in Serum Creatinine ≥ 0.3 mg/dL within 48 hours, OR rise ≥ 1.5× baseline within 7 days, OR urine volume < 0.5 mL/kg/h for 6 hours.
+* **Stage 1:** Serum Cr 1.5-1.9× baseline OR increase ≥ 0.3 mg/dL; Urine output < 0.5 mL/kg/h for 6-12 hours.
+* **Stage 2:** Serum Cr 2.0-2.9× baseline; Urine output < 0.5 mL/kg/h for ≥ 12 hours.
+* **Stage 3:** Serum Cr 3.0× baseline OR ≥ 4.0 mg/dL OR initiation of RRT; Urine output < 0.3 mL/kg/h for ≥ 24 hours or Anuria for ≥ 12 hours.
 
 ### Arterial Blood Gas (ABG) & Acid-Base Interpretation Matrix
-* **Reference Values:** $pH = 7.35 - 7.45$, $PaCO_2 = 35 - 45\\text{ mmHg}$, $HCO_3^- = 22 - 26\\text{ mEq/L}$.
-* **Serum Anion Gap Formula:** $\\text{AG} = \\text{Na}^+ - (\\text{Cl}^- + \\text{HCO}_3^-)$ (Normal: $8 - 12\\text{ mEq/L}$).
+* **Reference Values:** pH = 7.35 - 7.45, PaCO₂ = 35 - 45 mmHg, HCO₃⁻ = 22 - 26 mEq/L.
+* **Serum Anion Gap Formula:** AG = Na⁺ - (Cl⁻ + HCO₃⁻) (Normal: 8 - 12 mEq/L).
 | Primary Disturbance | Primary Change | Compensatory Response | Common Clinical Etiologies |
 | :--- | :--- | :--- | :--- |
-| **Metabolic Acidosis (High AG)** | $HCO_3^- \\downarrow$ | $PaCO_2 \\downarrow = 1.5(HCO_3^-) + 8 \\pm 2$ (Winter's formula) | **MUDPILES**: Methanol, Uremia, DKA, Paraldehyde, Iron/Isoniazid, Lactic acidosis, Ethylene glycol, Salicylates |
-| **Metabolic Acidosis (Normal AG)**| $HCO_3^- \\downarrow$ | $PaCO_2 \\downarrow$ ($Cl^- \\uparrow$ compensatory) | **HARDUP**: Hyperalimentation, Acetazolamide, RTA, Diarrhea, Ureterosigmoidostomy, Pancreatic fistula |
-| **Metabolic Alkalosis** | $HCO_3^- \\uparrow$ | $PaCO_2 \\uparrow = 0.7(HCO_3^-) + 21 \\pm 2$ | Severe vomiting ($HCl$ loss), loop diuretics, Conn syndrome |
-| **Respiratory Acidosis** | $PaCO_2 \\uparrow$ | Acute: $HCO_3^- \\uparrow 1$; Chronic: $\\uparrow 3.5-4\\text{ mEq/L}$ | COPD, hypoventilation, opioid overdose, severe myasthenia |
-| **Respiratory Alkalosis** | $PaCO_2 \\downarrow$ | Acute: $HCO_3^- \\downarrow 2$; Chronic: $\\downarrow 4-5\\text{ mEq/L}$ | Hyperventilation, early salicylate toxicity, PE, sepsis |"""
+| **Metabolic Acidosis (High AG)** | HCO₃⁻ ↓ | PaCO₂ ↓ = 1.5(HCO₃⁻) + 8 ± 2 (Winter's formula) | **MUDPILES**: Methanol, Uremia, DKA, Paraldehyde, Iron/Isoniazid, Lactic acidosis, Ethylene glycol, Salicylates |
+| **Metabolic Acidosis (Normal AG)**| HCO₃⁻ ↓ | PaCO₂ ↓ (Cl⁻ ↑ compensatory) | **HARDUP**: Hyperalimentation, Acetazolamide, RTA, Diarrhea, Ureterosigmoidostomy, Pancreatic fistula |
+| **Metabolic Alkalosis** | HCO₃⁻ ↑ | PaCO₂ ↑ = 0.7(HCO₃⁻) + 21 ± 2 | Severe vomiting (HCl loss), loop diuretics, Conn syndrome |
+| **Respiratory Acidosis** | PaCO₂ ↑ | Acute: HCO₃⁻ ↑ 1; Chronic: ↑ 3.5-4 mEq/L | COPD, hypoventilation, opioid overdose, severe myasthenia |
+| **Respiratory Alkalosis** | PaCO₂ ↓ | Acute: HCO₃⁻ ↓ 2; Chronic: ↓ 4-5 mEq/L | Hyperventilation, early salicylate toxicity, PE, sepsis |"""
             },
             {
                 "title": "6. Chairside Dental Emergency Protocols & Safety Cutoffs",
                 "content": """### Safe Surgical Bleeding Thresholds in Dental Surgery
 * **Warfarin / Coumarin Therapy:**
-  * Routine simple extractions and minor dentoalveolar surgery are **safe when INR is $\\le 3.0$** (measured within 24-72 hours prior).
+  * Routine simple extractions and minor dentoalveolar surgery are **safe when INR is ≤ 3.0** (measured within 24-72 hours prior).
   * **NEVER discontinue Warfarin** for routine dental procedures; the risk of thromboembolic stroke or mechanical heart valve thrombosis far outweighs local dental bleeding risk.
   * Chairside local hemostatic measures: Gelatamp / Surgicel (oxidized cellulose), primary closure with sutures, and **Tranexamic acid 4.8% mouthwash** (rinse 10 mL for 2 mins, 4 times daily for 2-5 days; do not swallow).
 * **Platelet Count Cutoffs:**
-  * $\\ge 100,000/\\mu\\text{L}$: Safe for all major maxillofacial surgical and trauma operations.
-  * $\\ge 50,000/\\mu\\text{L}$: Safe for routine dental extractions, minor periodontal surgery, and nerve blocks.
-  * $20,000 - 50,000/\\mu\\text{L}$: Consult hematologist; may require pre-op platelet transfusion; avoid inferior alveolar nerve blocks (risk of dissecting pterygomandibular hematoma).
-  * $< 20,000/\\mu\\text{L}$: High risk of spontaneous oral hemorrhage; all elective procedures strictly contraindicated.
+  * ≥ 100,000/µL: Safe for all major maxillofacial surgical and trauma operations.
+  * ≥ 50,000/µL: Safe for routine dental extractions, minor periodontal surgery, and nerve blocks.
+  * 20,000 - 50,000/µL: Consult hematologist; may require pre-op platelet transfusion; avoid inferior alveolar nerve blocks (risk of dissecting pterygomandibular hematoma).
+  * < 20,000/µL: High risk of spontaneous oral hemorrhage; all elective procedures strictly contraindicated.
 
 ### AHA 2021 Infective Endocarditis Antibiotic Prophylaxis Protocol
 * **High-Risk Cardiac Conditions Requiring Prophylaxis:**
@@ -218,26 +218,26 @@ CHAPTERS = [
   4. Cardiac transplant recipients who develop cardiac valvulopathy.
 | Patient Category | First-Choice Drug | Standard Adult Dose | Pediatric Dose | Timing |
 | :--- | :--- | :--- | :--- | :--- |
-| **Standard Oral** | **Amoxicillin** | **2.0 g orally** | $50\\text{ mg/kg orally}$ | 30 - 60 minutes before procedure |
-| **Penicillin Allergy (Oral)** | **Cephalexin** OR **Azithromycin** / **Clarithromycin** OR **Doxycycline** | Cephalexin: **2.0 g**; Azithromycin: **500 mg**; Doxycycline: **100 mg** | Cephalexin: $50\\text{ mg/kg}$; Azithromycin: $15\\text{ mg/kg}$; Doxycycline: $4.4\\text{ mg/kg}$ | 30 - 60 minutes before procedure |
-| **Unable to take oral meds** | **Ampicillin** OR **Cefazolin / Ceftriaxone** | Ampicillin: **2.0 g IM/IV**; Cefazolin/Ceftriaxone: **1.0 g IM/IV** | Ampicillin: $50\\text{ mg/kg IM/IV}$; Cefazolin: $50\\text{ mg/kg IM/IV}$ | Within 30 minutes before procedure |
+| **Standard Oral** | **Amoxicillin** | **2.0 g orally** | 50 mg/kg orally | 30 - 60 minutes before procedure |
+| **Penicillin Allergy (Oral)** | **Cephalexin** OR **Azithromycin** / **Clarithromycin** OR **Doxycycline** | Cephalexin: **2.0 g**; Azithromycin: **500 mg**; Doxycycline: **100 mg** | Cephalexin: 50 mg/kg; Azithromycin: 15 mg/kg; Doxycycline: 4.4 mg/kg | 30 - 60 minutes before procedure |
+| **Unable to take oral meds** | **Ampicillin** OR **Cefazolin / Ceftriaxone** | Ampicillin: **2.0 g IM/IV**; Cefazolin/Ceftriaxone: **1.0 g IM/IV** | Ampicillin: 50 mg/kg IM/IV; Cefazolin: 50 mg/kg IM/IV | Within 30 minutes before procedure |
 * *Notice:* **Clindamycin is NO LONGER RECOMMENDED** by AHA guidelines due to significant risk of fatal *Clostridioides difficile* pseudomembranous colitis.
 
 ### Chairside Local Anesthetic & Adrenaline Vasoconstrictor Cutoffs
-* **Healthy Adult:** Maximum adrenaline dose is **0.2 mg** per appointment ($\\approx 11$ cartridges of $2\\%$ lignocaine with $1:100,000$ adrenaline, each containing $0.018\\text{ mg}$ adrenaline).
-* **Cardiac Patient (Ischemic Heart Disease, Post-MI $< 6\\text{ mos}$, Arrhythmias, Uncontrolled HTN):**
+* **Healthy Adult:** Maximum adrenaline dose is **0.2 mg** per appointment (≈ 11 cartridges of 2% lignocaine with 1:100,000 adrenaline, each containing 0.018 mg adrenaline).
+* **Cardiac Patient (Ischemic Heart Disease, Post-MI < 6 mos, Arrhythmias, Uncontrolled HTN):**
   * Maximum adrenaline dose is strictly **0.04 mg** per appointment.
-  * Equivalent to **maximum 2 dental cartridges** of $2\\%$ lignocaine with $1:100,000$ adrenaline, or **4 cartridges** of $1:200,000$ adrenaline.
-  * Aspirate in two planes prior to deposition; inject slowly ($1\\text{ mL/min}$). Avoid adrenaline-impregnated retraction cords.
+  * Equivalent to **maximum 2 dental cartridges** of 2% lignocaine with 1:100,000 adrenaline, or **4 cartridges** of 1:200,000 adrenaline.
+  * Aspirate in two planes prior to deposition; inject slowly (1 mL/min). Avoid adrenaline-impregnated retraction cords.
 
 ### Chairside Medical Emergency Protocols
 * **1. Anaphylaxis:**
   * Stop dental work, call EMS.
   * **First-line Drug:** **Adrenaline 0.5 mg (0.5 mL of 1:1,000) IM into anterolateral mid-thigh** (repeat q5m if needed).
-  * High-flow Oxygen ($15\\text{ L/min}$ non-rebreather mask). Lay patient flat with legs elevated.
+  * High-flow Oxygen (15 L/min non-rebreather mask). Lay patient flat with legs elevated.
 * **2. Angina Pectoris / Acute Coronary Syndrome:**
   * Sit patient upright in chair. High-flow Oxygen.
-  * **First-line Drug:** **Sublingual Glyceryl Trinitrate (GTN) 0.4 mg spray or tablet** (repeat q5m up to 3 doses; monitor SBP $\\ge 90\\text{ mmHg}$).
+  * **First-line Drug:** **Sublingual Glyceryl Trinitrate (GTN) 0.4 mg spray or tablet** (repeat q5m up to 3 doses; monitor SBP ≥ 90 mmHg).
   * *Contraindication:* Sildenafil within 24h or Tadalafil within 48h.
   * If pain persists beyond 10-15 minutes: suspect **Myocardial Infarction** -> Call EMS, administer **Aspirin 300 mg chewable tablet**.
 * **3. Hypoglycemia:**

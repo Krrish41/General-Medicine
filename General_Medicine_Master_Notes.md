@@ -329,7 +329,7 @@ Increased Intracranial Pressure (ICP) ──► Brainstem Herniation (Leading ca
  * Dose: 30–60 mL orally or via NG tube every 2–4 hours initially, titrated to achieve **2 to 3 soft bowel movements per day**.
  * Mechanisms of Action:
  * *Osmotic Laxative*: Flushes nitrogenous waste and bacteria out of the colon.
- * *Colonic Acidification*: Gut colonic bacteria ferment lactulose into lactic and acetic acids, dropping colonic pH below 5.0. This converts diffusible ammonia (NH_3) into non-absorbable ammonium ions (NH_4^+), trapping them in the stool (**ion trapping**).
+ * *Colonic Acidification*: Gut colonic bacteria ferment lactulose into lactic and acetic acids, dropping colonic pH below 5.0. This converts diffusible ammonia (NH₃) into non-absorbable ammonium ions (NH₄⁺), trapping them in the stool (**ion trapping**).
  * *Inhibition of Urease-producing Bacteria*.
 2. **Gut-Targeted Non-absorbable Antibiotics**:
  * **Rifaximin**: 550 mg orally twice daily. Minimally absorbed (< 0.4%) rifamycin derivative that eradicates ammoniagenic gut bacteria with minimal systemic toxicity.
@@ -758,18 +758,18 @@ PUD is a chronic excoriation of the gastroduodenal mucosa extending through the 
 
 ### Aggressive vs Defensive Factors (Shay's Balance Concept)
 * **Aggressive Forces**: Gastric acid (HCl), Pepsin, *Helicobacter pylori* infection, NSAIDs, cigarette smoking, alcohol, bile reflux, ischemia.
-* **Defensive Forces**: Mucus-bicarbonate gel layer (secreted by surface foveolar cells), mucosal blood flow (clears back-diffused acid), apical epithelial tight junctions, epithelial restitution, endogenous prostaglandins (PGE_2 and PGI_2).
+* **Defensive Forces**: Mucus-bicarbonate gel layer (secreted by surface foveolar cells), mucosal blood flow (clears back-diffused acid), apical epithelial tight junctions, epithelial restitution, endogenous prostaglandins (PGE₂ and PGI₂).
 
 ### Role of Helicobacter pylori
 * Gram-negative, microaerophilic, flagellated spiral bacillus colonizing gastric antrum.
 * **Virulence Factors**:
- * **Urease Enzyme**: Converts urea into ammonia (NH_3) and CO₂, creating a protective alkaline micro-cloud buffering against gastric acid.
+ * **Urease Enzyme**: Converts urea into ammonia (NH₃) and CO₂, creating a protective alkaline micro-cloud buffering against gastric acid.
  * **VacA (Vacuolating cytotoxin A)**: Induces epithelial vacuolation and apoptosis.
  * **CagA (Cytotoxin-associated gene A)**: Injected via Type IV secretion system into host epithelial cells, disrupting cytoskeleton and inducing IL-8 cytokine release, driving intense neutrophil recruitment.
  * Antral-predominant gastritis inhibits somatostatin secretion from D-cells ──► uninhibited Gastrin release from G-cells ──► hyperchlorhydria ──► duodenal gastric metaplasia ──► **Duodenal Ulceration**.
 
 ### Role of NSAIDs
-* Systemic inhibition of Cyclooxygenase-1 (**COX-1**) blocks protective mucosal prostaglandin (PGE_2) synthesis, decreasing bicarbonate and mucus secretion and reducing mucosal microvascular blood flow.
+* Systemic inhibition of Cyclooxygenase-1 (**COX-1**) blocks protective mucosal prostaglandin (PGE₂) synthesis, decreasing bicarbonate and mucus secretion and reducing mucosal microvascular blood flow.
 
 
 #### 3. Clinical Presentation: Gastric vs Duodenal Ulcers
@@ -793,7 +793,7 @@ PUD is a chronic excoriation of the gastroduodenal mucosa extending through the 
  * **Mandatory rule**: Always take at least 6–8 radial mucosal biopsies from the margins of every **gastric ulcer** to exclude adenocarcinoma.
 2. **Helicobacter pylori Diagnostics**:
  * *Invasive (Endoscopic)*: Rapid Urease Test (RUT / CLO test: turns pink within 1 hour), histology (Warthin-Starry silver stain), culture.
- * *Non-Invasive*: ^{13}C or ^{14}C **Urea Breath Test (UBT)** (gold standard for confirming post-treatment eradication), Stool Antigen Test (HpSA), serology.
+ * *Non-Invasive*: ¹³C or ¹⁴C **Urea Breath Test (UBT)** (gold standard for confirming post-treatment eradication), Stool Antigen Test (HpSA), serology.
 
 ### Forrest Classification of Upper GI Bleeding
 * **Forrest Ia**: Spurting arterial hemorrhage (Rebleed risk: 90%; Immediate endoscopic therapy).
@@ -3364,7 +3364,7 @@ Re-check pulse every 2 minutes (30 Compressions : 2 Breaths)
  2. Evidence of endocardial involvement on echocardiography (oscillating intracardiac mass/vegetation on valve or supporting structures, abscess, or new partial dehiscence of prosthetic valve) or new valvular regurgitation.
 * **Minor Criteria:**
  1. Predisposition: Predisposing heart condition (prosthetic valve, prior IE) or IV drug abuse.
- 2. Fever: Temperature ≥ 38.0°C (100.4° F).
+ 2. Fever: Temperature ≥ 38.0°C (100.4°F).
  3. Vascular phenomena: Major arterial emboli, septic pulmonary infarcts, mycotic aneurysms, intracranial hemorrhage, conjunctival hemorrhages, **Janeway lesions** (nontender macular hemorrhagic lesions on palms/soles).
  4. Immunologic phenomena: Glomerulonephritis, **Osler nodes** (tender subcutaneous nodules on finger pads), **Roth spots** (oval retinal hemorrhages with pale centers), positive Rheumatoid Factor.
  5. Microbiologic evidence: Positive blood culture not meeting major criteria.
@@ -3400,11 +3400,11 @@ Re-check pulse every 2 minutes (30 Compressions : 2 Breaths)
 
 * **Child-Pugh Grades & Surgical Mortality:**
  * **Class A (5-6 points):** Well-compensated disease. 1-year survival 100%, perioperative mortality < 10%.
- * **Class B (7-9 points):** Significant functional compromise. 1-year survival 80%, perioperative mortality \sim 30%.
+ * **Class B (7-9 points):** Significant functional compromise. 1-year survival 80%, perioperative mortality ~30%.
  * **Class C (10-15 points):** Decompensated liver disease. 1-year survival 45%, perioperative mortality > 75-80% (elective oral surgery contraindicated).
 
 ### Model for End-Stage Liver Disease (MELD Score)
-* Formula: MELD = 3.78 × \ln( Bilirubin) + 11.2 × \ln( INR) + 9.57 × \ln( Creatinine) + 6.43. Scores range from 6 to 40; used globally for liver transplant prioritization.
+* Formula: MELD = 3.78 × ln(Bilirubin) + 11.2 × ln(INR) + 9.57 × ln(Creatinine) + 6.43. Scores range from 6 to 40; used globally for liver transplant prioritization.
 
 ### Hepatitis B Serological Interpretation Matrix
 | Clinical State | HBsAg | Anti-HBs | Anti-HBc IgM | Anti-HBc IgG | HBeAg | Anti-HBe | Clinical Interpretation |
@@ -3440,7 +3440,7 @@ Re-check pulse every 2 minutes (30 Compressions : 2 Breaths)
 | :--- | :--- | :--- | :--- |
 | **Warfarin** | Vitamin K antagonist (Factors II, VII, IX, X) | **4-Factor PCC (Kcentra)** + **Vitamin K1 (Phytonadione)** | 4F-PCC: 25-50 U/kg IV immediate reversal; Vitamin K1: 5-10 mg slow IV |
 | **Unfractionated Heparin** | Activates Antithrombin III | **Protamine Sulfate** | 1 mg per 100 units of Heparin (max single dose 50 mg) |
-| **Enoxaparin (LMWH)** | Inhibits Factor Xa > IIa | **Protamine Sulfate** (Partial \sim 60%) | 1 mg per 1 mg Enoxaparin if given within 8 hours |
+| **Enoxaparin (LMWH)** | Inhibits Factor Xa > IIa | **Protamine Sulfate** (Partial ~60%) | 1 mg per 1 mg Enoxaparin if given within 8 hours |
 | **Dabigatran (Pradaxa)** | Direct Thrombin (Factor IIa) Inhibitor | **Idarucizumab (Praxbind)** | 5 g IV (two consecutive 2.5 g infusions) |
 | **Rivaroxaban / Apixaban** | Direct Factor Xa Inhibitors | **Andexanet alfa (Andexxa)** | Low or high dose IV bolus followed by 2-hour infusion |
 
@@ -3450,7 +3450,7 @@ Re-check pulse every 2 minutes (30 Compressions : 2 Breaths)
 ### ADA Diagnostic Criteria for Diabetes Mellitus (2024 Standards)
 * **Fasting Plasma Glucose (FPG):** ≥ 126 mg/dL (7.0 mmol/L) after an 8-hour fast.
 * **2-Hour Post-Load Plasma Glucose:** ≥ 200 mg/dL (11.1 mmol/L) during standard 75g OGTT.
-* **Glycated Hemoglobin (HbA_{1c}):** ≥ 6.5% (48 mmol/mol) standardized by NGSP/DCCT assay.
+* **Glycated Hemoglobin (HbA1c):** ≥ 6.5% (48 mmol/mol) standardized by NGSP/DCCT assay.
 * **Random Plasma Glucose:** ≥ 200 mg/dL (11.1 mmol/L) with classic symptoms of hyperglycemia (polyuria, polydipsia, weight loss).
 
 ### Emergency Differential: Diabetic Ketoacidosis (DKA) vs. Hyperosmolar Hyperglycemic State (HHS)
@@ -3460,12 +3460,12 @@ Re-check pulse every 2 minutes (30 Compressions : 2 Breaths)
 | **Onset Speed** | Rapid (< 24 hours) | Insidious over days to weeks |
 | **Plasma Glucose** | 250 - 600 mg/dL (13.9 - 33.3 mmol/L) | Markedly elevated: > 600 mg/dL (> 33.3 mmol/L) |
 | **Arterial pH** | **Acidic: < 7.30** (Severe: < 7.00) | Normal to mildly acidic: > 7.30 |
-| **Serum Bicarbonate (HCO_3^-)**| **Low: < 18 mEq/L** (Severe: < 10 mEq/L) | Normal: > 18 mEq/L |
+| **Serum Bicarbonate (HCO₃⁻)**| **Low: < 18 mEq/L** (Severe: < 10 mEq/L) | Normal: > 18 mEq/L |
 | **Serum Anion Gap** | **High (> 12 mEq/L)** | Normal to mildly elevated (< 12 mEq/L) |
 | **Serum / Urine Ketones**| **Strongly Positive (+++)** (Beta-hydroxybutyrate) | Absent or trace |
 | **Serum Osmolality** | Variable (< 320 mOsm/kg) | **Markedly elevated: > 320 mOsm/kg** |
 | **Clinical Presentation** | **Kussmaul breathing**, acetone breath, abdominal pain | Profound dehydration, stupor, coma, focal deficits |
-| **Fluid Deficit** | \sim 5-7 Liters (100 mL/kg) | **Severe: \sim 8-12 Liters (100-200 mL/kg)** |
+| **Fluid Deficit** | ~5-7 Liters (100 mL/kg) | **Severe: ~8-12 Liters (100-200 mL/kg)** |
 
 ### Thyroid Emergency Protocol: Thyroid Storm vs. Myxedema Coma
 * **Thyroid Storm (Thyrotoxic Crisis):**
@@ -3502,15 +3502,15 @@ Re-check pulse every 2 minutes (30 Compressions : 2 Breaths)
 * **Stage 3:** Serum Cr 3.0× baseline OR ≥ 4.0 mg/dL OR initiation of RRT; Urine output < 0.3 mL/kg/h for ≥ 24 hours or Anuria for ≥ 12 hours.
 
 ### Arterial Blood Gas (ABG) & Acid-Base Interpretation Matrix
-* **Reference Values:** pH = 7.35 - 7.45, PaCO₂ = 35 - 45 mmHg, HCO_3^- = 22 - 26 mEq/L.
-* **Serum Anion Gap Formula:** AG = Na^+ - ( Cl^- + HCO_3^-) (Normal: 8 - 12 mEq/L).
+* **Reference Values:** pH = 7.35 - 7.45, PaCO₂ = 35 - 45 mmHg, HCO₃⁻ = 22 - 26 mEq/L.
+* **Serum Anion Gap Formula:** AG = Na⁺ - (Cl⁻ + HCO₃⁻) (Normal: 8 - 12 mEq/L).
 | Primary Disturbance | Primary Change | Compensatory Response | Common Clinical Etiologies |
 | :--- | :--- | :--- | :--- |
-| **Metabolic Acidosis (High AG)** | HCO_3^- ↓ | PaCO₂ ↓ = 1.5(HCO_3^-) + 8 ± 2 (Winter's formula) | **MUDPILES**: Methanol, Uremia, DKA, Paraldehyde, Iron/Isoniazid, Lactic acidosis, Ethylene glycol, Salicylates |
-| **Metabolic Acidosis (Normal AG)**| HCO_3^- ↓ | PaCO₂ ↓ (Cl^- ↑ compensatory) | **HARDUP**: Hyperalimentation, Acetazolamide, RTA, Diarrhea, Ureterosigmoidostomy, Pancreatic fistula |
-| **Metabolic Alkalosis** | HCO_3^- ↑ | PaCO₂ ↑ = 0.7(HCO_3^-) + 21 ± 2 | Severe vomiting (HCl loss), loop diuretics, Conn syndrome |
-| **Respiratory Acidosis** | PaCO₂ ↑ | Acute: HCO_3^- ↑ 1; Chronic: ↑ 3.5-4 mEq/L | COPD, hypoventilation, opioid overdose, severe myasthenia |
-| **Respiratory Alkalosis** | PaCO₂ ↓ | Acute: HCO_3^- ↓ 2; Chronic: ↓ 4-5 mEq/L | Hyperventilation, early salicylate toxicity, PE, sepsis |
+| **Metabolic Acidosis (High AG)** | HCO₃⁻ ↓ | PaCO₂ ↓ = 1.5(HCO₃⁻) + 8 ± 2 (Winter's formula) | **MUDPILES**: Methanol, Uremia, DKA, Paraldehyde, Iron/Isoniazid, Lactic acidosis, Ethylene glycol, Salicylates |
+| **Metabolic Acidosis (Normal AG)**| HCO₃⁻ ↓ | PaCO₂ ↓ (Cl⁻ ↑ compensatory) | **HARDUP**: Hyperalimentation, Acetazolamide, RTA, Diarrhea, Ureterosigmoidostomy, Pancreatic fistula |
+| **Metabolic Alkalosis** | HCO₃⁻ ↑ | PaCO₂ ↑ = 0.7(HCO₃⁻) + 21 ± 2 | Severe vomiting (HCl loss), loop diuretics, Conn syndrome |
+| **Respiratory Acidosis** | PaCO₂ ↑ | Acute: HCO₃⁻ ↑ 1; Chronic: ↑ 3.5-4 mEq/L | COPD, hypoventilation, opioid overdose, severe myasthenia |
+| **Respiratory Alkalosis** | PaCO₂ ↓ | Acute: HCO₃⁻ ↓ 2; Chronic: ↓ 4-5 mEq/L | Hyperventilation, early salicylate toxicity, PE, sepsis |
 
 
 #### 6. Chairside Dental Emergency Protocols & Safety Cutoffs
@@ -3521,10 +3521,10 @@ Re-check pulse every 2 minutes (30 Compressions : 2 Breaths)
  * **NEVER discontinue Warfarin** for routine dental procedures; the risk of thromboembolic stroke or mechanical heart valve thrombosis far outweighs local dental bleeding risk.
  * Chairside local hemostatic measures: Gelatamp / Surgicel (oxidized cellulose), primary closure with sutures, and **Tranexamic acid 4.8% mouthwash** (rinse 10 mL for 2 mins, 4 times daily for 2-5 days; do not swallow).
 * **Platelet Count Cutoffs:**
- * ≥ 100,000/µ L: Safe for all major maxillofacial surgical and trauma operations.
- * ≥ 50,000/µ L: Safe for routine dental extractions, minor periodontal surgery, and nerve blocks.
- * 20,000 - 50,000/µ L: Consult hematologist; may require pre-op platelet transfusion; avoid inferior alveolar nerve blocks (risk of dissecting pterygomandibular hematoma).
- * < 20,000/µ L: High risk of spontaneous oral hemorrhage; all elective procedures strictly contraindicated.
+ * ≥ 100,000/µL: Safe for all major maxillofacial surgical and trauma operations.
+ * ≥ 50,000/µL: Safe for routine dental extractions, minor periodontal surgery, and nerve blocks.
+ * 20,000 - 50,000/µL: Consult hematologist; may require pre-op platelet transfusion; avoid inferior alveolar nerve blocks (risk of dissecting pterygomandibular hematoma).
+ * < 20,000/µL: High risk of spontaneous oral hemorrhage; all elective procedures strictly contraindicated.
 
 ### AHA 2021 Infective Endocarditis Antibiotic Prophylaxis Protocol
 * **High-Risk Cardiac Conditions Requiring Prophylaxis:**
@@ -3540,7 +3540,7 @@ Re-check pulse every 2 minutes (30 Compressions : 2 Breaths)
 * *Notice:* **Clindamycin is NO LONGER RECOMMENDED** by AHA guidelines due to significant risk of fatal *Clostridioides difficile* pseudomembranous colitis.
 
 ### Chairside Local Anesthetic & Adrenaline Vasoconstrictor Cutoffs
-* **Healthy Adult:** Maximum adrenaline dose is **0.2 mg** per appointment (\approx 11 cartridges of 2% lignocaine with 1:100,000 adrenaline, each containing 0.018 mg adrenaline).
+* **Healthy Adult:** Maximum adrenaline dose is **0.2 mg** per appointment (≈ 11 cartridges of 2% lignocaine with 1:100,000 adrenaline, each containing 0.018 mg adrenaline).
 * **Cardiac Patient (Ischemic Heart Disease, Post-MI < 6 mos, Arrhythmias, Uncontrolled HTN):**
  * Maximum adrenaline dose is strictly **0.04 mg** per appointment.
  * Equivalent to **maximum 2 dental cartridges** of 2% lignocaine with 1:100,000 adrenaline, or **4 cartridges** of 1:200,000 adrenaline.

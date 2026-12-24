@@ -748,8 +748,8 @@ Compensatory Kussmaul Respiration
    * IV bolus **Regular Insulin (0.1 U/kg)**, followed by continuous IV infusion of **0.1 U/kg/hour**. Target rate of glucose decline: 50–75 mg/dL/hour.
 3. **Potassium Replacement (Crucial Step!)**:
    * Insulin drives potassium into cells, causing rapid, fatal hypokalemia!
-   * If serum $K^+ < 3.3$ mEq/L: **HOLD INSULIN** and administer IV KCl (20–40 mEq/hr) until $K^+ > 3.3$.
-   * If serum $K^+$ is 3.3–5.2 mEq/L: Add 20–30 mEq KCl per liter of IV fluids to maintain potassium between 4.0 and 5.0 mEq/L.
+   * If serum K⁺ < 3.3 mEq/L: **HOLD INSULIN** and administer IV KCl (20–40 mEq/hr) until K⁺ > 3.3.
+   * If serum K⁺ is 3.3–5.2 mEq/L: Add 20–30 mEq KCl per liter of IV fluids to maintain potassium between 4.0 and 5.0 mEq/L.
 4. **Bicarbonate**: Indicated **ONLY if arterial pH < 6.9** (overuse worsens intracellular acidosis and hypokalemia)."""
             },
             {
