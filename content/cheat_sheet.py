@@ -219,8 +219,8 @@ CHAPTERS = [
 | Patient Category | First-Choice Drug | Standard Adult Dose | Pediatric Dose | Timing |
 | :--- | :--- | :--- | :--- | :--- |
 | **Standard Oral** | **Amoxicillin** | **2.0 g orally** | 50 mg/kg orally | 30 - 60 minutes before procedure |
-| **Penicillin Allergy (Oral)** | **Cephalexin** OR **Azithromycin** / **Clarithromycin** OR **Doxycycline** | Cephalexin: **2.0 g**; Azithromycin: **500 mg**; Doxycycline: **100 mg** | Cephalexin: 50 mg/kg; Azithromycin: 15 mg/kg; Doxycycline: 4.4 mg/kg | 30 - 60 minutes before procedure |
-| **Unable to take oral meds** | **Ampicillin** OR **Cefazolin / Ceftriaxone** | Ampicillin: **2.0 g IM/IV**; Cefazolin/Ceftriaxone: **1.0 g IM/IV** | Ampicillin: 50 mg/kg IM/IV; Cefazolin: 50 mg/kg IM/IV | Within 30 minutes before procedure |
+| **Penicillin Allergy (Oral)** | **Cephalexin** OR **Azithromycin** / **Clarithromycin** OR **Doxycycline** | Cephalexin: **2.0 g**; Azithromycin: **500 mg**; Doxycycline: **100 mg** | Cephalexin: 50 mg/kg; Azithromycin: 15 mg/kg; Doxycycline: 2.2 mg/kg if under 45 kg, 100 mg if over | 30 - 60 minutes before procedure |
+| **Unable to take oral meds** | **Ampicillin** OR **Cefazolin / Ceftriaxone** | Ampicillin: **2.0 g IM/IV**; Cefazolin/Ceftriaxone: **1.0 g IM/IV** | Ampicillin: 50 mg/kg IM/IV; Cefazolin: 50 mg/kg IM/IV | 30 - 60 minutes before procedure |
 * *Notice:* **Clindamycin is NO LONGER RECOMMENDED** by AHA guidelines due to significant risk of fatal *Clostridioides difficile* pseudomembranous colitis.
 
 ### Chairside Local Anesthetic & Adrenaline Vasoconstrictor Cutoffs

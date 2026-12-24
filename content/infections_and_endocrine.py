@@ -447,7 +447,7 @@ Sustained Tonic Contractions & Agonist-Antagonist Co-Contraction Spasms
 2. **Eradication of Vegetative Bacilli**:
    * **Metronidazole**: 500 mg IV every 8 hours for 7–10 days (preferred over penicillin because penicillin is a weak GABA antagonist and can theoretically worsen spasms!).
 3. **Control of Muscle Spasms & Sedation**:
-   * High-dose **Diazepam** (continuous IV infusion 10–40 mg/hr): GABA agonist that relieves rigidity.
+   * High-dose **Diazepam** (IV boluses titrated to effect, then continuous IV infusion 0.1–0.5 mg/kg/hr, about 6–30 mg/hr in a 60 kg adult): GABA agonist that relieves rigidity.
    * Neuromuscular blockade (**Vecuronium**) with mechanical ventilation in severe cases.
 4. **Airway Protection**: Early elective tracheostomy for severe spasms to prevent fatal laryngospasm.
 5. **Environment**: Strict nursing in a quiet, darkened, sound-proof isolation room.
@@ -748,7 +748,7 @@ Compensatory Kussmaul Respiration
    * IV bolus **Regular Insulin (0.1 U/kg)**, followed by continuous IV infusion of **0.1 U/kg/hour**. Target rate of glucose decline: 50–75 mg/dL/hour.
 3. **Potassium Replacement (Crucial Step!)**:
    * Insulin drives potassium into cells, causing rapid, fatal hypokalemia!
-   * If serum K⁺ < 3.3 mEq/L: **HOLD INSULIN** and administer IV KCl (20–40 mEq/hr) until K⁺ > 3.3.
+   * If serum K⁺ < 3.3 mEq/L: **HOLD INSULIN** and administer IV KCl (20–30 mEq/hr) until K⁺ > 3.3. (The 2024 consensus report uses 3.5 as the cut-off and starts at 10 mmol/hr.)
    * If serum K⁺ is 3.3–5.2 mEq/L: Add 20–30 mEq KCl per liter of IV fluids to maintain potassium between 4.0 and 5.0 mEq/L.
 4. **Bicarbonate**: Indicated **ONLY if arterial pH < 6.9** (overuse worsens intracellular acidosis and hypokalemia)."""
             },

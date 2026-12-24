@@ -628,7 +628,7 @@ VASCULITIS & THROMBOSIS OF CEREBRAL VESSELS     OBSTRUCTION OF CSF OUTFLOW AT AR
 2. **Positioning & Airway**: Lay patient flat with legs elevated (Trendelenburg position); administer 100% High-Flow Oxygen (10–15 L/min).
 3. **Parenteral Adjuncts (Second-Line, After Adrenaline)**:
    * **IV Hydrocortisone**: 200 mg IV (prevents biphasic relapse).
-   * **IV Chlorpheniramine** (or Diphenhydramine): 10–20 mg slow IV.
+   * **IV Chlorpheniramine** 10–20 mg slow IV, **or Diphenhydramine** 25–50 mg slow IV.
 4. **Aggressive IV Fluid Bolus**: 1 to 2 Liters of Normal Saline rapid infusion.
 
 ### B. Septic Shock Protocol (Surviving Sepsis Campaign 1-Hour Bundle)

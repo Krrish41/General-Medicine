@@ -2191,7 +2191,7 @@ The incubation period ranges from 3 to 21 days (average 7 days). **Rule: Shorter
 2. **Eradication of Vegetative Bacilli**:
  * **Metronidazole**: 500 mg IV every 8 hours for 7–10 days (preferred over penicillin because penicillin is a weak GABA antagonist and can theoretically worsen spasms!).
 3. **Control of Muscle Spasms & Sedation**:
- * High-dose **Diazepam** (continuous IV infusion 10–40 mg/hr): GABA agonist that relieves rigidity.
+ * High-dose **Diazepam** (IV boluses titrated to effect, then continuous IV infusion 0.1–0.5 mg/kg/hr, about 6–30 mg/hr in a 60 kg adult): GABA agonist that relieves rigidity.
  * Neuromuscular blockade (**Vecuronium**) with mechanical ventilation in severe cases.
 4. **Airway Protection**: Early elective tracheostomy for severe spasms to prevent fatal laryngospasm.
 5. **Environment**: Strict nursing in a quiet, darkened, sound-proof isolation room.
@@ -2510,7 +2510,7 @@ Compensatory Kussmaul Respiration
  * IV bolus **Regular Insulin (0.1 U/kg)**, followed by continuous IV infusion of **0.1 U/kg/hour**. Target rate of glucose decline: 50–75 mg/dL/hour.
 3. **Potassium Replacement (Crucial Step!)**:
  * Insulin drives potassium into cells, causing rapid, fatal hypokalemia!
- * If serum K⁺ < 3.3 mEq/L: **HOLD INSULIN** and administer IV KCl (20–40 mEq/hr) until K⁺ > 3.3.
+ * If serum K⁺ < 3.3 mEq/L: **HOLD INSULIN** and administer IV KCl (20–30 mEq/hr) until K⁺ > 3.3. (The 2024 consensus report uses 3.5 as the cut-off and starts at 10 mmol/hr.)
  * If serum K⁺ is 3.3–5.2 mEq/L: Add 20–30 mEq KCl per liter of IV fluids to maintain potassium between 4.0 and 5.0 mEq/L.
 4. **Bicarbonate**: Indicated **ONLY if arterial pH < 6.9** (overuse worsens intracellular acidosis and hypokalemia).
 
@@ -3236,7 +3236,7 @@ VASCULITIS & THROMBOSIS OF CEREBRAL VESSELS OBSTRUCTION OF CSF OUTFLOW AT ARACHN
 2. **Positioning & Airway**: Lay patient flat with legs elevated (Trendelenburg position); administer 100% High-Flow Oxygen (10–15 L/min).
 3. **Parenteral Adjuncts (Second-Line, After Adrenaline)**:
  * **IV Hydrocortisone**: 200 mg IV (prevents biphasic relapse).
- * **IV Chlorpheniramine** (or Diphenhydramine): 10–20 mg slow IV.
+ * **IV Chlorpheniramine** 10–20 mg slow IV, **or Diphenhydramine** 25–50 mg slow IV.
 4. **Aggressive IV Fluid Bolus**: 1 to 2 Liters of Normal Saline rapid infusion.
 
 ### B. Septic Shock Protocol (Surviving Sepsis Campaign 1-Hour Bundle)
@@ -3535,8 +3535,8 @@ Re-check pulse every 2 minutes (30 Compressions : 2 Breaths)
 | Patient Category | First-Choice Drug | Standard Adult Dose | Pediatric Dose | Timing |
 | :--- | :--- | :--- | :--- | :--- |
 | **Standard Oral** | **Amoxicillin** | **2.0 g orally** | 50 mg/kg orally | 30 - 60 minutes before procedure |
-| **Penicillin Allergy (Oral)** | **Cephalexin** OR **Azithromycin** / **Clarithromycin** OR **Doxycycline** | Cephalexin: **2.0 g**; Azithromycin: **500 mg**; Doxycycline: **100 mg** | Cephalexin: 50 mg/kg; Azithromycin: 15 mg/kg; Doxycycline: 4.4 mg/kg | 30 - 60 minutes before procedure |
-| **Unable to take oral meds** | **Ampicillin** OR **Cefazolin / Ceftriaxone** | Ampicillin: **2.0 g IM/IV**; Cefazolin/Ceftriaxone: **1.0 g IM/IV** | Ampicillin: 50 mg/kg IM/IV; Cefazolin: 50 mg/kg IM/IV | Within 30 minutes before procedure |
+| **Penicillin Allergy (Oral)** | **Cephalexin** OR **Azithromycin** / **Clarithromycin** OR **Doxycycline** | Cephalexin: **2.0 g**; Azithromycin: **500 mg**; Doxycycline: **100 mg** | Cephalexin: 50 mg/kg; Azithromycin: 15 mg/kg; Doxycycline: 2.2 mg/kg if under 45 kg, 100 mg if over | 30 - 60 minutes before procedure |
+| **Unable to take oral meds** | **Ampicillin** OR **Cefazolin / Ceftriaxone** | Ampicillin: **2.0 g IM/IV**; Cefazolin/Ceftriaxone: **1.0 g IM/IV** | Ampicillin: 50 mg/kg IM/IV; Cefazolin: 50 mg/kg IM/IV | 30 - 60 minutes before procedure |
 * *Notice:* **Clindamycin is NO LONGER RECOMMENDED** by AHA guidelines due to significant risk of fatal *Clostridioides difficile* pseudomembranous colitis.
 
 ### Chairside Local Anesthetic & Adrenaline Vasoconstrictor Cutoffs
