@@ -44,8 +44,6 @@ ICONS = {
 }
 
 # Modern Diagnostic Indigo SVG Favicon Data URL (Single-source Stethoscope vector matching Hub)
-FAVICON_SVG = """data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366f1'/%3E%3Cstop offset='100%25' stop-color='%234338ca'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23bg)' stroke='rgba(255,255,255,0.22)' stroke-width='16'/%3E%3Cg transform='translate(64, 64) scale(16)' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1'/%3E%3Cpath d='M8 15v1a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-4'/%3E%3Ccircle cx='20' cy='10' r='2.2' fill='%23c7d2fe'/%3E%3C/g%3E%3C/svg%3E"""
-
 def clean_latex(text: str) -> str:
     """Converts raw LaTeX math expressions and backslashes into clean readable Unicode."""
     if not text:
