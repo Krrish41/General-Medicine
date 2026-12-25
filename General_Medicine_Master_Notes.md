@@ -1,4 +1,4 @@
-# General Medicine Pro: Master Notes
+# General Medicine: Master Notes
 
 All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds-vault/)
 
@@ -6,9 +6,9 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 **Books behind these notes**
 
-- Davidson's Principles and Practice of Medicine
-- Harrison's Principles of Internal Medicine
-- Chugh, Clinical Medicine
+- **Davidson's Principles and Practice of Medicine**
+- **Harrison's Principles of Internal Medicine**
+- **Chugh, Clinical Medicine**
 
 ## Contents
 
@@ -83,8 +83,11 @@ Viral peptides (HBcAg, HBeAg) presented on MHC Class I molecules
                ▼
 Host Cytotoxic CD8+ T-Lymphocytes recognize viral epitopes
                │
-               ├── Robust Immune Response (Adults) ──► Rapid viral clearance + Acute Self-limiting Hepatitis
-               └── Impaired Immune Response (Neonates/Immunocompromised) ──► Incomplete clearance + Chronic Persistent Inflammation + Fibrogenesis
+               ├── Robust Immune Response (Adults)
+               │     ──► Rapid viral clearance + Acute Self-limiting Hepatitis
+               │
+               └── Impaired Immune Response (Neonates/Immunocompromised)
+                     ──► Incomplete clearance + Chronic Persistent Inflammation + Fibrogenesis
 ```
 
 **Layman's Explanation**: The Hepatitis B virus itself does not poison the liver cell. Instead, it hides inside the liver cells to make copies of itself. The body's immune police (T-cells) spot the viral fingerprints on the outside of the cell and fire upon the infected liver cells to destroy the viral hideouts. If the immune response is strong, the virus is wiped out, but the liver takes temporary damage (acute hepatitis). If the immune system is weak or tolerates the virus, low-grade fighting continues for decades, eventually causing scar tissue (cirrhosis) and cancer.
