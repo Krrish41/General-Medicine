@@ -116,7 +116,7 @@ Severe Intestinal Hemorrhage    Intestinal Perforation & Peritonitis
 * **Limitations**: False positives occur in endemic populations (*anamnestic response*), malaria, and dengue. A **four-fold rise in paired sera** taken 7–10 days apart is the only definitive proof of acute infection."""
             },
             {
-                "title": "4. Comprehensive Antimicrobial Therapy & Carrier Management",
+                "title": "4. Antimicrobial Therapy & Carrier Management",
                 "content": """### A. Acute Phase Antimicrobial Regimens
 1. **Quinolone-Sensitive Typhoid**:
    * **Ciprofloxacin**: 500 to 750 mg orally twice daily for 10 to 14 days.
@@ -157,7 +157,7 @@ Severe Intestinal Hemorrhage    Intestinal Perforation & Peritonitis
         ],
         "must_draw": "Timeline diagram illustrating the BASU schedule of diagnostic yields (Blood culture, Agglutination Widal, Stool culture, Urine culture) across weeks 1 to 4 of disease.",
         "viva_questions": [
-            "What is Faget's sign and why does it occur in typhoid? (Answer: Relative bradycardia—an inappropriately normal or slow pulse rate in the presence of high fever, caused by bacterial endotoxins acting on the cardiac conduction system or vagal stimulation).",
+            "What is Faget's sign and why does it occur in typhoid? (Answer: Relative bradycardia, an inappropriately normal or slow pulse rate in the presence of high fever, caused by bacterial endotoxins acting on the cardiac conduction system or vagal stimulation).",
             "What is the difference between O and H antigens in the Widal test? (Answer: O is somatic cell wall lipopolysaccharide whose IgM antibodies rise early in acute infection; H is flagellar protein whose IgG antibodies appear later and persist for months).",
             "Why is the third week of typhoid called the 'danger week'? (Answer: This is when necrotic Peyer's patches slough off, predisposing to fatal complications: severe lower GI hemorrhage and terminal ileal perforation).",
             "What is the anatomical site of carriage in chronic typhoid carriers? (Answer: The gallbladder, where bacteria survive in bile and colonize gallstones)."
@@ -174,7 +174,7 @@ Severe Intestinal Hemorrhage    Intestinal Perforation & Peritonitis
             "Acquired Syphilis progresses through 4 stages: Primary (Hard Chancre), Secondary (Maculopapular rash, Condylomata lata, Mucous patches / Snail-track ulcers), Latent (Asymptomatic, serology positive), and Tertiary (Gummatous lesions, Cardiovascular syphilis, Neurosyphilis).",
             "Primary Chancre: Solitary, painless, indurated ulcer with a clean, raw-ham base and rolled margins, accompanied by discrete, non-tender, rubbery regional lymphadenopathy; heals spontaneously in 3-8 weeks.",
             "Secondary Syphilis is the most infectious stage; oral lesions appear as highly contagious 'mucous patches' and serpiginous 'snail-track ulcers' on the palate, tongue, and buccal mucosa.",
-            "Tertiary Syphilis hallmark: The Gumma—a chronic granulomatous lesion with rubbery, gum-like coagulative necrosis; classically causes painless perforation of the hard palate and nasal septum.",
+            "Tertiary Syphilis hallmark: The Gumma, a chronic granulomatous lesion with rubbery, gum-like coagulative necrosis; classically causes painless perforation of the hard palate and nasal septum.",
             "Congenital Syphilis: Transplacental transmission after 16 weeks gestation; Hutchinson's Triad (Hutchinson's notched incisors, Interstitial keratitis, 8th nerve deafness); Mulberry (Moon's) molars.",
             "Diagnostic workup: Darkfield microscopy of lesion exudate (corkscrew motility); Non-treponemal screening tests (VDRL, RPR); Treponemal confirmatory tests (FTA-ABS, TPHA, TP-PA).",
             "Treatment of Choice: Long-acting parenteral **Benzathine Penicillin G** (2.4 million units IM single dose for primary/secondary; 2.4 million units IM weekly for 3 weeks for late latent/tertiary)."
@@ -274,7 +274,7 @@ Lifelong latent dormancy        • Benign Gummatous Syphilis (Skin, Bone, Palat
 * **Biological False-Positive (BFP) VDRL Reactions**: Occurs in Leprosy, Malaria, SLE / Antiphospholipid syndrome, Pregnancy, Infectious Mononucleosis, and following viral immunizations."""
             },
             {
-                "title": "5. Comprehensive Medical Management Protocols",
+                "title": "5. Medical Management",
                 "content": """**Drug of Choice**: **Penicillin G** is the universally definitive drug; zero documented resistance to penicillin exists worldwide.
 
 ### Recommended CDC / WHO Treatment Regimens
@@ -366,7 +366,7 @@ Lifelong latent dormancy        • Benign Gummatous Syphilis (Skin, Bone, Palat
                 "title": "2. Clinical Presentation & Complications of Diphtheria",
                 "content": """1. **Faucial / Pharyngeal Diphtheria (Most Common)**:
    * Insidious onset of low-grade fever (< 38.5°C), sore throat, malaise, and tachycardia.
-   * **The Pseudomembrane**: Dirty, grayish-white to green-black, thick, tough, leathery exudate covering tonsils, soft palate, uvula, and pharyngeal wall. Composed of necrotic epithelial cells, fibrin, RBCs, leukocytes, and bacterial colonies. **Firmly adherent—stripping causes brisk bleeding**.
+   * **The Pseudomembrane**: Dirty, grayish-white to green-black, thick, tough, leathery exudate covering tonsils, soft palate, uvula, and pharyngeal wall. Composed of necrotic epithelial cells, fibrin, RBCs, leukocytes, and bacterial colonies. **Firmly adherent, stripping causes brisk bleeding**.
    * **'Bull-Neck' Appearance**: Massive cervical lymphadenopathy with extensive bilateral soft tissue inflammatory edema, obliterating the normal anatomical contour of the jaw and neck.
 2. **Laryngeal Diphtheria**: Stridor, barking croupy cough, progressive hoarseness, and life-threatening acute airway obstruction from membrane dislodgement.
 3. **Systemic Toxic Complications**:
@@ -376,7 +376,7 @@ Lifelong latent dormancy        • Benign Gummatous Syphilis (Skin, Bone, Palat
      * Late (Weeks 6–8): Oculomotor palsy, facial palsy, and symmetrical ascending peripheral polyneuropathy mimicking Guillain-Barré syndrome."""
             },
             {
-                "title": "3. Diphtheria Management: The Two-Pillar Protocol",
+                "title": "3. Diphtheria Management: Two Parts",
                 "content": """**EMERGENCY RULE**: Administer Antitoxin IMMEDIATELY on clinical suspicion; DO NOT wait for microbiological laboratory confirmation!
 
 1. **Diphtheria Antitoxin (DAT - Equine Serum)**:
@@ -440,7 +440,7 @@ Sustained Tonic Contractions & Agonist-Antagonist Co-Contraction Spasms
 5. **Autonomic Storm (Sympathetic Overactivity)**: Develops in 2nd week: labile extreme hypertension, severe tachycardia, diaphoresis, hyperthermia, and cardiac arrhythmias."""
             },
             {
-                "title": "6. Comprehensive Management of Tetanus & Dental Considerations",
+                "title": "6. Management of Tetanus & Dental Considerations",
                 "content": """### A. Intensive Care Management Strategy
 1. **Neutralization of Unbound Circulating Toxin**:
    * **Human Tetanus Immunoglobulin (HTIG)**: **3,000 to 6,000 units IM single dose**, infiltrated partially around the wound. Toxin already fixed to neural tissue is unaffected.
@@ -594,7 +594,7 @@ Virion assembly & budding ──► Cytopathic lysis & CD4+ T-Lymphocyte Apoptos
 * Atypical recurrent aphthous stomatitis (Major aphthae / Sutton's disease), HSV-1 stomatitis, Herpes Zoster (Ramsay Hunt syndrome), Cytomegalovirus oral ulcers, salivary gland disease (parotid swelling)."""
             },
             {
-                "title": "5. Comprehensive Antiretroviral Therapy (ART) & Dental Care",
+                "title": "5. Antiretroviral Therapy (ART) & Dental Care",
                 "content": """### A. Antiretroviral Therapy Regimens
 * **Standard First-Line Triple-Drug Therapy**:
   * **2 NRTIs (Nucleoside Reverse Transcriptase Inhibitors)**: **Tenofovir Disoproxil Fumarate (TDF 300 mg)** + **Lamivudine (3TC 300 mg)** (or Emtricitabine FTC).
@@ -739,7 +739,7 @@ Compensatory Kussmaul Respiration
 (Rapid, deep sighing breathing to blow off CO2)
 ```
 
-### Evidence-Based Management Protocol for DKA
+### Management of DKA
 1. **Fluid Resuscitation (First Priority!)**:
    * 1st hour: 1.0 to 1.5 Liters of **0.9% Normal Saline** IV.
    * Subsequent hours: 250–500 mL/hr of 0.45% or 0.9% Saline based on hydration and sodium levels.
@@ -767,7 +767,7 @@ Compensatory Kussmaul Respiration
 * **Burning Mouth Syndrome (Glossopyrosis)**: Neuropathic burning sensation of tongue and oral mucosa."""
             },
             {
-                "title": "5. Chairside Dental Management Protocol",
+                "title": "5. Dental Management",
                 "content": """1. **Appointment Timing**: Schedule appointments **in the morning**, approximately **1 to 2 hours after breakfast and normal morning insulin/oral medications**. This coincides with peak glycemic stability and avoids peak insulin troughs.
 2. **Preoperative Glycemic Evaluation**:
    * Routine screening question: *"What was your last blood sugar and your last HbA1c?"*

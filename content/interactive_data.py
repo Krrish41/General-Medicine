@@ -4,8 +4,8 @@ Interactive data presets, comparison pairs, and spotters for General Medicine.
 """
 
 CLASSIFICATION_PRESETS = {
-    "chap1": {
-        "title": "Interactive Hepatitis B Serology Explorer",
+    "chap1_viral_hepatitis": {
+        "title": "Hepatitis B Serology",
         "types": [
             {
                 "name": "Acute HBV (Early / Highly Infectious)",
@@ -39,8 +39,8 @@ CLASSIFICATION_PRESETS = {
             }
         ]
     },
-    "chap2": {
-        "title": "Interactive Shock Hemodynamics Explorer",
+    "chap20_shock_and_cpr": {
+        "title": "Shock Hemodynamics",
         "types": [
             {
                 "name": "Hypovolemic Shock",

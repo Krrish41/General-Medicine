@@ -2,18 +2,18 @@
 
 # General Medicine Pro
 
-**Paper II · Medicine** in the [BDS Clinical Vault](https://krrish41.github.io/bds-vault/): Internal medicine diagnostics: modified Duke criteria for IE, Jones criteria, viral hepatitis, diabetic ketoacidosis, and chairside pharmacotherapy.
+**Year III** in the [BDS Clinical Vault](https://krrish41.github.io/bds-vault/): Hepatitis and cirrhosis, heart disease, endocarditis, diabetes, leukaemias, kidney disease, infections, facial palsy and emergencies.
 
-**[Open the website](https://krrish41.github.io/General-Medicine/)** · **[Download the notes as a PDF](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf)** · [Read them as Markdown](General_Medicine_Master_Notes.md)
+**[Open the website](https://krrish41.github.io/General-Medicine/)**, **[download the notes as a PDF](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf)** or [read them as Markdown](General_Medicine_Master_Notes.md).
 
 If these notes help you, please [star the BDS Clinical Vault repository](https://github.com/Krrish41/bds-vault). It helps other students find it.
 
 ## What is inside
 
 - **21 topics**, each written as a 15-mark university answer.
-- A plain-language explanation, classifications, a labelled diagram, viva questions and flashcards for each topic.
-- A rapid revision cheat sheet with the definitions, classifications and numbers that examiners ask for.
-- **Voice Walk** (reads the notes aloud), **Exam Simulator** (25 minutes, marked part by part), **Spotters** and a focus timer.
+- Simple words, types, labelled diagrams, viva questions and flashcards, wherever the topic has them.
+- A cheat sheet with the definitions, classifications and numbers that examiners ask for.
+- **Voice Walk** reads the notes aloud. **Exam** gives you 25 minutes and marks part by part. **Spotters** hides the labels of a drawing.
 - Your progress and your own notes are saved in your browser only. There is no account.
 - Works on a phone, tablet or laptop, in dark or light mode.
 
@@ -32,7 +32,7 @@ If these notes help you, please [star the BDS Clinical Vault repository](https:/
 | Neurology | 1 |
 | Neurology & Infectious Diseases | 1 |
 | Critical Care & Emergency Medicine | 1 |
-| Rapid Revision & Cheat Sheet | 1 |
+| Cheat sheet | 1 |
 
 <!-- keep -->
 ## 15-Mark University Examination Structure

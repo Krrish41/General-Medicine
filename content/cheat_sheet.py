@@ -8,9 +8,10 @@ Consolidated General Medicine Exam Compendium (Chapters 1-20)
 CHAPTERS = [
     {
         "id": "chap21_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: High-Yield Clinical Matrices, Emergency Dosages & Chairside Protocols",
-        "badge": "Rapid Revision Master Cheat Sheet",
-        "category": "Rapid Revision & Cheat Sheet",
+        "title": "Cheat sheet: Key Tables, Emergency Doses & Chairside Steps",
+        "address": "rapid-revision-master-cheat-sheet-high-yield-clinical-matrices-emergency-dosages-chairside-protocols",
+        "badge": "Cheat sheet",
+        "category": "Cheat sheet",
         "reading_time": "20 min read",
         "key_points": [
             "In cardiac arrest, Adrenaline dose is 1 mg IV/IO (1:10,000) every 3-5 mins; in anaphylaxis, Adrenaline dose is 0.5 mg IM (1:1,000) into the anterolateral mid-thigh.",
@@ -35,7 +36,7 @@ CHAPTERS = [
         ],
         "sections": [
             {
-                "title": "1. Cardiovascular & Resuscitation Core Matrices",
+                "title": "1. Heart and Resuscitation",
                 "content": """### Adult Advanced Cardiac Life Support (ACLS Standard)
 * **Shockable Rhythms (Ventricular Fibrillation / Pulseless VT):**
   * Defibrillation: Initial shock (120-200 J biphasic; 360 J monophasic). Resume CPR immediately for 2 minutes.
@@ -75,7 +76,7 @@ CHAPTERS = [
 * **Class IV:** Inability to carry on any physical activity without discomfort. Symptoms of heart failure present even at rest."""
             },
             {
-                "title": "2. Gastrointestinal & Hepatology Diagnostic Matrices",
+                "title": "2. Gut and Liver",
                 "content": """### Child-Pugh Classification for Cirrhosis Severity
 * *Mnemonic:* **P**our **A**nother **B**eer **A**t **E**leven (**P**T/INR, **A**scites, **B**ilirubin, **A**lbumin, **E**ncephalopathy).
 | Parameter | 1 Point | 2 Points | 3 Points |
@@ -94,7 +95,7 @@ CHAPTERS = [
 ### Model for End-Stage Liver Disease (MELD Score)
 * Formula: MELD = 3.78 × ln(Bilirubin) + 11.2 × ln(INR) + 9.57 × ln(Creatinine) + 6.43. Scores range from 6 to 40; used globally for liver transplant prioritization.
 
-### Hepatitis B Serological Interpretation Matrix
+### Reading Hepatitis B Serology
 | Clinical State | HBsAg | Anti-HBs | Anti-HBc IgM | Anti-HBc IgG | HBeAg | Anti-HBe | Clinical Interpretation |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Acute Infection (Early)** | **(+)** | (-) | **(+)** | (-) | **(+)** | (-) | Highly infectious acute hepatitis |
@@ -105,8 +106,8 @@ CHAPTERS = [
 | **Vaccinated (Artificially Immune)**| (-) | **(+)** | **(-)** | **(-)** | (-) | (-) | **Anti-HBs (+) ONLY**; Anti-HBc strictly negative |"""
             },
             {
-                "title": "3. Hematology, Anemias & Coagulation Matrices",
-                "content": """### Comparative Matrix: Acute vs. Chronic Leukemias
+                "title": "3. Blood, Anemias and Coagulation",
+                "content": """### Acute vs. Chronic Leukemias
 | Feature | Acute Myeloid (AML) | Acute Lymphoblastic (ALL) | Chronic Myeloid (CML) | Chronic Lymphocytic (CLL) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Peak Age** | Adults (> 60 yrs) | Children (2-5 yrs) | Adults (40-60 yrs) | Elderly (> 65 yrs) |
@@ -153,7 +154,7 @@ CHAPTERS = [
 | **Clinical Presentation** | **Kussmaul breathing**, acetone breath, abdominal pain | Profound dehydration, stupor, coma, focal deficits |
 | **Fluid Deficit** | ~5-7 Liters (100 mL/kg) | **Severe: ~8-12 Liters (100-200 mL/kg)** |
 
-### Thyroid Emergency Protocol: Thyroid Storm vs. Myxedema Coma
+### Thyroid Emergencies: Thyroid Storm vs. Myxedema Coma
 * **Thyroid Storm (Thyrotoxic Crisis):**
   1. **Propylthiouracil (PTU):** 500-1000 mg loading orally/NG tube, then 250 mg every 4 hours (blocks hormone synthesis and peripheral T₄ → T₃ conversion).
   2. **Lugol's Iodine / SSKI:** Give **1 hour AFTER PTU** (prevents iodine from serving as new hormone substrate).
@@ -186,7 +187,7 @@ CHAPTERS = [
 * **Stage 2:** Serum Cr 2.0-2.9× baseline; Urine output < 0.5 mL/kg/h for ≥ 12 hours.
 * **Stage 3:** Serum Cr 3.0× baseline OR ≥ 4.0 mg/dL OR initiation of RRT; Urine output < 0.3 mL/kg/h for ≥ 24 hours or Anuria for ≥ 12 hours.
 
-### Arterial Blood Gas (ABG) & Acid-Base Interpretation Matrix
+### Reading an Arterial Blood Gas (ABG)
 * **Reference Values:** pH = 7.35 - 7.45, PaCO₂ = 35 - 45 mmHg, HCO₃⁻ = 22 - 26 mEq/L.
 * **Serum Anion Gap Formula:** AG = Na⁺ - (Cl⁻ + HCO₃⁻) (Normal: 8 - 12 mEq/L).
 | Primary Disturbance | Primary Change | Compensatory Response | Common Clinical Etiologies |

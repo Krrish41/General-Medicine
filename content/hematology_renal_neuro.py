@@ -20,7 +20,7 @@ CHAPTERS = [
             "Leukemias are a heterogenous group of malignant neoplastic disorders of hematopoietic stem cells characterized by the uncontrolled, abnormal proliferation and accumulation of immature or mature leukocytes in the bone marrow, peripheral blood, and reticuloendothelial organs.",
             "Classification based on cell lineage (Lymphoid vs Myeloid) and clinical tempo (Acute: rapid accumulation of blast cells ≥ 20% in marrow, rapidly fatal without therapy; Chronic: slower accumulation of mature, differentiated abnormal leukocytes).",
             "Acute Myeloid Leukemia (AML): Adult predominance (median age 65); Auer rods (fused azurophilic granules in cytoplasm) pathognomonic; high propensity for leukemic tissue infiltration, especially gingival enlargement (AML M4/M5 myelomonocytic/monocytic subtypes).",
-            "Chronic Myelogenous Leukemia (CML): Driven by the **Philadelphia Chromosome**—balanced reciprocal translocation t(9;22)(q34;q11) creating the **BCR-ABL1 fusion oncogene** with constitutive tyrosine kinase activity; first-line therapy: Tyrosine Kinase Inhibitors (TKIs: Imatinib, Nilotinib, Dasatinib).",
+            "Chronic Myelogenous Leukemia (CML): Driven by the **Philadelphia Chromosome**, balanced reciprocal translocation t(9;22)(q34;q11) creating the **BCR-ABL1 fusion oncogene** with constitutive tyrosine kinase activity; first-line therapy: Tyrosine Kinase Inhibitors (TKIs: Imatinib, Nilotinib, Dasatinib).",
             "Triad of Bone Marrow Failure: 1. Anemia (fatigue, pallor), 2. Thrombocytopenia (petechiae, spontaneous bleeding, ecchymoses), 3. Neutropenia / Functional Granulocytopenia (recurrent infections, fever, oral ulcerations).",
             "Cardinal Oral Manifestations: Severe, generalized, boggy, bluish-red **Gingival Hyperplasia / Enlargement** (often the primary presenting sign of AML in the dental clinic!), spontaneous gingival hemorrhage, deep mucosal ulcerations, periodontal ligament necrosis with rapid tooth loosening.",
             "Dental Management Cutoffs: Absolute Neutrophil Count (**ANC < 1,000 /mm³**: defer invasive procedures or provide mandatory broad-spectrum prophylactic antibiotic cover); Platelet Count (**< 50,000 /mm³**: defer elective surgery; if < 40,000–50,000 /mm³ and urgent extractions required: arrange pre-op and post-op platelet transfusions)."
@@ -60,7 +60,7 @@ ACUTE MYELOID LEUKEMIA         CHRONIC MYELOGENOUS LEUKEMIA     ACUTE LYMPHOBLAS
                 "content": """### A. Acute Myeloid Leukemia (AML)
 * **Epidemiology**: Median age 65 years; uncommon in children.
 * **Pathogenesis**: Block in myeloid differentiation with uncontrolled proliferation of immature **myeloblasts** (≥ 20% in bone marrow according to WHO criteria).
-* **Cytological Hallmark**: **Auer Rods**—needle-shaped or spindle-shaped azurophilic cytoplasmic inclusion bodies formed by the crystallization of fused lysosomal granules containing myeloperoxidase (pathognomonic for AML).
+* **Cytological Hallmark**: **Auer Rods**, needle-shaped or spindle-shaped azurophilic cytoplasmic inclusion bodies formed by the crystallization of fused lysosomal granules containing myeloperoxidase (pathognomonic for AML).
 * **Clinical Manifestations**: Abrupt, stormy onset. Profound pallor, weakness, bone pain, petechiae, spontaneous mucosal bleeding, high swinging fevers with opportunistic infections, and hepatosplenomegaly.
 
 ### B. Chronic Myelogenous Leukemia (CML)
@@ -116,7 +116,7 @@ ACUTE MYELOID LEUKEMIA         CHRONIC MYELOGENOUS LEUKEMIA     ACUTE LYMPHOBLAS
 * **Cytogenetics / FISH**: Detects the t(9;22) translocation (*BCR-ABL1*) in CML and PML-RARA t(15;17) in Acute Promyelocytic Leukemia (APL)."""
             },
             {
-                "title": "5. Comprehensive Oncological Management Protocols",
+                "title": "5. Cancer Treatment",
                 "content": """### A. Acute Myeloid Leukemia (AML)
 1. **Remission Induction Chemotherapy (The '7+3' Regimen)**:
    * **Cytarabine (Ara-C)**: 100–200 mg/m²/day continuous IV infusion for **7 consecutive days**.
@@ -143,7 +143,7 @@ ACUTE MYELOID LEUKEMIA         CHRONIC MYELOGENOUS LEUKEMIA     ACUTE LYMPHOBLAS
 | **Platelet 20,000 – 50,000 /mm³** | Moderate Bleeding Risk | Defer elective extractions. For urgent extractions: Consult hematologist; **preoperative Platelet Transfusion** (aim for > 50,000 /mm³). |
 | **Platelet < 20,000 /mm³** | Severe Spontaneous Bleeding | Strictly avoid all invasive dental procedures. Spontaneous oral bleeding requires systemic platelet transfusion + local antifibrinolytics. |
 
-### Practical Chairside Protocol
+### In the Dental Chair
 1. **Pre-Chemotherapy Oral Clearance**: Before the patient begins intensive induction chemotherapy, perform a comprehensive oral examination and extract all hopeless, fractured, or deeply carious teeth (at least 10–14 days before chemotherapy to allow mucosal epithelialization).
 2. **Pain & Infection Management**:
    * Avoid all Aspirin and NSAIDs (inhibit platelets and worsen bleeding); use Paracetamol (max 2 g/day).
@@ -347,7 +347,7 @@ UREMIC STOMATITIS
 ```
 Left Motor Cortex                         Right Motor Cortex
        │        \\                               /       │
-       │         \                             /        │
+       │         \\                             /        │
        │          ──────┐               ┌──────         │
        ▼                ▼               ▼               ▼
 Left Facial Nucleus (Upper)            Right Facial Nucleus (Upper)
@@ -390,7 +390,7 @@ Left Facial Nucleus (Lower)            Right Facial Nucleus (Lower)
 4. **Lesion at Geniculate Ganglion**: All above PLUS **Loss of Lacrimation (Dry Eye: Xerophthalmia)** due to involvement of the Greater Petrosal Nerve; tested via **Schirmer's Test**."""
             },
             {
-                "title": "4. Comprehensive Medical Management & Eye Protection",
+                "title": "4. Medical Management & Eye Protection",
                 "content": """### A. Pharmacotherapy (Initiate Within 72 Hours)
 1. **Oral Corticosteroids (First-Line Therapy - Class I Evidence)**:
    * **Prednisolone**: **60 mg orally once daily for 5 days**, followed by a daily 10 mg reduction taper over the subsequent 5 days (Total 10 days).
@@ -619,7 +619,7 @@ VASCULITIS & THROMBOSIS OF CEREBRAL VESSELS     OBSTRUCTION OF CSF OUTFLOW AT AR
             },
             {
                 "title": "3. Management of Specific Shock Syndromes",
-                "content": """### A. Anaphylactic Shock Protocol (Immediate Dental Chair Emergency!)
+                "content": """### A. Anaphylactic Shock Protocol (in the Dental Chair)
 * Sudden Type I IgE hypersensitivity (penicillins, latex, local anesthetics, chlorhexidine).
 * Presents with acute bronchospasm, laryngeal stridor, generalized urticaria, facial angioedema, and sudden profound hypotension.
 1. **Immediate Epinephrine (First-Line Life Saver!)**:

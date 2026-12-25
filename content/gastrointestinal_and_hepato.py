@@ -55,7 +55,7 @@ HBV Virion enters hepatocyte via NTCP receptor
 Uncoating & transport of relaxed circular DNA to nucleus
                │
                ▼
-Conversion to Covalently Closed Circular DNA (cccDNA) — persistent nuclear reservoir
+Conversion to Covalently Closed Circular DNA (cccDNA), persistent nuclear reservoir
                │
                ▼
 Transcription of pre-genomic RNA & viral translation
@@ -110,7 +110,7 @@ Host Cytotoxic CD8+ T-Lymphocytes recognize viral epitopes
   * **Prothrombin Time (PT / INR)**: The most sensitive and critical prognostic marker of synthetic liver function. A prolonged PT (INR > 1.5) heralds acute liver failure!"""
             },
             {
-                "title": "5. Comprehensive Medical Management & Prevention",
+                "title": "5. Medical Management & Prevention",
                 "content": """### A. Acute Viral Hepatitis Management
 * **Conservative Supportive Care**:
   * Physical rest titrated to fatigue; prolonged bed rest is unnecessary once symptoms improve.
@@ -268,7 +268,7 @@ Increased Intracranial Pressure (ICP) ──► Brainstem Herniation (Leading ca
     5. Serum Bilirubin > 17.5 mg/dL (300 mcmol/L)."""
             },
             {
-                "title": "5. Comprehensive Intensive Care & Medical Management",
+                "title": "5. Intensive Care & Medical Management",
                 "content": """### A. General Intensive Care Resuscitation
 1. **Airway Management**: Elective endotracheal intubation for Grade 3 or 4 encephalopathy to prevent pulmonary aspiration and control hypercapnia.
 2. **Hemodynamics**: Maintain Mean Arterial Pressure (MAP) ≥ 75 mmHg and Cerebral Perfusion Pressure (CPP) 60–80 mmHg. Fluid resuscitation with balanced crystalloids; first-line vasopressor is **Noradrenaline** (Norepinephrine).
@@ -316,7 +316,7 @@ Increased Intracranial Pressure (ICP) ──► Brainstem Herniation (Leading ca
         "must_draw": "Biochemical flowchart of colonic ammonia production, hepatic urea cycle bypass, blood-brain barrier transit, astrocyte glutamine swelling, and the ion-trapping mechanism of Lactulose.",
         "viva_questions": [
             "Why is protein NOT permanently restricted in hepatic encephalopathy today? (Answer: Protein-calorie malnutrition accelerates muscle wasting; skeletal muscle is crucial for peripheral ammonia detoxification. Provide 1.2–1.5 g/kg/day of protein once acute crisis stabilizes).",
-            "What is the difference between asterixis and tremors? (Answer: Asterixis is negative myoclonus—a sudden brief loss of postural tone followed by a rapid compensatory recovery flick—not a rhythmic oscillation).",
+            "What is the difference between asterixis and tremors? (Answer: Asterixis is negative myoclonus, a sudden brief loss of postural tone followed by a rapid compensatory recovery flick, not a rhythmic oscillation).",
             "Why must sedatives and benzodiazepines be strictly avoided in patients with liver failure? (Answer: Impaired hepatic clearance leads to drug accumulation, and baseline up-regulated cerebral GABA receptors cause catastrophic coma).",
             "What is the role of Rifaximin in HE? (Answer: Eradicates ammoniagenic bacterial flora in the colon with negligible systemic absorption)."
         ]
@@ -490,7 +490,7 @@ Calculated using a logarithmic formula incorporating: **Serum Bilirubin, Serum C
             "Pathophysiology of Kwashiorkor edema: Inadequate dietary protein with preserved carbohydrate intake stimulates insulin, suppressing lipolysis. Severe hypoalbuminemia (< 2.0 g/dL) causes loss of plasma oncotic pressure, driving generalized extracellular fluid extravasation.",
             "Pathophysiology of Marasmus: Chronic total starvation leads to low insulin and elevated cortisol, driving massive mobilization of subcutaneous fat and skeletal muscle proteolysis for gluconeogenesis, producing the classical 'skin and bones' appearance.",
             "Key clinical signs of Kwashiorkor: 'Moon face', 'flaky paint' dermatosis, 'flag sign' alternating hair pigmentation, hepatomegaly due to fatty infiltration.",
-            "WHO 10-Step 3-Phase Management Protocol: Phase 1: Stabilization (Days 1–7: hypoglycemia, hypothermia, dehydration with ReSoMal, F-75 milk), Phase 2: Transition (Days 8–14: F-100 milk), Phase 3: Rehabilitation (Weeks 2–6: catch-up growth)."
+            "WHO Management: 10 Steps in 3 Phases: Phase 1: Stabilization (Days 1–7: hypoglycemia, hypothermia, dehydration with ReSoMal, F-75 milk), Phase 2: Transition (Days 8–14: F-100 milk), Phase 3: Rehabilitation (Weeks 2–6: catch-up growth)."
         ],
         "clinical_pearl": "NEVER refeed a child with severe acute malnutrition aggressively with high protein or high sodium. Sudden carbohydrate loads trigger massive intracellular shifts of phosphate, potassium, and magnesium (**Refeeding Syndrome**), causing acute fatal congestive heart failure and cardiac arrest. Always begin with low-protein, low-sodium F-75 formula.",
         "sections": [
@@ -541,13 +541,13 @@ NO EDEMA (Marasmus)                             Marked reduction in oncotic pres
                                                 GENERALIZED PITTING EDEMA (Kwashiorkor)
 ```
 
-**Layman's Explanation**: Imagine your body as a car. In **Marasmus**, there is no fuel of any kind coming in (total starvation). The engine has to burn whatever it has—first the fat stored in the gas tank, then the metal parts of the frame (muscles)—until only the skeletal chassis remains. In **Kwashiorkor**, you are pouring sugar water into the tank (carbohydrates) but no engine oil (protein). The engine gets fooled by the sugar into thinking everything is fine, so it does not burn fat, but the liver cannot build the vital blood proteins needed to keep fluid inside the pipes. The fluid leaks out into the body tissues, swelling the child with water like a balloon (edema)."""
+**Layman's Explanation**: Imagine your body as a car. In **Marasmus**, there is no fuel of any kind coming in (total starvation). The engine has to burn whatever it has, first the fat stored in the gas tank, then the metal parts of the frame (muscles), until only the skeletal chassis remains. In **Kwashiorkor**, you are pouring sugar water into the tank (carbohydrates) but no engine oil (protein). The engine gets fooled by the sugar into thinking everything is fine, so it does not burn fat, but the liver cannot build the vital blood proteins needed to keep fluid inside the pipes. The fluid leaks out into the body tissues, swelling the child with water like a balloon (edema)."""
             },
             {
                 "title": "3. Clinical Features & Diagnostic Contrasts",
                 "content": """### Clinical Signs of Kwashiorkor
 * **Edema**: Cardinal feature; begins in feet and ankles (bilateral pedal pitting edema), progressing to legs, hands, and periorbital tissues.
-* **Facies**: 'Moon face'—rounded, puffy, edematous cheeks.
+* **Facies**: 'Moon face', rounded, puffy, edematous cheeks.
 * **Psychological State**: Apathetic, miserable, irritable, lethargic, constantly whining, unresponsive to play.
 * **Cutaneous Manifestations ('Flaky Paint' Dermatosis)**: Hyperpigmented patches that crack, desquamate, and peel off like dried outdoor paint, exposing raw, weeping hypopigmented areas underneath (seen in groin, thighs, buttocks).
 * **Hair Changes ('Flag Sign')**: Depigmentation; alternating horizontal bands of pale red/blonde and dark hair corresponding to alternating periods of poor and adequate protein intake. Hair is sparse, dry, and easily plucked out without pain.
@@ -555,13 +555,13 @@ NO EDEMA (Marasmus)                             Marked reduction in oncotic pres
 
 ### Clinical Signs of Marasmus
 * **Severe Wasting**: Loss of subcutaneous fat and muscle mass.
-* **Facies**: 'Old man' / 'Monkey facies' due to loss of buccal fat pads (**Bichat's sucking pads**—the last fat reserve to disappear).
+* **Facies**: 'Old man' / 'Monkey facies' due to loss of buccal fat pads (**Bichat's sucking pads**, the last fat reserve to disappear).
 * **Skin**: Loose, redundant, wrinkly, bag of bones appearance; prominent ribs (*rosary appearance*).
 * **Abdomen**: Protuberant or scaphoid; no hepatomegaly (no fatty liver).
 * **Appetite**: Voracious appetite (ravenous hunger), alert and anxious."""
             },
             {
-                "title": "4. WHO 10-Step 3-Phase Management Protocol",
+                "title": "4. WHO Management: 10 Steps in 3 Phases",
                 "content": """The World Health Organization (WHO) establishes three precise therapeutic phases:
 
 ### Phase 1: Initial Stabilization (Days 1 to 7)
@@ -721,7 +721,7 @@ LUMINAL     COMPRESSION                                 (Transfer)    (Transit)
 * **Forrest III**: Clean-based ulcer bed (Rebleed risk: <5%; Early hospital discharge)."""
             },
             {
-                "title": "5. Comprehensive Medical Management Protocols",
+                "title": "5. Medical Management",
                 "content": """### A. Helicobacter pylori Eradication Regimens (14 Days)
 * **First-Line: Bismuth Quadruple Therapy** (Recommended in areas of high clarithromycin resistance):
   1. **Proton Pump Inhibitor (PPI)**: Esomeprazole 40 mg orally BD (or Omeprazole 20 mg BD).

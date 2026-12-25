@@ -1,7 +1,7 @@
 {
   "name": "General Medicine Pro | BDS Clinical Vault",
   "short_name": "Medicine Pro",
-  "description": "Internal medicine diagnostics: modified Duke criteria for IE, Jones criteria, viral hepatitis, diabetic ketoacidosis, and chairside pharmacotherapy.",
+  "description": "Hepatitis and cirrhosis, heart disease, endocarditis, diabetes, leukaemias, kidney disease, infections, facial palsy and emergencies.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

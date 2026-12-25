@@ -21,7 +21,7 @@ CHAPTERS = [
             "Pathogenesis is driven by molecular mimicry: Streptococcal cell wall M-proteins share antigenic homology with human cardiac myosin, sarcolemma, and valve glycoproteins, triggering cross-reactive CD4+ T-cell and antibody attack.",
             "Revised Jones Criteria (2015 AHA Update) requires documented preceding streptococcal infection (elevated ASO titer >200-330 IU/mL or throat culture) PLUS 2 Major Criteria OR 1 Major + 2 Minor Criteria.",
             "Major Criteria (JONES): J - Joints (Migratory Polyarthritis), O - Carditis / Valvulitis (Pancarditis), N - Subcutaneous Nodules, E - Erythema Marginatum, S - Sydenham Chorea.",
-            "Pathognomonic histological lesion: The Aschoff Nodule—fibrinoid collagen necrosis surrounded by lymphocytes, plasma cells, and Anitschkow cells (caterpillar cells with wavy chromatin).",
+            "Pathognomonic histological lesion: The Aschoff Nodule, fibrinoid collagen necrosis surrounded by lymphocytes, plasma cells, and Anitschkow cells (caterpillar cells with wavy chromatin).",
             "Mitral valve is the most frequently affected valve (65-70%), followed by Aortic valve (25%); leads to chronic fibrotic thickening, chordal shortening, and commissural fusion ('fish-mouth' / 'button-hole' mitral stenosis).",
             "Secondary prophylaxis: Intramuscular Benzathine Penicillin G (1.2 million units IM every 3 to 4 weeks); duration depends on carditis presence (up to age 21 or 10 years for carditis, up to age 40 or lifelong for carditis with persistent valvular disease)."
         ],
@@ -29,7 +29,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Definition, Epidemiology & Molecular Mimicry",
-                "content": """**Definition**: Acute Rheumatic Fever (ARF) is a non-suppurative, delayed systemic autoimmune inflammatory disease affecting collagen connective tissues—predominantly the heart, joints, central nervous system, skin, and subcutaneous tissues—occurring as a delayed complication of pharyngeal infection with *Streptococcus pyogenes* (Group A Beta-Hemolytic Streptococcus).
+                "content": """**Definition**: Acute Rheumatic Fever (ARF) is a non-suppurative, delayed systemic autoimmune inflammatory disease affecting collagen connective tissues, predominantly the heart, joints, central nervous system, skin, and subcutaneous tissues, occurring as a delayed complication of pharyngeal infection with *Streptococcus pyogenes* (Group A Beta-Hemolytic Streptococcus).
 
 ### Epidemiology
 * Peak incidence: Children aged 5 to 15 years (rare < 3 years and adults).
@@ -132,7 +132,7 @@ Decades of recurrent low-grade inflammation cause progressive valvular fibrosis:
 * **MacCallum's Patch**: A roughened, corrugated fibrotic plaque in the posterior wall of the left atrium caused by chronic turbulent jet regurgitation."""
             },
             {
-                "title": "5. Comprehensive Management & Prophylaxis Protocols",
+                "title": "5. Management & Prophylaxis",
                 "content": """### A. Acute Phase Management
 1. **Bed Rest**: Strict bed rest until inflammatory markers (ESR, CRP) normalize and carditis stabilizes.
 2. **Eradication of Streptococcal Throat Carriage**:
@@ -191,7 +191,7 @@ Decades of recurrent low-grade inflammation cause progressive valvular fibrosis:
         "category": "Cardiovascular Medicine",
         "reading_time": "16 min read",
         "key_points": [
-            "Infective Endocarditis (IE) is a microbial infection of the endothelial surface of the heart, characterized by the formation of 'vegetations'—friable, bulky masses of platelets, fibrin, microcolonies of microorganisms, and scant inflammatory cells.",
+            "Infective Endocarditis (IE) is a microbial infection of the endothelial surface of the heart, characterized by the formation of 'vegetations', friable, bulky masses of platelets, fibrin, microcolonies of microorganisms, and scant inflammatory cells.",
             "Classification: Acute IE (virulent organisms, classically Staphylococcus aureus, attacking normal native valves, rapid destruction, fatal in days) vs Subacute IE (low-virulence organisms, classically Streptococcus viridans / oral streptococci, attacking previously diseased/prosthetic valves, indolent course).",
             "Pathogenetic Triad: Endothelial injury ──► Non-Bacterial Thrombotic Endocarditis (NBTE platelet-fibrin nidus) ──► Transient Bacteremia (dental extraction, flossing) ──► Bacterial Adherence & Vegetation Formation.",
             "Diagnostic Standard: Modified Duke Criteria requires 2 Major, or 1 Major + 3 Minor, or 5 Minor Criteria (Major: Typical blood culture positive from 2 separate venipunctures + Positive 2D-Echocardiogram showing oscillating intracardiac vegetation/abscess/dehiscence).",
@@ -203,7 +203,7 @@ Decades of recurrent low-grade inflammation cause progressive valvular fibrosis:
         "sections": [
             {
                 "title": "1. Definition, Classification & Microbiology",
-                "content": """**Definition**: Infective Endocarditis (IE) is an invasive microbial colonization of the cardiac endocardium—predominantly involving heart valves (native or prosthetic), chordae tendineae, or mural endocardium—characterized by the pathognomonic development of **vegetations** and associated with persistent bacteremia, valve destruction, septic embolization, and immune complex phenomena.
+                "content": """**Definition**: Infective Endocarditis (IE) is an invasive microbial colonization of the cardiac endocardium, predominantly involving heart valves (native or prosthetic), chordae tendineae, or mural endocardium, characterized by the pathognomonic development of **vegetations** and associated with persistent bacteremia, valve destruction, septic embolization, and immune complex phenomena.
 
 ### Classification: Acute vs Subacute Infective Endocarditis
 | Parameter | Acute Infective Endocarditis | Subacute Infective Endocarditis (SBE) |
@@ -287,7 +287,7 @@ Avascular sanctuary shields bacteria from host neutrophils, antibodies & antibio
   * **Transesophageal Echocardiography (TEE)**: Sensitivity >95%; investigation of choice for prosthetic valves, suspected annular abscesses, or bacteremia with negative TTE."""
             },
             {
-                "title": "5. Comprehensive Medical Management & Surgical Indications",
+                "title": "5. Medical Management & Surgical Indications",
                 "content": """### A. Antimicrobial Pharmacotherapy (Bactericidal & Prolonged)
 * Blood cultures (3 sets from separate venipuncture sites over 1 hour) MUST be drawn BEFORE administering antibiotics.
 * **Empiric Therapy for Native Valve Acute IE**:
@@ -461,7 +461,7 @@ COMPLETE CORONARY OCCLUSION ──► Transmural Ischemia (ST-Elevation MI)
             },
             {
                 "title": "4. Emergency Resuscitation & Reperfusion Strategies",
-                "content": """### Initial Emergency Protocol: The 'MONA-B' Bundle
+                "content": """### First Emergency Steps: MONA-B
 1. **Aspirin**: **300 mg orally CHEWED immediately** (rapid buccal absorption; inhibits thromboxane A2).
 2. **P2Y12 Receptor Inhibitor (Dual Antiplatelet Therapy - DAPT)**: **Ticagrelor 180 mg loading dose** (or Prasugrel 60 mg, or Clopidogrel 600 mg).
 3. **Nitrates**: **Sublingual Nitroglycerin (0.4 mg)** every 5 minutes (up to 3 doses) for ischemic pain. *Contraindications: Systolic BP < 90 mmHg, suspected Right Ventricular MI, or recent use of Phosphodiesterase-5 inhibitors (Sildenafil within 24h)*.
@@ -649,8 +649,8 @@ Secreted by ventricular cardiomyocytes in response to excessive wall stretch and
 * **Symptomatic Congestion Control**: Loop diuretics (**Furosemide 40–80 mg IV/oral**) titrated to achieve euvolemia.
 
 ### B. First-Line Antihypertensive Classes (The 'A-C-D' Rule)
-* **A**: ACE Inhibitors (Ramipril, Enalapril) or ARBs (Telmisartan, Losartan) — Drug of choice in Diabetics and Chronic Kidney Disease with proteinuria.
-* **C**: Calcium Channel Blockers (Amlodipine 5–10 mg OD) — Highly effective in elderly and black populations.
+* **A**: ACE Inhibitors (Ramipril, Enalapril) or ARBs (Telmisartan, Losartan): Drug of choice in Diabetics and Chronic Kidney Disease with proteinuria.
+* **C**: Calcium Channel Blockers (Amlodipine 5–10 mg OD), Highly effective in elderly and black populations.
 * **D**: Thiazide-like Diuretics (Chlorthalidone 12.5–25 mg OD, Indapamide)."""
             },
             {

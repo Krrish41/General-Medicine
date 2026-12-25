@@ -161,15 +161,15 @@ def generate_svg_schematic(ch_id, title):
             <rect x="40" y="65" width="345" height="38" fill="#991b1b" rx="10"/>
             <text x="212" y="90" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">5 MAJOR CRITERIA (J•O•N•E•S)</text>
             <text x="60" y="130" fill="#fca5a5" font-size="12" font-weight="700">J</text>
-            <text x="80" y="130" fill="#cbd5e1" font-size="11.5">— Joint Involvement (Migratory Polyarthritis)</text>
+            <text x="80" y="130" fill="#cbd5e1" font-size="11.5">Joint Involvement (Migratory Polyarthritis)</text>
             <text x="60" y="165" fill="#fca5a5" font-size="12" font-weight="700">O</text>
-            <text x="80" y="165" fill="#cbd5e1" font-size="11.5">— &hearts; Carditis &amp; Valvulitis (Pancarditis / Carey-Coombs)</text>
+            <text x="80" y="165" fill="#cbd5e1" font-size="11.5">Carditis &amp; Valvulitis (Pancarditis / Carey-Coombs)</text>
             <text x="60" y="200" fill="#fca5a5" font-size="12" font-weight="700">N</text>
-            <text x="80" y="200" fill="#cbd5e1" font-size="11.5">— Nodules (Painless Subcutaneous Extensor Nodules)</text>
+            <text x="80" y="200" fill="#cbd5e1" font-size="11.5">Nodules (Painless Subcutaneous Extensor Nodules)</text>
             <text x="60" y="235" fill="#fca5a5" font-size="12" font-weight="700">E</text>
-            <text x="80" y="235" fill="#cbd5e1" font-size="11.5">— Erythema Marginatum (Serpentine evanescent rash)</text>
+            <text x="80" y="235" fill="#cbd5e1" font-size="11.5">Erythema Marginatum (Serpentine evanescent rash)</text>
             <text x="60" y="270" fill="#fca5a5" font-size="12" font-weight="700">S</text>
-            <text x="80" y="270" fill="#cbd5e1" font-size="11.5">— Sydenham Chorea (St. Vitus dance, rapid purposeless)</text>
+            <text x="80" y="270" fill="#cbd5e1" font-size="11.5">Sydenham Chorea (St. Vitus dance, rapid purposeless)</text>
 
             <!-- Minor Criteria & Evidence -->
             <rect x="415" y="65" width="345" height="250" fill="#1e293b" stroke="#38bdf8" rx="10"/>
@@ -238,7 +238,7 @@ def generate_svg_schematic(ch_id, title):
 LAYMAN_ANALOGIES = {
     "chap1_viral_hepatitis": {
         "title": "The City Waterworks and the Infiltration Agent",
-        "analogy": "Think of your liver as the central chemical purification plant of a mega-city. Hepatitis viruses are like sabotaging hackers that sneak into the plant. Intriguingly, the viruses themselves don't dynamite the machinery; instead, your body's own over-zealous security guards (killer T-cells) spot the infected factory workers (hepatocytes) and blow up the entire assembly line to contain the breach. The 'window period' is like when the intruder's original fingerprints have been wiped clean, but the city's specialized detectives haven't finished forging the permanent neutralizing handcuff antibodies yet — during this blackout, only the temporary crime-scene tape (IgM antibodies) reveals that a break-in occurred."
+        "analogy": "Think of your liver as the central chemical purification plant of a mega-city. Hepatitis viruses are like sabotaging hackers that sneak into the plant. Intriguingly, the viruses themselves don't dynamite the machinery; instead, your body's own over-zealous security guards (killer T-cells) spot the infected factory workers (hepatocytes) and blow up the entire assembly line to contain the breach. The 'window period' is like when the intruder's original fingerprints have been wiped clean, but the city's specialized detectives haven't finished forging the permanent neutralizing handcuff antibodies yet; during this blackout, only the temporary crime-scene tape (IgM antibodies) reveals that a break-in occurred."
     },
     "chap2_acute_liver_failure": {
         "title": "The Chemical Waste Spill and the Clouded Brain",
@@ -248,71 +248,71 @@ LAYMAN_ANALOGIES = {
         "title": "The Sclerotic Dam and the Bursting Overflow Pipes",
         "analogy": "Healthy liver tissue is soft and porous like a natural sponge. Cirrhosis turns that sponge into tough, scarred gristle. Blood arriving from the stomach and intestines through the portal vein hits this solid dam and cannot pass. The backed-up pressure forces blood into fragile, paper-thin detour veins around the esophagus and stomach. These veins swell like overstretched water balloons (varices) that can rupture catastrophically under ordinary coughing or food swallowing."
     },
-    "chap4_pem_kwashiorkor_marasmus": {
+    "chap4_protein_energy_malnutrition": {
         "title": "The Leaking Water Tanks vs The Completely Burned Fuel Tank",
-        "analogy": "Imagine a house running out of supplies. In Marasmus, there is no food at all — both coal and bricks are missing. The body methodically burns every drop of fat and muscle to stay alive, resulting in a skeletal 'old man' appearance. In Kwashiorkor, the diet has rice or starch (calories) but zero protein (bricks). Because there is no albumin in the bloodstream to act as a molecular sponge, fluid leaks out of capillaries into tissues, producing swollen, bloated legs and a deceptive 'moon face' on a starving toddler."
+        "analogy": "Imagine a house running out of supplies. In Marasmus, there is no food at all: both coal and bricks are missing. The body methodically burns every drop of fat and muscle to stay alive, resulting in a skeletal 'old man' appearance. In Kwashiorkor, the diet has rice or starch (calories) but zero protein (bricks). Because there is no albumin in the bloodstream to act as a molecular sponge, fluid leaks out of capillaries into tissues, producing swollen, bloated legs and a deceptive 'moon face' on a starving toddler."
     },
-    "chap5_dysphagia_pud": {
+    "chap5_dysphagia_and_pud": {
         "title": "The Over-Acidic Furnace and the Protective Clay Lining",
         "analogy": "The stomach is like a brick oven burning pure battery acid to dissolve food. A thick coating of mucus and bicarbonate is the fireproof clay lining. Peptic ulcer disease happens either when the fire burns too hot (excess acid) or when a tenacious bacterium named H. pylori or NSAID painkillers strip off the protective clay, allowing the furnace's own acid to eat raw holes into the muscle wall."
     },
-    "chap6_rheumatic_fever_rhd": {
+    "chap6_rheumatic_fever": {
         "title": "The Case of Mistaken Identity and Friendly Fire",
         "analogy": "Streptococcus pyogenes (strep throat) wears a specific protein coat (M protein) that closely resembles the molecular structure of human heart valves and joint cartilage. When the immune system manufactures missile antibodies to wipe out the strep throat, those antibodies mistake the patient's own mitral valve for the bacterial invader, hammering the heart leaflets with chronic inflammatory scarring."
     },
     "chap7_infective_endocarditis": {
         "title": "Barnacles on the Damaged Propeller",
-        "analogy": "Imagine a heart valve that is slightly roughened or artificial — like a pitted ship propeller. When a dental extraction releases oral bacteria (Viridans streptococci) into the bloodstream, they stick to the rough valve surface, forming slimy, infected vegetations like barnacles. These vegetations chew through valve leaflets and throw off septic emboli like shrapnel into the brain and kidneys."
+        "analogy": "Imagine a heart valve that is slightly roughened or artificial, like a pitted ship propeller. When a dental extraction releases oral bacteria (Viridans streptococci) into the bloodstream, they stick to the rough valve surface, forming slimy, infected vegetations like barnacles. These vegetations chew through valve leaflets and throw off septic emboli like shrapnel into the brain and kidneys."
     },
-    "chap8_ischemic_heart_disease": {
+    "chap8_mi_and_ischemia": {
         "title": "The Clogged Fuel Line and the Stalling Engine",
         "analogy": "The heart muscle is a high-performance engine that works 24/7 without rest. The coronary arteries are its dedicated fuel lines. Cholesterol plaque gradually narrows the fuel line. In a heart attack (STEMI), an unstable plaque ruptures, forming a sudden blood clot that shuts the fuel line completely. Deprived of oxygen, engine cylinders begin dying within 20 minutes unless the blockage is cracked open by an emergency balloon."
     },
-    "chap9_heart_failure_hypertension": {
+    "chap9_heart_failure_and_htn": {
         "title": "The Exhausted Sump Pump and the Overloaded Pipes",
         "analogy": "In hypertension, the pipes in the house are under constant extreme pressure, forcing the central sump pump (the left ventricle) to work against heavy resistance. Over years, the pump walls thicken and eventually tire out. When the pump can no longer push blood forward, fluid backs up into the lungs like water pooling in the basement, causing nighttime breathlessness and swollen ankles."
     },
-    "chap10_congenital_heart_disease": {
+    "chap10_congenital_heart_diseases": {
         "title": "The Plumber's Mismatch in Blue Babies",
         "analogy": "In Tetralogy of Fallot, the plumbing of the newborn heart has four simultaneous flaws: a hole between ventricles (VSD), a pinched pulmonary artery, a thickened right pump, and a misaligned aorta. Because the route to the lungs is choked, unoxygenated blue blood takes the path of least resistance through the hole directly into the main artery, starving the baby's fingers and lips of oxygen."
     },
-    "chap11_enteric_fever": {
+    "chap11_typhoid_fever": {
         "title": "The Trojan Horse in the Intestinal Barracks",
         "analogy": "Salmonella typhi does not cause immediate explosive diarrhea. Instead, it behaves like a silent spy, penetrating the intestinal lining and multiplying silently inside the body's immune macrophages for 10 to 14 days before bursting into the bloodstream in a step-ladder fever wave, targeting the gut's Peyer's patches with risk of perforation."
     },
-    "chap12_syphilis_stds": {
+    "chap12_syphilis_and_stds": {
         "title": "The Great Masquerader's Three Acts",
         "analogy": "Treponema pallidum is a corkscrew spirochete that acts like a dramatic villain across three acts: Act 1 is a clean, painless sore (chancre) that deceptively heals on its own; Act 2 is a body-wide rash and snail-track ulcers teeming with spirochetes; Act 3, arriving decades later, creates destructive rubbery gummas that hollow out the palate, bone, and spinal cord."
     },
-    "chap13_diphtheria_tetanus": {
+    "chap13_bacterial_infections_dip_tet": {
         "title": "The Choking Leathery Curtain and the Locked Brakes",
         "analogy": "Diphtheria produces an exotoxin that freezes cell protein synthesis, forming a gray leathery false membrane across the throat that can suffocate a child. Tetanus, on the other hand, produces tetanospasmin, which cuts the inhibitory brake wires in the spinal cord, sending motor nerves into uncontrollable, agonizing spasms that lock the jaw shut (trismus)."
     },
-    "chap14_viral_exanthems_hiv": {
+    "chap14_viral_exanthems_and_hiv": {
         "title": "The Early Salt Grains and the Slow Defense Hijack",
         "analogy": "In measles, tiny grains of salt on a red background (Koplik spots) appear inside the mouth days before the fever breaks out onto the skin. In HIV, the virus targets the commander generals of the immune military (CD4 T-cells), slowly whittling their numbers down from 1,000 to below 200, allowing ordinary fungal and viral opportunists to run riot in the mouth."
     },
-    "chap15_diabetes_mellitus": {
+    "chap15_diabetes_and_dka": {
         "title": "Starving in a Sea of Sugar and the Acidic Fire",
         "analogy": "Insulin is the molecular key that unlocks cell doors so blood sugar can enter and be used for energy. Without insulin (Type 1 DM), cells are starving despite swimming in an ocean of glucose. In desperation, the body burns fats at a furious pace, generating acidic ketone byproducts that sour the bloodstream into life-threatening Diabetic Ketoacidosis (DKA)."
     },
-    "chap16_leukemias_oral": {
+    "chap16_leukemias": {
         "title": "The Mutinous Clone Army and the Bleeding Gums",
         "analogy": "In leukemia, the bone marrow factory is overrun by mutinous, immature blast cells that refuse to grow up or perform defense duties. As they choke the assembly line, red blood cells and platelets plummet. In the mouth, neoplastic myeloblasts physically invade the gum tissue, making the gums swell into purple, boggy pillows that bleed spontaneously at the touch of a dental mirror."
     },
-    "chap17_nephrotic_nephritic_ckd": {
+    "chap17_renal_syndromes_and_ckd": {
         "title": "The Torn Kitchen Sieve vs The Inflamed Clogged Filter",
         "analogy": "The kidney's glomerulus is like an ultra-fine kitchen sieve. In Nephrotic Syndrome, the podocyte sieve holes are stretched wide open, dumping precious albumin into the urine and causing full-body swelling (anasarca). In Nephritic Syndrome, the filter is violently inflamed and bleeding, producing dark cola-colored urine, high blood pressure, and swollen eyelids."
     },
-    "chap18_facial_palsy_headaches": {
+    "chap18_bells_palsy_and_headache": {
         "title": "The Swollen Cable in the Bone Tunnel",
         "analogy": "The facial nerve (CN VII) is a high-density fiber-optic cable that controls every facial expression. On its way to the face, it passes through an unyielding, narrow bony tunnel. In Bell's palsy, viral inflammation causes the cable to swell. Trapped against hard bone, the nerve loses blood supply, causing the entire half of the face to droop helplessly with inability to close the eye."
     },
-    "chap19_meningitis_neuro_infections": {
+    "chap19_meningitis": {
         "title": "The Infected Fortress Wall and the Stiff Neck",
         "analogy": "The meninges are the three-layered protective envelope wrapped around the brain and spinal cord. When virulent bacteria breach this sanctuary, the envelope becomes red-hot and acutely inflamed. Stretching the inflamed spinal envelope by bending the neck forward creates agonizing resistance (neck stiffness and Brudzinski's sign)."
     },
-    "chap20_shock_cpr": {
+    "chap20_shock_and_cpr": {
         "title": "The Collapsed Electrical Grid and the Mechanical Reset",
         "analogy": "Shock is not just low blood pressure; it is a profound failure of oxygen delivery to cellular powerhouses (mitochondria). In cardiac arrest, the heart's rhythm degenerates into chaotic quivering (Ventricular Fibrillation). CPR acts as an artificial mechanical pump to keep the brain alive until an electrical defibrillator can reboot the heart's pacemaker back into synchronized rhythm."
     }
@@ -321,7 +321,7 @@ LAYMAN_ANALOGIES = {
 FLASHCARDS = {
     "chap1_viral_hepatitis": [
         {"q": "What is the sole serological marker present during the Hepatitis B 'Window Period'?", "a": "Anti-HBc IgM. HBsAg has cleared and Anti-HBs has not yet reached detectable levels."},
-        {"q": "Which hepatitis virus has a 20% mortality rate in pregnant women?", "a": "Hepatitis E Virus (HEV) — due to acute fulminant hepatic necrosis in the 3rd trimester."},
+        {"q": "Which hepatitis virus has a 20% mortality rate in pregnant women?", "a": "Hepatitis E Virus (HEV), due to acute fulminant hepatic necrosis in the 3rd trimester."},
         {"q": "What is the recommended post-exposure prophylaxis for an unvaccinated dental student after an HBV needlestick?", "a": "Hepatitis B Immune Globulin (HBIG 0.06 mL/kg) within 24 hours + complete 3-dose HBV vaccine series."}
     ],
     "chap2_acute_liver_failure": [
@@ -334,18 +334,18 @@ FLASHCARDS = {
         {"q": "Name the 4 anatomical sites of portosystemic collateral circulation.", "a": "1. Gastroesophageal junction, 2. Umbilicus (Caput medusae), 3. Anorectal junction, 4. Retroperitoneum (Veins of Retzius)."},
         {"q": "What class of medication is used for primary prophylaxis of variceal hemorrhage?", "a": "Non-selective beta-blockers: Propranolol or Carvedilol (reduce cardiac output and induce splanchnic vasoconstriction)."}
     ],
-    "chap4_pem_kwashiorkor_marasmus": [
+    "chap4_protein_energy_malnutrition": [
         {"q": "What is the mandatory hallmark sign that distinguishes Kwashiorkor from Marasmus?", "a": "Bilateral pitting edema (caused by severe hypoalbuminemia due to selective protein deficiency)."},
         {"q": "Why does fatty liver develop in Kwashiorkor but not Marasmus?", "a": "Impaired synthesis of apolipoprotein B-100 prevents export of triglycerides from hepatocytes."},
         {"q": "What is the 'Flag sign' of hair in protein-energy malnutrition?", "a": "Alternating light and dark bands in hair corresponding to periods of nutritional deficiency and sufficiency."}
     ],
-    "chap5_dysphagia_pud": [
+    "chap5_dysphagia_and_pud": [
         {"q": "What is the classic first-line Triple Therapy for H. pylori eradication?", "a": "Proton Pump Inhibitor (Omeprazole 20 mg BD) + Clarithromycin (500 mg BD) + Amoxicillin (1000 mg BD) for 14 days."},
         {"q": "What is Plummer-Vinson (Paterson-Kelly) Syndrome triad?", "a": "1. Iron deficiency anemia, 2. Post-cricoid dysphagia (esophageal webs), 3. Glossitis / Koilonychia. High risk of squamous cell carcinoma."},
         {"q": "What distinguishes gastric ulcer pain from duodenal ulcer pain?", "a": "Gastric ulcer pain worsens shortly after food intake; duodenal ulcer pain is relieved by food and wakes the patient at 2 AM."}
     ],
-    "chap6_rheumatic_fever_rhd": [
-        {"q": "What are the 5 Major Jones criteria for Acute Rheumatic Fever?", "a": "J•O•N•E•S: Joint (Migratory Polyarthritis), &hearts; Carditis, Nodules (Subcutaneous), Erythema Marginatum, Sydenham Chorea."},
+    "chap6_rheumatic_fever": [
+        {"q": "What are the 5 Major Jones criteria for Acute Rheumatic Fever?", "a": "J•O•N•E•S: Joint (Migratory Polyarthritis), O drawn as a heart (Carditis), Nodules (Subcutaneous), Erythema Marginatum, Sydenham Chorea."},
         {"q": "What is the pathognomonic myocardial histopathological finding in Rheumatic Carditis?", "a": "Aschoff bodies containing plump Anitschkow cells ('caterpillar cells') and multinucleated Aschoff giant cells."},
         {"q": "What is the duration of secondary penicillin prophylaxis for RHD with persistent valvular disease?", "a": "Until age 40 years or 10 years after last attack (whichever is longer), sometimes lifelong."}
     ],
@@ -354,67 +354,67 @@ FLASHCARDS = {
         {"q": "What are Janeway lesions vs Osler nodes in Infective Endocarditis?", "a": "Janeway lesions: Painless, erythematous macules on palms/soles (septic microemboli). Osler nodes: Tender, painful violaceous nodules on finger pulps (immune complexes)."},
         {"q": "What are the 2 Major Duke Criteria for Infective Endocarditis?", "a": "1. Positive blood cultures for typical microorganisms from 2 separate blood samples. 2. Evidence of endocardial involvement on echocardiography (vegetation, abscess, new valve regurgitation)."}
     ],
-    "chap8_ischemic_heart_disease": [
+    "chap8_mi_and_ischemia": [
         {"q": "What is the definitive ECG criterion for acute STEMI in male patients under 40?", "a": "ST-segment elevation ≥ 2.5 mm in leads V2-V3 (≥ 2 mm in men ≥ 40, ≥ 1.5 mm in women), or ≥ 1 mm in any other contiguous leads."},
         {"q": "What is the golden time window for Primary Percutaneous Coronary Intervention (PCI)?", "a": "Door-to-balloon time < 90 minutes (or fibrinolysis door-to-needle time < 30 minutes if PCI not available within 120 min)."},
         {"q": "What is the MONA-B initial emergency protocol for acute MI?", "a": "Morphine, Oxygen (if SaO2 < 90%), Nitroglycerin sublingual, Aspirin 325 mg chewed, and Beta-blocker."}
     ],
-    "chap9_heart_failure_hypertension": [
+    "chap9_heart_failure_and_htn": [
         {"q": "What serum biomarker confirms the diagnosis of acute decompensated heart failure?", "a": "B-type Natriuretic Peptide (BNP > 100 pg/mL) or NT-proBNP (> 300 pg/mL)."},
         {"q": "What are the 4 guideline-directed medical therapy (GDMT) pillars for HFrEF?", "a": "1. ARNI (Sacubitril/Valsartan) or ACEi, 2. Beta-blocker (Bisoprolol/Carvedilol), 3. MRA (Spironolactone), 4. SGLT2 inhibitor (Empagliflozin)."},
         {"q": "What defines a Hypertensive Emergency vs Hypertensive Urgency?", "a": "Hypertensive Emergency: BP > 180/120 mmHg WITH acute target organ damage (encephalopathy, acute MI, pulmonary edema)."}
     ],
-    "chap10_congenital_heart_disease": [
+    "chap10_congenital_heart_diseases": [
         {"q": "What are the 4 anatomical defects in Tetralogy of Fallot?", "a": "PROV: Pulmonary stenosis, Right ventricular hypertrophy, Overriding aorta, Ventricular septal defect."},
         {"q": "Why do children with Tetralogy of Fallot instinctively squat during hypercyanotic 'tet' spells?", "a": "Squatting kinks the femoral arteries, increasing systemic vascular resistance (SVR), which forces blood from RV into the pulmonary artery instead of the aorta."},
         {"q": "What is the classic cardiac murmur heard in Patent Ductus Arteriosus (PDA)?", "a": "Continuous 'machinery' murmur heard loudest in the left infraclavicular area."}
     ],
-    "chap11_enteric_fever": [
+    "chap11_typhoid_fever": [
         {"q": "What is the diagnostic timeline acronym 'BASU' for Enteric Fever?", "a": "Week 1: Blood culture (90% positive); Week 2: Agglutination (Widal test); Week 3: Stool culture; Week 4: Urine culture."},
         {"q": "What is Faget's sign in Typhoid Fever?", "a": "Sphygmothermic dissociation (relative bradycardia despite high spiking step-ladder fever)."},
         {"q": "What is the major surgical emergency that occurs in the 3rd week of Typhoid?", "a": "Intestinal perforation of necrotic Peyer's patches in the terminal ileum."}
     ],
-    "chap12_syphilis_stds": [
+    "chap12_syphilis_and_stds": [
         {"q": "What is the drug of choice for all stages of Syphilis?", "a": "Benzathine Penicillin G (2.4 million units IM single dose for primary/secondary; weekly for 3 weeks for latent/tertiary)."},
         {"q": "What are the components of Hutchinson's Triad in Congenital Syphilis?", "a": "1. Hutchinson's teeth (screwdriver incisors & mulberry molars), 2. Interstitial keratitis, 3. Eighth nerve sensorineural deafness."},
         {"q": "What is the Jarisch-Herxheimer reaction?", "a": "An acute febrile inflammatory reaction with chills and hypotension occurring within 24 hours of initiating penicillin, due to massive spirochetal endotoxin release."}
     ],
-    "chap13_diphtheria_tetanus": [
+    "chap13_bacterial_infections_dip_tet": [
         {"q": "Why should you NEVER forcibly scrape off a Diphtheritic pseudomembrane?", "a": "It leaves a raw, actively bleeding surface and accelerates fatal systemic absorption of diphtheria exotoxin."},
         {"q": "What is Risus Sardonicus in Tetanus?", "a": "Sardonic grin produced by sustained involuntary spasm of the facial muscles (frontalis and orbicularis oris)."},
         {"q": "What is the mechanism of action of Tetanospasmin?", "a": "Cleaves synaptobrevin, blocking presynaptic release of inhibitory neurotransmitters (GABA and glycine) at motor synapses."}
     ],
-    "chap14_viral_exanthems_hiv": [
+    "chap14_viral_exanthems_and_hiv": [
         {"q": "What are Koplik's spots and when do they appear?", "a": "Pathognomonic bluish-white salt-like specks on an erythematous base opposite lower molars; appear 1-2 days before the generalized measles rash."},
         {"q": "What CD4 count defines the transition from HIV infection to clinical AIDS?", "a": "CD4 T-lymphocyte count < 200 cells/mm³ (or presence of an AIDS-defining condition such as PCP or Kaposi sarcoma)."},
         {"q": "Name 3 high-yield oral manifestations that raise clinical suspicion of undiagnosed HIV.", "a": "1. Pseudomembranous Oral Candidiasis (thrush), 2. Oral Hairy Leukoplakia (EBV on lateral tongue), 3. Kaposi Sarcoma (HHV-8 purplish palate lesions)."}
     ],
-    "chap15_diabetes_mellitus": [
+    "chap15_diabetes_and_dka": [
         {"q": "What diagnostic triad defines Diabetic Ketoacidosis (DKA)?", "a": "1. Hyperglycemia (blood glucose > 250 mg/dL), 2. Ketosis (ketonemia / ketonuria), 3. Metabolic acidosis (arterial pH < 7.30, serum bicarbonate < 18 mEq/L)."},
         {"q": "What is the first and most critical resuscitation step in managing DKA?", "a": "Aggressive IV fluid rehydration with 0.9% Normal Saline (1.0 to 1.5 L in the first hour) before starting insulin."},
         {"q": "At what serum potassium level must insulin infusion be withheld in DKA?", "a": "If K⁺ < 3.3 mEq/L, withhold insulin and administer IV potassium immediately to prevent fatal cardiac arrhythmias."}
     ],
-    "chap16_leukemias_oral": [
+    "chap16_leukemias": [
         {"q": "What is the pathognomonic cytological inclusion seen in Acute Myeloid Leukemia (AML)?", "a": "Auer rods (fused crystalline lysosomal granules in the cytoplasm of myeloblasts)."},
         {"q": "Which AML subtypes are notorious for massive leukemic gingival enlargement?", "a": "Acute Myelomonocytic (FAB M4) and Acute Monocytic Leukemia (FAB M5)."},
         {"q": "What chromosomal translocation is the hallmark of Chronic Myelogenous Leukemia (CML)?", "a": "Philadelphia chromosome: t(9;22)(q34;q11) creating the chimeric BCR-ABL1 oncogenic tyrosine kinase."}
     ],
-    "chap17_nephrotic_nephritic_ckd": [
+    "chap17_renal_syndromes_and_ckd": [
         {"q": "What defines the nephrotic range proteinuria threshold in a 24-hour urine collection?", "a": "Protein excretion > 3.5 grams per 24 hours (or spot urine protein-to-creatinine ratio > 3.0 mg/mg)."},
         {"q": "What are the pathognomonic urine microscopy findings in Nephritic Syndrome?", "a": "Dysmorphic red blood cells (RBCs) and Red Blood Cell Casts indicating active glomerulonephritis."},
         {"q": "At what GFR threshold does Chronic Kidney Disease enter Stage 5 (End-Stage Renal Disease)?", "a": "eGFR < 15 mL/min/1.73m² (indicates urgent need for renal replacement therapy: hemodialysis or renal transplant)."}
     ],
-    "chap18_facial_palsy_headaches": [
+    "chap18_bells_palsy_and_headache": [
         {"q": "How do you clinically differentiate UMN from LMN facial nerve paralysis?", "a": "LMN (Bell's palsy): Entire half of face is paralyzed including forehead wrinkling. UMN (stroke): Forehead wrinkling is preserved due to bilateral cortical innervation."},
         {"q": "What is Bell's phenomenon?", "a": "Upward and outward deviation of the eyeball when the patient attempts to close the paralyzed eyelid."},
         {"q": "What is the first-line medication for Trigeminal Neuralgia?", "a": "Carbamazepine (100–200 mg BD initially, titrated up to 800–1200 mg/day)."}
     ],
-    "chap19_meningitis_neuro_infections": [
+    "chap19_meningitis": [
         {"q": "What are the classic CSF findings in Acute Bacterial Meningitis?", "a": "Marked neutrophilic pleocytosis (>1,000 WBCs/mm³), severely low glucose (<40 mg/dL or CSF/serum ratio < 0.4), and markedly elevated protein (>100 mg/dL)."},
         {"q": "What is Kernig's sign and Brudzinski's sign?", "a": "Kernig's: Resistance or pain on extending the knee when the hip is flexed at 90°. Brudzinski's: Involuntary flexion of hips and knees upon passive flexion of the patient's neck."},
         {"q": "What antibiotic combination is recommended as empirical therapy for bacterial meningitis in adults?", "a": "Ceftriaxone (2 g IV 12-hourly) + Vancomycin (15-20 mg/kg IV 12-hourly) + Dexamethasone (10 mg IV before or with the first antibiotic dose)."}
     ],
-    "chap20_shock_cpr": [
+    "chap20_shock_and_cpr": [
         {"q": "What are the 2 shockable rhythms in Cardiopulmonary Resuscitation (ACLS)?", "a": "Ventricular Fibrillation (VF) and Pulseless Ventricular Tachycardia (pVT)."},
         {"q": "What are the chest compression metrics for high-quality adult CPR?", "a": "Rate of 100–120 compressions per minute; Depth of 5 to 6 cm (2 to 2.4 inches); Allow complete chest recoil; Compression-to-ventilation ratio of 30:2."},
         {"q": "What is the drug and dosage of choice for Anaphylactic Shock?", "a": "Intramuscular Adrenaline (Epinephrine): 0.5 mg (0.5 mL of 1:1,000 dilution) injected into the anterolateral thigh."}
