@@ -36,7 +36,6 @@ SPEECH = {
 if __name__ == "__main__":
     Portal("medicine", BASE).build(
         load_topics(TOPIC_FILES), "General Medicine", EXAM_RUBRIC_CRITERIA,
-        name="Medicine Pro", search="Search conditions, signs, drugs",
         analogies=LAYMAN_ANALOGIES, flashcards=FLASHCARDS, presets=CLASSIFICATION_PRESETS, diagram=generate_svg_schematic,
         spotters=SPOTTER_HOTSPOTS, speech=SPEECH.items(),
     )
