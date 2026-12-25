@@ -22,9 +22,9 @@ def generate_svg_schematic(ch_id, title):
             
             <!-- Window Period shaded zone -->
             <rect x="360" y="80" width="120" height="260" fill="rgba(239, 68, 68, 0.12)" stroke="#ef4444" stroke-dasharray="4,4"/>
-            <text x="420" y="105" fill="#ef4444" font-size="12" font-weight="700" text-anchor="middle">CORE WINDOW PERIOD</text>
-            <text x="420" y="122" fill="#fca5a5" font-size="10" text-anchor="middle">HBsAg (-) | Anti-HBs (-)</text>
-            <text x="420" y="137" fill="#f87171" font-size="10" font-weight="700" text-anchor="middle">Anti-HBc IgM (+) ONLY</text>
+            <text x="420" y="98" fill="#ef4444" font-size="12" font-weight="700" text-anchor="middle">CORE WINDOW</text><text x="420" y="112" fill="#ef4444" font-size="12" font-weight="700" text-anchor="middle">PERIOD</text>
+            <text x="420" y="128" fill="#fca5a5" font-size="10" text-anchor="middle">HBsAg (-) | Anti-HBs (-)</text>
+            <text x="420" y="142" fill="#f87171" font-size="10" font-weight="700" text-anchor="middle">Anti-HBc IgM (+) ONLY</text>
 
             <!-- Curves -->
             <!-- HBsAg Curve -->
@@ -33,7 +33,7 @@ def generate_svg_schematic(ch_id, title):
 
             <!-- HBeAg Curve -->
             <path d="M 120 340 Q 200 160 300 340" fill="none" stroke="#a855f7" stroke-width="2.5" stroke-dasharray="3,3"/>
-            <text x="180" y="240" fill="#c084fc" font-size="11">HBeAg (Replication)</text>
+            <text x="162" y="222" fill="#c084fc" font-size="11" text-anchor="end">HBeAg</text><text x="162" y="236" fill="#c084fc" font-size="11" text-anchor="end">(Replication)</text>
 
             <!-- Anti-HBc IgM Curve -->
             <path d="M 160 340 Q 300 90 520 340" fill="none" stroke="#f59e0b" stroke-width="3"/>
@@ -41,7 +41,7 @@ def generate_svg_schematic(ch_id, title):
 
             <!-- Anti-HBs Curve -->
             <path d="M 470 340 Q 560 140 730 150" fill="none" stroke="#22c55e" stroke-width="3.5"/>
-            <text x="600" y="180" fill="#4ade80" font-size="12" font-weight="700">Anti-HBs (Immunity)</text>
+            <text x="600" y="138" fill="#4ade80" font-size="12" font-weight="700">Anti-HBs (Immunity)</text>
 
             <!-- Anti-HBc Total/IgG -->
             <path d="M 180 340 Q 320 180 730 200" fill="none" stroke="#94a3b8" stroke-width="2"/>
@@ -181,9 +181,9 @@ def generate_svg_schematic(ch_id, title):
             <text x="435" y="195" fill="#38bdf8" font-size="11" font-weight="700">Laboratory Minor:</text>
             <text x="445" y="215" fill="#cbd5e1" font-size="11">• Elevated acute phase reactants: ESR ≥60 mm/hr, CRP</text>
             <text x="445" y="235" fill="#cbd5e1" font-size="11">• Prolonged PR interval on ECG (unless carditis major)</text>
-            <rect x="430" y="255" width="315" height="45" fill="#0f172a" stroke="#22c55e" rx="6"/>
-            <text x="587" y="273" fill="#4ade80" font-size="10.5" font-weight="700" text-anchor="middle">MANDATORY ESSENTIAL REQUIREMENT:</text>
-            <text x="587" y="290" fill="#cbd5e1" font-size="10" text-anchor="middle">Proof of preceding GAS infection (ASO titer &gt; 200 IU or Anti-DNase B)</text>
+            <rect x="430" y="253" width="315" height="58" fill="#0f172a" stroke="#22c55e" rx="6"/>
+            <text x="587" y="270" fill="#4ade80" font-size="10.5" font-weight="700" text-anchor="middle">MANDATORY ESSENTIAL REQUIREMENT:</text>
+            <text x="587" y="286" fill="#cbd5e1" font-size="10" text-anchor="middle">Proof of preceding GAS infection</text><text x="587" y="300" fill="#cbd5e1" font-size="10" text-anchor="middle">(ASO titer &gt; 200 IU or Anti-DNase B)</text>
 
             <rect x="40" y="330" width="720" height="40" fill="#1e293b" rx="6"/>
             <text x="400" y="354" fill="#fbbf24" font-size="11.5" font-weight="700" text-anchor="middle">Diagnostic Formula: (2 Major) OR (1 Major + 2 Minor) + Positive Evidence of Preceding GAS Pharyngitis</text>
