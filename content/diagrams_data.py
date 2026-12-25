@@ -210,7 +210,7 @@ def generate_svg_schematic(ch_id, title):
 
             <g transform="translate(410, 60)">
                 <rect x="0" y="0" width="350" height="250" fill="#1e293b" stroke="#10b981" rx="8"/>
-                <rect x="0" y="0" width="350" height="36" fill="#047857" rx="8"/>
+                <rect x="0" y="0" width="350" height="36" data-keep="" fill="#047857" rx="8"/>
                 <text x="175" y="23" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">STANDARD AHA REGIMEN (30-60 MIN PRE-OP)</text>
                 
                 <rect x="14" y="50" width="322" height="55" fill="#0f172a" stroke="#38bdf8" rx="6"/>
