@@ -14,12 +14,12 @@ CHAPTERS = [
         "category": "Cheat sheet",
         "reading_time": "20 min read",
         "key_points": [
-            "In cardiac arrest, Adrenaline dose is 1 mg IV/IO (1:10,000) every 3-5 mins; in anaphylaxis, Adrenaline dose is 0.5 mg IM (1:1,000) into the anterolateral mid-thigh.",
-            "Routine simple dental extractions are safe with INR <= 3.0 without stopping Warfarin; local hemostatic agents (tranexamic acid 4.8% mouthwash, oxidized cellulose, sutures) prevent bleeding.",
+            "Adrenaline dose: in cardiac arrest, 1 mg IV/IO (1:10,000) every 3-5 mins; in anaphylaxis, Adrenaline dose is 0.5 mg IM (1:1,000) into the anterolateral mid-thigh.",
+            "Extraction on Warfarin: routine simple dental extractions are safe with INR <= 3.0 without stopping Warfarin; local hemostatic agents (tranexamic acid 4.8% mouthwash, oxidized cellulose, sutures) prevent bleeding.",
             "Safe platelet thresholds: >= 50,000/mcL for routine extractions; >= 100,000/mcL for major maxillofacial trauma/surgery; spontaneous bleeding risk at < 20,000/mcL.",
             "AHA 2021 IE Prophylaxis: Amoxicillin 2.0 g orally 30-60 mins pre-procedure; for penicillin allergy, Cephalexin 2.0 g or Azithromycin 500 mg (Clindamycin is discontinued).",
             "Cardiac adrenaline limit: 0.04 mg per appointment (maximum 2 cartridges of 2% lignocaine with 1:100,000 adrenaline); avoid adrenaline retraction cords.",
-            "Child-Pugh score assesses cirrhosis severity using 5 metrics (PT/INR, Ascites, Bilirubin, Albumin, Encephalopathy); Class C (>10 points) carries >75% perioperative mortality."
+            "Child-Pugh score: assesses cirrhosis severity using 5 metrics (PT/INR, Ascites, Bilirubin, Albumin, Encephalopathy); Class C (>10 points) carries >75% perioperative mortality."
         ],
         "clinical_pearl": "Never discontinue Warfarin routinely for minor dental extractions if INR is <= 3.0, as the risk of catastrophic thromboembolic stroke far exceeds local hemorrhage. For cardiac patients, cap local anesthetic adrenaline at 0.04 mg (2 cartridges of 1:100,000) and never use adrenaline-impregnated retraction cords.",
         "viva_questions": [

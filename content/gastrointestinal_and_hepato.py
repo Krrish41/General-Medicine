@@ -488,7 +488,7 @@ Calculated using a logarithmic formula incorporating: **Serum Bilirubin, Serum C
         "category": "Nutrition & Pediatrics",
         "reading_time": "12 min read",
         "key_points": [
-            "Protein-Energy Malnutrition (PEM) represents a spectrum of clinical conditions ranging from pure protein deficiency (Kwashiorkor) to severe caloric-energy deprivation (Marasmus).",
+            "Protein-Energy Malnutrition (PEM): a spectrum of clinical conditions ranging from pure protein deficiency (Kwashiorkor) to severe caloric-energy deprivation (Marasmus).",
             "Wellcome Trust Classification: Body weight calculated as % of expected 50th percentile: Marasmus (<60% weight without edema), Kwashiorkor (60-80% weight with edema), Marasmic-Kwashiorkor (<60% weight with edema).",
             "Pathophysiology of Kwashiorkor edema: Inadequate dietary protein with preserved carbohydrate intake stimulates insulin, suppressing lipolysis. Severe hypoalbuminemia (< 2.0 g/dL) causes loss of plasma oncotic pressure, driving generalized extracellular fluid extravasation.",
             "Pathophysiology of Marasmus: Chronic total starvation leads to low insulin and elevated cortisol, driving massive mobilization of subcutaneous fat and skeletal muscle proteolysis for gluconeogenesis, producing the classical 'skin and bones' appearance.",
@@ -628,12 +628,12 @@ Focuses on reversing immediate life threats without overwhelming metabolic reser
         "category": "Gastroenterology",
         "reading_time": "14 min read",
         "key_points": [
-            "Dysphagia is the subjective sensation of difficulty in swallowing or the obstruction of the passage of food through the mouth, pharynx, or esophagus.",
+            "Dysphagia: the subjective sensation of difficulty in swallowing or the obstruction of the passage of food through the mouth, pharynx, or esophagus.",
             "Classification: Mechanical (luminal narrowing: food bolus hangs up; solids > liquids initially) vs Motor (neuromuscular incoordination: liquids and solids equally from onset).",
             "Plummer-Vinson (Paterson-Kelly) Syndrome triad: Middle-aged women, Microcytic hypochromic iron deficiency anemia, and Upper esophageal web; high malignant potential for post-cricoid carcinoma.",
-            "Peptic Ulcer Disease (PUD) results from an imbalance between aggressive mucosal factors (acid, pepsin, H. pylori, NSAIDs) and protective mucosal defenses (mucus-bicarbonate barrier, blood flow, prostaglandins).",
+            "Peptic Ulcer Disease (PUD): results from an imbalance between aggressive mucosal factors (acid, pepsin, H. pylori, NSAIDs) and protective mucosal defenses (mucus-bicarbonate barrier, blood flow, prostaglandins).",
             "H. pylori eradication: 14-day Bismuth Quadruple Therapy (PPI BD + Bismuth subsalicylate + Metronidazole + Tetracycline) or Clarithromycin Triple Therapy (PPI + Clarithromycin + Amoxicillin).",
-            "Upper GI bleeding risk stratification via Forrest Classification guides endoscopic intervention (hemoclips, thermal coagulation, epinephrine injection)."
+            "Upper GI bleeding: risk stratification via Forrest Classification guides endoscopic intervention (hemoclips, thermal coagulation, epinephrine injection)."
         ],
         "clinical_pearl": "In mechanical esophageal obstruction (such as esophageal carcinoma or benign peptic stricture), dysphagia begins with SOLIDS and progresses gradually to LIQUIDS. In motor / neuromuscular dysphagia (such as Achalasia cardia or Diffuse Esophageal Spasm), dysphagia affects BOTH LIQUIDS AND SOLIDS right from the onset of the disease.",
         "sections": [

@@ -370,8 +370,8 @@ All dental procedures that involve:
         "category": "Cardiovascular Medicine",
         "reading_time": "15 min read",
         "key_points": [
-            "Acute Myocardial Infarction (AMI) is myocardial necrosis resulting from acute, sustained mismatch between myocardial oxygen supply and demand, most commonly caused by rupture of an unstable coronary atheromatous plaque with superimposed occlusive thrombosis.",
-            "Universal Definition of MI requires detection of a rise and/or fall of cardiac biomarkers (preferably Cardiac Troponin I or T) with at least one value above the 99th percentile upper reference limit, alongside evidence of acute myocardial ischemia (symptoms, new ECG changes, or imaging proof).",
+            "Acute Myocardial Infarction (AMI): myocardial necrosis resulting from acute, sustained mismatch between myocardial oxygen supply and demand, most commonly caused by rupture of an unstable coronary atheromatous plaque with superimposed occlusive thrombosis.",
+            "Universal Definition of MI: requires detection of a rise and/or fall of cardiac biomarkers (preferably Cardiac Troponin I or T) with at least one value above the 99th percentile upper reference limit, alongside evidence of acute myocardial ischemia (symptoms, new ECG changes, or imaging proof).",
             "ECG evolution of STEMI: Hyperacute tall peaked T-waves (minutes) ──► ST-segment elevation (hours) ──► Pathological Q-waves (>0.04s, >25% R-wave height) and T-wave inversion (hours to days).",
             "Vascular territories: Anteroseptal (LAD: V1-V4), Inferior (RCA: II, III, aVF), Lateral (LCx: I, aVL, V5-V6), Posterior (circumflex/RCA: reciprocal ST depression in V1-V3).",
             "Immediate MONA emergency resuscitation: Morphine (2-4 mg IV), Oxygen (only if SpO2 < 90%), Nitroglycerin (0.4 mg SL), Aspirin (300 mg chewed) + Clopidogrel (300-600 mg loading).",
@@ -547,10 +547,10 @@ GOLD STANDARD                                                YES                
         "category": "Cardiovascular Medicine",
         "reading_time": "15 min read",
         "key_points": [
-            "Heart Failure is a complex clinical syndrome resulting from structural or functional cardiac disorders that impair the ability of the ventricles to fill (diastolic failure) or eject blood (systolic failure).",
+            "Heart Failure: a complex clinical syndrome resulting from structural or functional cardiac disorders that impair the ability of the ventricles to fill (diastolic failure) or eject blood (systolic failure).",
             "Physiological Determinants: Cardiac Output (CO) = Stroke Volume x Heart Rate. Stroke volume is governed by Preload (Frank-Starling law), Afterload (systemic vascular resistance), and Myocardial Contractility.",
             "Neurohormonal Compensation: Hypoperfusion triggers the Renin-Angiotensin-Aldosterone System (RAAS) and Sympathetic Nervous System (SNS), initially maintaining blood pressure via salt retention and vasoconstriction, but driving maladaptive ventricular remodeling, myocyte hypertrophy, and progressive fibrosis long-term.",
-            "Left Heart Failure causes pulmonary venous congestion (dyspnea, orthopnea, paroxysmal nocturnal dyspnea, basal pulmonary crackles); Right Heart Failure causes systemic venous congestion (elevated JVP, hepatojugular reflux, tender hepatomegaly, bilateral pitting ankle edema).",
+            "Left and Right Heart Failure: Left Heart Failure causes pulmonary venous congestion (dyspnea, orthopnea, paroxysmal nocturnal dyspnea, basal pulmonary crackles); Right Heart Failure causes systemic venous congestion (elevated JVP, hepatojugular reflux, tender hepatomegaly, bilateral pitting ankle edema).",
             "Systemic Hypertension Classification (JNC-7/8): Normal (<120/<80), Prehypertension (120-139/80-89), Stage 1 (140-159/90-99), Stage 2 (≥160/≥100 mmHg). Hypertensive Crisis: BP >180/120 mmHg (Urgency: no target organ damage; Emergency: active target organ damage like encephalopathy or aortic dissection).",
             "Dental considerations: Patient positioning (avoid supine in orthopnea; treat in semi-fowler position); manage orthostatic hypotension caused by anti-hypertensives; monitor for gingival hyperplasia induced by Calcium Channel Blockers (Amlodipine, Nifedipine)."
         ],
@@ -694,11 +694,11 @@ Secreted by ventricular cardiomyocytes in response to excessive wall stretch and
         "category": "Cardiovascular Medicine",
         "reading_time": "15 min read",
         "key_points": [
-            "Congenital Heart Diseases (CHD) are structural cardiac malformations present at birth, broadly classified into Acyanotic (Left-to-Right shunts: ASD, VSD, PDA) and Cyanotic (Right-to-Left shunts: Tetralogy of Fallot, Transposition of Great Arteries).",
-            "Ventricular Septal Defect (VSD) is the most common congenital cardiac malformation overall (~30-40%); classified into Perimembranous (75-80%) and Muscular.",
-            "Eisenmenger Syndrome represents the irreversible reversal of an uncorrected long-standing left-to-right shunt into a right-to-left shunt secondary to severe, fixed pulmonary arterial hypertension and vascular remodeling.",
-            "Atrial Septal Defect (ASD) features the pathognomonic physical finding: Fixed, widely split second heart sound (S2) with an ejection systolic murmur at the pulmonary area.",
-            "Tetralogy of Fallot (TOF) is the most common cyanotic congenital heart disease in children surviving infancy, characterized by a tetrad: Pulmonary Stenosis (infundibular), Ventricular Septal Defect, Overriding of the Aorta, and Right Ventricular Hypertrophy (RVH).",
+            "Congenital Heart Diseases (CHD): structural cardiac malformations present at birth, broadly classified into Acyanotic (Left-to-Right shunts: ASD, VSD, PDA) and Cyanotic (Right-to-Left shunts: Tetralogy of Fallot, Transposition of Great Arteries).",
+            "Ventricular Septal Defect (VSD): the most common congenital cardiac malformation overall (~30-40%); classified into Perimembranous (75-80%) and Muscular.",
+            "Eisenmenger Syndrome: the irreversible reversal of an uncorrected long-standing left-to-right shunt into a right-to-left shunt secondary to severe, fixed pulmonary arterial hypertension and vascular remodeling.",
+            "Atrial Septal Defect (ASD): the pathognomonic physical finding is a fixed, widely split second heart sound (S2) with an ejection systolic murmur at the pulmonary area.",
+            "Tetralogy of Fallot (TOF): the most common cyanotic congenital heart disease in children surviving infancy, characterized by a tetrad: Pulmonary Stenosis (infundibular), Ventricular Septal Defect, Overriding of the Aorta, and Right Ventricular Hypertrophy (RVH).",
             "Classic 'tet spell' (hypercyanotic paroxysm): Triggered by crying/exertion; managed by placing the child in the **Knee-Chest position** (increases systemic vascular resistance, reducing right-to-left shunting).",
             "Dental considerations: High risk of Infective Endocarditis and brain abscesses in cyanotic CHD; strict AHA antibiotic prophylaxis mandatory."
         ],

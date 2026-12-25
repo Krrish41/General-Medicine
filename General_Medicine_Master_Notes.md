@@ -647,7 +647,7 @@ Imagine a house running out of supplies. In Marasmus, there is no food at all: b
 
 ### Remember
 
-- Protein-Energy Malnutrition (PEM) represents a spectrum of clinical conditions ranging from pure protein deficiency (Kwashiorkor) to severe caloric-energy deprivation (Marasmus).
+- Protein-Energy Malnutrition (PEM): a spectrum of clinical conditions ranging from pure protein deficiency (Kwashiorkor) to severe caloric-energy deprivation (Marasmus).
 - Wellcome Trust Classification: Body weight calculated as % of expected 50th percentile: Marasmus (<60% weight without edema), Kwashiorkor (60-80% weight with edema), Marasmic-Kwashiorkor (<60% weight with edema).
 - Pathophysiology of Kwashiorkor edema: Inadequate dietary protein with preserved carbohydrate intake stimulates insulin, suppressing lipolysis. Severe hypoalbuminemia (< 2.0 g/dL) causes loss of plasma oncotic pressure, driving generalized extracellular fluid extravasation.
 - Pathophysiology of Marasmus: Chronic total starvation leads to low insulin and elevated cortisol, driving massive mobilization of subcutaneous fat and skeletal muscle proteolysis for gluconeogenesis, producing the classical 'skin and bones' appearance.
@@ -799,12 +799,12 @@ The stomach is like a brick oven burning pure battery acid to dissolve food. A t
 
 ### Remember
 
-- Dysphagia is the subjective sensation of difficulty in swallowing or the obstruction of the passage of food through the mouth, pharynx, or esophagus.
+- Dysphagia: the subjective sensation of difficulty in swallowing or the obstruction of the passage of food through the mouth, pharynx, or esophagus.
 - Classification: Mechanical (luminal narrowing: food bolus hangs up; solids > liquids initially) vs Motor (neuromuscular incoordination: liquids and solids equally from onset).
 - Plummer-Vinson (Paterson-Kelly) Syndrome triad: Middle-aged women, Microcytic hypochromic iron deficiency anemia, and Upper esophageal web; high malignant potential for post-cricoid carcinoma.
-- Peptic Ulcer Disease (PUD) results from an imbalance between aggressive mucosal factors (acid, pepsin, H. pylori, NSAIDs) and protective mucosal defenses (mucus-bicarbonate barrier, blood flow, prostaglandins).
+- Peptic Ulcer Disease (PUD): results from an imbalance between aggressive mucosal factors (acid, pepsin, H. pylori, NSAIDs) and protective mucosal defenses (mucus-bicarbonate barrier, blood flow, prostaglandins).
 - H. pylori eradication: 14-day Bismuth Quadruple Therapy (PPI BD + Bismuth subsalicylate + Metronidazole + Tetracycline) or Clarithromycin Triple Therapy (PPI + Clarithromycin + Amoxicillin).
-- Upper GI bleeding risk stratification via Forrest Classification guides endoscopic intervention (hemoclips, thermal coagulation, epinephrine injection).
+- Upper GI bleeding: risk stratification via Forrest Classification guides endoscopic intervention (hemoclips, thermal coagulation, epinephrine injection).
 
 ### Draw this
 
@@ -1342,8 +1342,8 @@ The heart muscle is a high-performance engine that works 24/7 without rest. The 
 
 ### Remember
 
-- Acute Myocardial Infarction (AMI) is myocardial necrosis resulting from acute, sustained mismatch between myocardial oxygen supply and demand, most commonly caused by rupture of an unstable coronary atheromatous plaque with superimposed occlusive thrombosis.
-- Universal Definition of MI requires detection of a rise and/or fall of cardiac biomarkers (preferably Cardiac Troponin I or T) with at least one value above the 99th percentile upper reference limit, alongside evidence of acute myocardial ischemia (symptoms, new ECG changes, or imaging proof).
+- Acute Myocardial Infarction (AMI): myocardial necrosis resulting from acute, sustained mismatch between myocardial oxygen supply and demand, most commonly caused by rupture of an unstable coronary atheromatous plaque with superimposed occlusive thrombosis.
+- Universal Definition of MI: requires detection of a rise and/or fall of cardiac biomarkers (preferably Cardiac Troponin I or T) with at least one value above the 99th percentile upper reference limit, alongside evidence of acute myocardial ischemia (symptoms, new ECG changes, or imaging proof).
 - ECG evolution of STEMI: Hyperacute tall peaked T-waves (minutes) ──► ST-segment elevation (hours) ──► Pathological Q-waves (>0.04s, >25% R-wave height) and T-wave inversion (hours to days).
 - Vascular territories: Anteroseptal (LAD: V1-V4), Inferior (RCA: II, III, aVF), Lateral (LCx: I, aVL, V5-V6), Posterior (circumflex/RCA: reciprocal ST depression in V1-V3).
 - Immediate MONA emergency resuscitation: Morphine (2-4 mg IV), Oxygen (only if SpO2 < 90%), Nitroglycerin (0.4 mg SL), Aspirin (300 mg chewed) + Clopidogrel (300-600 mg loading).
@@ -1496,10 +1496,10 @@ In hypertension, the pipes in the house are under constant extreme pressure, for
 
 ### Remember
 
-- Heart Failure is a complex clinical syndrome resulting from structural or functional cardiac disorders that impair the ability of the ventricles to fill (diastolic failure) or eject blood (systolic failure).
+- Heart Failure: a complex clinical syndrome resulting from structural or functional cardiac disorders that impair the ability of the ventricles to fill (diastolic failure) or eject blood (systolic failure).
 - Physiological Determinants: Cardiac Output (CO) = Stroke Volume x Heart Rate. Stroke volume is governed by Preload (Frank-Starling law), Afterload (systemic vascular resistance), and Myocardial Contractility.
 - Neurohormonal Compensation: Hypoperfusion triggers the Renin-Angiotensin-Aldosterone System (RAAS) and Sympathetic Nervous System (SNS), initially maintaining blood pressure via salt retention and vasoconstriction, but driving maladaptive ventricular remodeling, myocyte hypertrophy, and progressive fibrosis long-term.
-- Left Heart Failure causes pulmonary venous congestion (dyspnea, orthopnea, paroxysmal nocturnal dyspnea, basal pulmonary crackles); Right Heart Failure causes systemic venous congestion (elevated JVP, hepatojugular reflux, tender hepatomegaly, bilateral pitting ankle edema).
+- Left and Right Heart Failure: Left Heart Failure causes pulmonary venous congestion (dyspnea, orthopnea, paroxysmal nocturnal dyspnea, basal pulmonary crackles); Right Heart Failure causes systemic venous congestion (elevated JVP, hepatojugular reflux, tender hepatomegaly, bilateral pitting ankle edema).
 - Systemic Hypertension Classification (JNC-7/8): Normal (<120/<80), Prehypertension (120-139/80-89), Stage 1 (140-159/90-99), Stage 2 (≥160/≥100 mmHg). Hypertensive Crisis: BP >180/120 mmHg (Urgency: no target organ damage; Emergency: active target organ damage like encephalopathy or aortic dissection).
 - Dental considerations: Patient positioning (avoid supine in orthopnea; treat in semi-fowler position); manage orthostatic hypotension caused by anti-hypertensives; monitor for gingival hyperplasia induced by Calcium Channel Blockers (Amlodipine, Nifedipine).
 
@@ -1636,11 +1636,11 @@ In Tetralogy of Fallot, the plumbing of the newborn heart has four simultaneous 
 
 ### Remember
 
-- Congenital Heart Diseases (CHD) are structural cardiac malformations present at birth, broadly classified into Acyanotic (Left-to-Right shunts: ASD, VSD, PDA) and Cyanotic (Right-to-Left shunts: Tetralogy of Fallot, Transposition of Great Arteries).
-- Ventricular Septal Defect (VSD) is the most common congenital cardiac malformation overall (~30-40%); classified into Perimembranous (75-80%) and Muscular.
-- Eisenmenger Syndrome represents the irreversible reversal of an uncorrected long-standing left-to-right shunt into a right-to-left shunt secondary to severe, fixed pulmonary arterial hypertension and vascular remodeling.
-- Atrial Septal Defect (ASD) features the pathognomonic physical finding: Fixed, widely split second heart sound (S2) with an ejection systolic murmur at the pulmonary area.
-- Tetralogy of Fallot (TOF) is the most common cyanotic congenital heart disease in children surviving infancy, characterized by a tetrad: Pulmonary Stenosis (infundibular), Ventricular Septal Defect, Overriding of the Aorta, and Right Ventricular Hypertrophy (RVH).
+- Congenital Heart Diseases (CHD): structural cardiac malformations present at birth, broadly classified into Acyanotic (Left-to-Right shunts: ASD, VSD, PDA) and Cyanotic (Right-to-Left shunts: Tetralogy of Fallot, Transposition of Great Arteries).
+- Ventricular Septal Defect (VSD): the most common congenital cardiac malformation overall (~30-40%); classified into Perimembranous (75-80%) and Muscular.
+- Eisenmenger Syndrome: the irreversible reversal of an uncorrected long-standing left-to-right shunt into a right-to-left shunt secondary to severe, fixed pulmonary arterial hypertension and vascular remodeling.
+- Atrial Septal Defect (ASD): the pathognomonic physical finding is a fixed, widely split second heart sound (S2) with an ejection systolic murmur at the pulmonary area.
+- Tetralogy of Fallot (TOF): the most common cyanotic congenital heart disease in children surviving infancy, characterized by a tetrad: Pulmonary Stenosis (infundibular), Ventricular Septal Defect, Overriding of the Aorta, and Right Ventricular Hypertrophy (RVH).
 - Classic 'tet spell' (hypercyanotic paroxysm): Triggered by crying/exertion; managed by placing the child in the **Knee-Chest position** (increases systemic vascular resistance, reducing right-to-left shunting).
 - Dental considerations: High risk of Infective Endocarditis and brain abscesses in cyanotic CHD; strict AHA antibiotic prophylaxis mandatory.
 
@@ -1795,13 +1795,13 @@ Salmonella typhi does not cause immediate explosive diarrhea. Instead, it behave
 
 ### Remember
 
-- Enteric fever is an acute multi-system bacterial septicemia caused by Salmonella enterica serovar Typhi (commonest, severe) and Paratyphi A, B, and C (milder).
-- Transmission is via the feco-oral route through contaminated food and water; primary reservoir is infected humans and asymptomatic chronic biliary carriers.
+- Enteric fever: an acute multi-system bacterial septicemia caused by Salmonella enterica serovar Typhi (commonest, severe) and Paratyphi A, B, and C (milder).
+- Transmission: via the feco-oral route through contaminated food and water; primary reservoir is infected humans and asymptomatic chronic biliary carriers.
 - Pathogenetic cascade: Ingestion ──► Penetration of M-cells in Peyer's patches ──► Primary transient bacteremia ──► Reticuloendothelial replication (liver, spleen, bone marrow) ──► Secondary sustained bacteremia (onset of clinical fever) ──► Hyperplasia and ulceration of Peyer's patches (risk of fatal hemorrhage and perforation in 3rd week).
 - Classical physical findings: Step-ladder remittent fever, Relative Bradycardia (Faget's sign / Sphygmothermic dissociation), Rose Spots on the trunk (2-4 mm blanching erythematous macules), and Splenomegaly.
 - Diagnostic Schedule (BASU Mnemonic): 1st week = Blood culture (80-90% positive, gold standard); 2nd week = Agglutination / Antigen (Widal test); 3rd week = Stool culture; 4th week = Urine culture.
 - Drug of Choice: Oral Ciprofloxacin (500-750 mg BD for 10-14 days) or Ceftriaxone (2.0 g IV OD for 10-14 days for quinolone-resistant strains); Azithromycin 1g Day 1 then 500mg/day for uncomplicated cases.
-- Chronic carrier state defined as fecal or urinary excretion of S. typhi > 1 year; primary site of persistent carriage is the gall bladder (treated with Ciprofloxacin for 4 weeks; cholecystectomy required if gallstones present).
+- Chronic carrier state: defined as fecal or urinary excretion of S. typhi > 1 year; primary site of persistent carriage is the gall bladder (treated with Ciprofloxacin for 4 weeks; cholecystectomy required if gallstones present).
 
 ### Draw this
 
@@ -1961,10 +1961,10 @@ Treponema pallidum is a corkscrew spirochete that acts like a dramatic villain a
 
 ### Remember
 
-- Syphilis is a chronic systemic sexually transmitted disease caused by the spirochete Treponema pallidum subspecies pallidum, known as the 'Great Mimicker' due to its protean clinical manifestations.
+- Syphilis: a chronic systemic sexually transmitted disease caused by the spirochete Treponema pallidum subspecies pallidum, known as the 'Great Mimicker' due to its protean clinical manifestations.
 - Acquired Syphilis progresses through 4 stages: Primary (Hard Chancre), Secondary (Maculopapular rash, Condylomata lata, Mucous patches / Snail-track ulcers), Latent (Asymptomatic, serology positive), and Tertiary (Gummatous lesions, Cardiovascular syphilis, Neurosyphilis).
 - Primary Chancre: Solitary, painless, indurated ulcer with a clean, raw-ham base and rolled margins, accompanied by discrete, non-tender, rubbery regional lymphadenopathy; heals spontaneously in 3-8 weeks.
-- Secondary Syphilis is the most infectious stage; oral lesions appear as highly contagious 'mucous patches' and serpiginous 'snail-track ulcers' on the palate, tongue, and buccal mucosa.
+- Secondary Syphilis: the most infectious stage; oral lesions appear as highly contagious 'mucous patches' and serpiginous 'snail-track ulcers' on the palate, tongue, and buccal mucosa.
 - Tertiary Syphilis hallmark: The Gumma, a chronic granulomatous lesion with rubbery, gum-like coagulative necrosis; classically causes painless perforation of the hard palate and nasal septum.
 - Congenital Syphilis: Transplacental transmission after 16 weeks gestation; Hutchinson's Triad (Hutchinson's notched incisors, Interstitial keratitis, 8th nerve deafness); Mulberry (Moon's) molars.
 - Diagnostic workup: Darkfield microscopy of lesion exudate (corkscrew motility); Non-treponemal screening tests (VDRL, RPR); Treponemal confirmatory tests (FTA-ABS, TPHA, TP-PA).
@@ -2121,10 +2121,10 @@ Diphtheria produces an exotoxin that freezes cell protein synthesis, forming a g
 
 ### Remember
 
-- Diphtheria is an acute, toxin-mediated infectious disease caused by toxigenic Corynebacterium diphtheriae, characterized by local fibrinous pseudomembrane formation in the respiratory tract and potent systemic exotoxin-induced myocarditis and polyneuropathy.
+- Diphtheria: an acute, toxin-mediated infectious disease caused by toxigenic Corynebacterium diphtheriae, characterized by local fibrinous pseudomembrane formation in the respiratory tract and potent systemic exotoxin-induced myocarditis and polyneuropathy.
 - Microbiology of C. diphtheriae: Gram-positive, pleomorphic, club-shaped bacillus arranged in 'Chinese letter' or angular palisade patterns; metachromatic volutin granules visualized via Albert's stain; cultured on Loffler's serum slope and Potassium Tellurite agar.
 - The Diphtheritic Pseudomembrane: A tough, thick, adherent, dirty grayish-white leather-like fibrinous membrane over the tonsils and pharynx; attempts to dislodge it cause profuse bleeding.
-- Tetanus is a non-communicable, neuro-toxemic disease caused by the neurotoxin (tetanospasmin) produced by Clostridium tetani in an anaerobic wound.
+- Tetanus: a non-communicable, neuro-toxemic disease caused by the neurotoxin (tetanospasmin) produced by Clostridium tetani in an anaerobic wound.
 - Microbiology of C. tetani: Gram-positive, anaerobic, motile, spore-forming bacillus with terminal round spores producing a pathognomonic 'drumstick' appearance.
 - Pathophysiology of Tetanospasmin: Retrograde intra-axonal transport to spinal cord motor neurons ──► Cleavage of synaptobrevin (VAMP) ──► Blocks exocytosis of inhibitory neurotransmitters (**GABA & Glycine**) from Renshaw interneurons ──► Uncontrolled alpha-motor neuron hyperactivity, continuous muscle rigidity, and agonizing autonomic spasms.
 - Cardinal Tetanus Signs: Trismus (Lockjaw), Risus Sardonicus (sardonic grin), Opisthotonos (hyper-extended arching of the spine), and autonomic storm.
@@ -2285,7 +2285,7 @@ In measles, tiny grains of salt on a red background (Koplik spots) appear inside
 
 ### Remember
 
-- Viral exanthems are eruptive cutaneous rashes occurring as systemic manifestations of viral infections, characteristically accompanied by distinct oral enanthems (e.g., Koplik's spots in Measles).
+- Viral exanthems: eruptive cutaneous rashes occurring as systemic manifestations of viral infections, characteristically accompanied by distinct oral enanthems (e.g., Koplik's spots in Measles).
 - Measles (Rubeola): Paramyxovirus; Triad of '3 Cs' (Cough, Coryza, Conjunctivitis) with high fever; Pathognomonic Koplik's spots appear 1-2 days before the maculopapular rash as tiny, white, salt-grain spots on an erythematous base opposite lower molars.
 - Rubella (German Measles / 3-Day Measles): Togavirus; Milder exanthem with suboccipital/postauricular lymphadenopathy and Forschheimer spots; Congenital Rubella Syndrome triad: Cataracts, Sensorineural Deafness, and Congenital Heart Defects (PDA, Pulmonary Stenosis).
 - Mumps (Epidemic Parotitis): Paramyxovirus; Painful, bilateral nonsuppurative enlargement of parotid salivary glands; Complications include orchitis, oophoritis, and aseptic meningitis.
@@ -2457,7 +2457,7 @@ Insulin is the molecular key that unlocks cell doors so blood sugar can enter an
 
 ### Remember
 
-- Diabetes Mellitus (DM) is a chronic metabolic disorder characterized by persistent hyperglycemia resulting from absolute defects in insulin secretion (Type 1), peripheral insulin resistance with relative insulin deficiency (Type 2), or gestational hormonal antagonism.
+- Diabetes Mellitus (DM): a chronic metabolic disorder characterized by persistent hyperglycemia resulting from absolute defects in insulin secretion (Type 1), peripheral insulin resistance with relative insulin deficiency (Type 2), or gestational hormonal antagonism.
 - ADA Diagnostic Criteria: Fasting Plasma Glucose (FPG) ≥ 126 mg/dL (7.0 mmol/L), 2-hour post-75g Oral Glucose Tolerance Test (OGTT) ≥ 200 mg/dL (11.1 mmol/L), HbA1c ≥ 6.5% (48 mmol/mol), or Random Plasma Glucose ≥ 200 mg/dL with classic osmotic symptoms.
 - Classic osmotic symptom triad: Polyuria (osmotic glucosuric diuresis), Polydipsia (thirst center activation by hyperosmolality), and Polyphagia with paradoxical Weight Loss (cellular starvation).
 - Microvascular Triad (Capillary basement membrane thickening): Retinopathy (cotton-wool spots, neovascularization), Nephropathy (Kimmelstiel-Wilson nodular glomerulosclerosis, microalbuminuria), and Neuropathy (distal symmetrical 'glove-and-stocking' sensory polyneuropathy).
@@ -2629,8 +2629,8 @@ In leukemia, the bone marrow factory is overrun by mutinous, immature blast cell
 
 ### Remember
 
-- Leukemias are a heterogenous group of malignant neoplastic disorders of hematopoietic stem cells characterized by the uncontrolled, abnormal proliferation and accumulation of immature or mature leukocytes in the bone marrow, peripheral blood, and reticuloendothelial organs.
-- Classification based on cell lineage (Lymphoid vs Myeloid) and clinical tempo (Acute: rapid accumulation of blast cells ≥ 20% in marrow, rapidly fatal without therapy; Chronic: slower accumulation of mature, differentiated abnormal leukocytes).
+- Leukemias: a heterogeneous group of malignant neoplastic disorders of hematopoietic stem cells characterized by the uncontrolled, abnormal proliferation and accumulation of immature or mature leukocytes in the bone marrow, peripheral blood, and reticuloendothelial organs.
+- Classification: based on cell lineage (Lymphoid vs Myeloid) and clinical tempo (Acute: rapid accumulation of blast cells ≥ 20% in marrow, rapidly fatal without therapy; Chronic: slower accumulation of mature, differentiated abnormal leukocytes).
 - Acute Myeloid Leukemia (AML): Adult predominance (median age 65); Auer rods (fused azurophilic granules in cytoplasm) pathognomonic; high propensity for leukemic tissue infiltration, especially gingival enlargement (AML M4/M5 myelomonocytic/monocytic subtypes).
 - Chronic Myelogenous Leukemia (CML): Driven by the **Philadelphia Chromosome**, balanced reciprocal translocation t(9;22)(q34;q11) creating the **BCR-ABL1 fusion oncogene** with constitutive tyrosine kinase activity; first-line therapy: Tyrosine Kinase Inhibitors (TKIs: Imatinib, Nilotinib, Dasatinib).
 - Triad of Bone Marrow Failure: 1. Anemia (fatigue, pallor), 2. Thrombocytopenia (petechiae, spontaneous bleeding, ecchymoses), 3. Neutropenia / Functional Granulocytopenia (recurrent infections, fever, oral ulcerations).
@@ -2764,9 +2764,9 @@ The kidney's glomerulus is like an ultra-fine kitchen sieve. In Nephrotic Syndro
 
 ### Remember
 
-- Nephrotic Syndrome is defined by the classic pentad: 1. Massive Proteinuria (> 3.5 g/24 hours or urine protein:creatinine ratio > 3.0), 2. Hypoalbuminemia (< 3.0 g/dL), 3. Generalized Edema (Anasarca), 4. Hyperlipidemia, and 5. Lipiduria.
-- Nephritic Syndrome is an inflammatory glomerular disorder defined by the triad of: Hematuria (dysmorphic RBCs and RBC casts), Hypertension, and Oliguria with Azotemia (sub-nephrotic proteinuria < 3.0 g/24h).
-- Chronic Kidney Disease (CKD) is defined as abnormalities of kidney structure or function persisting for > 3 months, classified into Stages 1-5 based on Estimated Glomerular Filtration Rate (eGFR: Stage 5 ESRD = eGFR < 15 mL/min/1.73m² requiring renal replacement therapy).
+- Nephrotic Syndrome: defined by the classic pentad: 1. Massive Proteinuria (> 3.5 g/24 hours or urine protein:creatinine ratio > 3.0), 2. Hypoalbuminemia (< 3.0 g/dL), 3. Generalized Edema (Anasarca), 4. Hyperlipidemia, and 5. Lipiduria.
+- Nephritic Syndrome: an inflammatory glomerular disorder defined by the triad of: Hematuria (dysmorphic RBCs and RBC casts), Hypertension, and Oliguria with Azotemia (sub-nephrotic proteinuria < 3.0 g/24h).
+- Chronic Kidney Disease (CKD): defined as abnormalities of kidney structure or function persisting for > 3 months, classified into Stages 1-5 based on Estimated Glomerular Filtration Rate (eGFR: Stage 5 ESRD = eGFR < 15 mL/min/1.73m² requiring renal replacement therapy).
 - Uremic Stomatitis: Painful oral mucosal complication of severe uremia (BUN > 100 mg/dL); gut and oral bacteria break down salivary urea into caustic **free ammonia**, producing painful erythematous or pseudomembranous mucosal burning, ammoniacal breath odor, and dysgeusia.
 - Renal Osteodystrophy: Secondary hyperparathyroidism driven by hyperphosphatemia and calcitriol deficiency, resulting in osteitis fibrosa cystica, loss of lamina dura around teeth, and jaw bone radiolucencies ('ground glass' appearance).
 - Dental Management in Hemodialysis: Schedule elective dental extractions **on the day FOLLOWING hemodialysis** (allows clearance of metabolic toxins and complete washout of systemic anticoagulant heparin); perform antibiotic prophylaxis for arterio-venous (AV) fistula access.
@@ -2905,7 +2905,7 @@ The facial nerve (CN VII) is a high-density fiber-optic cable that controls ever
 
 ### Remember
 
-- Bell's Palsy is an acute, isolated, idiopathic Lower Motor Neuron (LMN) paralysis of the facial nerve (Cranial Nerve VII) resulting in sudden unilateral facial muscle weakness.
+- Bell's Palsy: an acute, isolated, idiopathic Lower Motor Neuron (LMN) paralysis of the facial nerve (Cranial Nerve VII) resulting in sudden unilateral facial muscle weakness.
 - Etiology: Reactivation of latent Herpes Simplex Virus Type 1 (HSV-1) or Herpes Zoster Virus (HZV) in the geniculate ganglion, causing inflammatory neural edema and compression within the narrow bony labyrinthine segment of the fallopian canal.
 - Upper Motor Neuron (UMN) vs Lower Motor Neuron (LMN) Facial Paralysis: UMN lesions (stroke, tumor above facial nucleus in pons) SPARE the upper face (forehead can still wrinkle) due to bilateral cortical motor representation; LMN lesions paralyze the ENTIRE half of the face (forehead unwrinkled, eye cannot close).
 - Bell's Phenomenon: When the patient attempts to close the paralyzed eye, the eye fails to close and the eyeball rolls reflexively upward and outward, exposing the white sclera.
@@ -3042,7 +3042,7 @@ The meninges are the three-layered protective envelope wrapped around the brain 
 
 ### Remember
 
-- Meningitis is an acute, life-threatening inflammation of the leptomeninges (pia mater and arachnoid mater) and the subarachnoid space containing cerebrospinal fluid (CSF).
+- Meningitis: an acute, life-threatening inflammation of the leptomeninges (pia mater and arachnoid mater) and the subarachnoid space containing cerebrospinal fluid (CSF).
 - Etiological agents: Acute Pyogenic / Bacterial (Neisseria meningitidis, Streptococcus pneumoniae, Listeria monocytogenes in neonates/elderly); Aseptic / Viral (Enteroviruses: Coxsackie, Echovirus; HSV-2, Mumps); Chronic (Mycobacterium tuberculosis, Cryptococcus neoformans in HIV).
 - Classic Clinical Triad: High Fever + Severe Headache + Nuchal Rigidity (Neck Stiffness); present in >85% of acute bacterial meningitis.
 - Pathognomonic Meningeal Signs: Kernig's Sign (resistance and pain on passive extension of the knee with hip flexed at 90°) and Brudzinski's Sign (passive flexion of the neck induces involuntary reflex flexion of hips and knees).
@@ -3185,7 +3185,7 @@ Shock is not just low blood pressure; it is a profound failure of oxygen deliver
 
 ### Remember
 
-- Shock is a state of acute circulatory collapse characterized by inadequate tissue perfusion and cellular hypoxia, leading to cellular dysfunction, anaerobic metabolism, lactic acidosis, and multi-organ failure.
+- Shock: a state of acute circulatory collapse characterized by inadequate tissue perfusion and cellular hypoxia, leading to cellular dysfunction, anaerobic metabolism, lactic acidosis, and multi-organ failure.
 - Hemodynamic determinants: Blood Pressure = Cardiac Output (CO) x Systemic Vascular Resistance (SVR). Mean Arterial Pressure (MAP) = Diastolic BP + 1/3 (Systolic - Diastolic BP). Target MAP during resuscitation is ≥ 65 mmHg.
 - Classification: 1. Hypovolemic (hemorrhage, dehydration: Low CO, High SVR, Low CVP), 2. Cardiogenic (MI, arrhythmias: Low CO, High SVR, High CVP), 3. Distributive / Septic (vasodilation: High CO early, Low SVR, Low/Normal CVP), 4. Obstructive (PE, cardiac tamponade, tension pneumothorax).
 - Anaphylactic Shock: Type I IgE-mediated hypersensitivity; Drug of choice is immediate **Intramuscular Adrenaline (Epinephrine 1:1,000, 0.5 mg IM into anterolateral thigh)**.
@@ -3426,12 +3426,12 @@ Algorithmic flowchart of the Basic Life Support (BLS) adult cardiac arrest proto
 
 ### Remember
 
-- In cardiac arrest, Adrenaline dose is 1 mg IV/IO (1:10,000) every 3-5 mins; in anaphylaxis, Adrenaline dose is 0.5 mg IM (1:1,000) into the anterolateral mid-thigh.
-- Routine simple dental extractions are safe with INR <= 3.0 without stopping Warfarin; local hemostatic agents (tranexamic acid 4.8% mouthwash, oxidized cellulose, sutures) prevent bleeding.
+- Adrenaline dose: in cardiac arrest, 1 mg IV/IO (1:10,000) every 3-5 mins; in anaphylaxis, Adrenaline dose is 0.5 mg IM (1:1,000) into the anterolateral mid-thigh.
+- Extraction on Warfarin: routine simple dental extractions are safe with INR <= 3.0 without stopping Warfarin; local hemostatic agents (tranexamic acid 4.8% mouthwash, oxidized cellulose, sutures) prevent bleeding.
 - Safe platelet thresholds: >= 50,000/mcL for routine extractions; >= 100,000/mcL for major maxillofacial trauma/surgery; spontaneous bleeding risk at < 20,000/mcL.
 - AHA 2021 IE Prophylaxis: Amoxicillin 2.0 g orally 30-60 mins pre-procedure; for penicillin allergy, Cephalexin 2.0 g or Azithromycin 500 mg (Clindamycin is discontinued).
 - Cardiac adrenaline limit: 0.04 mg per appointment (maximum 2 cartridges of 2% lignocaine with 1:100,000 adrenaline); avoid adrenaline retraction cords.
-- Child-Pugh score assesses cirrhosis severity using 5 metrics (PT/INR, Ascites, Bilirubin, Albumin, Encephalopathy); Class C (>10 points) carries >75% perioperative mortality.
+- Child-Pugh score: assesses cirrhosis severity using 5 metrics (PT/INR, Ascites, Bilirubin, Albumin, Encephalopathy); Class C (>10 points) carries >75% perioperative mortality.
 
 ### Viva questions
 

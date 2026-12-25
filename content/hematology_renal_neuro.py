@@ -17,8 +17,8 @@ CHAPTERS = [
         "category": "Hematology & Oncology",
         "reading_time": "16 min read",
         "key_points": [
-            "Leukemias are a heterogenous group of malignant neoplastic disorders of hematopoietic stem cells characterized by the uncontrolled, abnormal proliferation and accumulation of immature or mature leukocytes in the bone marrow, peripheral blood, and reticuloendothelial organs.",
-            "Classification based on cell lineage (Lymphoid vs Myeloid) and clinical tempo (Acute: rapid accumulation of blast cells ≥ 20% in marrow, rapidly fatal without therapy; Chronic: slower accumulation of mature, differentiated abnormal leukocytes).",
+            "Leukemias: a heterogeneous group of malignant neoplastic disorders of hematopoietic stem cells characterized by the uncontrolled, abnormal proliferation and accumulation of immature or mature leukocytes in the bone marrow, peripheral blood, and reticuloendothelial organs.",
+            "Classification: based on cell lineage (Lymphoid vs Myeloid) and clinical tempo (Acute: rapid accumulation of blast cells ≥ 20% in marrow, rapidly fatal without therapy; Chronic: slower accumulation of mature, differentiated abnormal leukocytes).",
             "Acute Myeloid Leukemia (AML): Adult predominance (median age 65); Auer rods (fused azurophilic granules in cytoplasm) pathognomonic; high propensity for leukemic tissue infiltration, especially gingival enlargement (AML M4/M5 myelomonocytic/monocytic subtypes).",
             "Chronic Myelogenous Leukemia (CML): Driven by the **Philadelphia Chromosome**, balanced reciprocal translocation t(9;22)(q34;q11) creating the **BCR-ABL1 fusion oncogene** with constitutive tyrosine kinase activity; first-line therapy: Tyrosine Kinase Inhibitors (TKIs: Imatinib, Nilotinib, Dasatinib).",
             "Triad of Bone Marrow Failure: 1. Anemia (fatigue, pallor), 2. Thrombocytopenia (petechiae, spontaneous bleeding, ecchymoses), 3. Neutropenia / Functional Granulocytopenia (recurrent infections, fever, oral ulcerations).",
@@ -184,9 +184,9 @@ ACUTE MYELOID LEUKEMIA         CHRONIC MYELOGENOUS LEUKEMIA     ACUTE LYMPHOBLAS
         "category": "Nephrology & Renal Medicine",
         "reading_time": "15 min read",
         "key_points": [
-            "Nephrotic Syndrome is defined by the classic pentad: 1. Massive Proteinuria (> 3.5 g/24 hours or urine protein:creatinine ratio > 3.0), 2. Hypoalbuminemia (< 3.0 g/dL), 3. Generalized Edema (Anasarca), 4. Hyperlipidemia, and 5. Lipiduria.",
-            "Nephritic Syndrome is an inflammatory glomerular disorder defined by the triad of: Hematuria (dysmorphic RBCs and RBC casts), Hypertension, and Oliguria with Azotemia (sub-nephrotic proteinuria < 3.0 g/24h).",
-            "Chronic Kidney Disease (CKD) is defined as abnormalities of kidney structure or function persisting for > 3 months, classified into Stages 1-5 based on Estimated Glomerular Filtration Rate (eGFR: Stage 5 ESRD = eGFR < 15 mL/min/1.73m² requiring renal replacement therapy).",
+            "Nephrotic Syndrome: defined by the classic pentad: 1. Massive Proteinuria (> 3.5 g/24 hours or urine protein:creatinine ratio > 3.0), 2. Hypoalbuminemia (< 3.0 g/dL), 3. Generalized Edema (Anasarca), 4. Hyperlipidemia, and 5. Lipiduria.",
+            "Nephritic Syndrome: an inflammatory glomerular disorder defined by the triad of: Hematuria (dysmorphic RBCs and RBC casts), Hypertension, and Oliguria with Azotemia (sub-nephrotic proteinuria < 3.0 g/24h).",
+            "Chronic Kidney Disease (CKD): defined as abnormalities of kidney structure or function persisting for > 3 months, classified into Stages 1-5 based on Estimated Glomerular Filtration Rate (eGFR: Stage 5 ESRD = eGFR < 15 mL/min/1.73m² requiring renal replacement therapy).",
             "Uremic Stomatitis: Painful oral mucosal complication of severe uremia (BUN > 100 mg/dL); gut and oral bacteria break down salivary urea into caustic **free ammonia**, producing painful erythematous or pseudomembranous mucosal burning, ammoniacal breath odor, and dysgeusia.",
             "Renal Osteodystrophy: Secondary hyperparathyroidism driven by hyperphosphatemia and calcitriol deficiency, resulting in osteitis fibrosa cystica, loss of lamina dura around teeth, and jaw bone radiolucencies ('ground glass' appearance).",
             "Dental Management in Hemodialysis: Schedule elective dental extractions **on the day FOLLOWING hemodialysis** (allows clearance of metabolic toxins and complete washout of systemic anticoagulant heparin); perform antibiotic prophylaxis for arterio-venous (AV) fistula access."
@@ -312,7 +312,7 @@ UREMIC STOMATITIS
         "category": "Neurology",
         "reading_time": "15 min read",
         "key_points": [
-            "Bell's Palsy is an acute, isolated, idiopathic Lower Motor Neuron (LMN) paralysis of the facial nerve (Cranial Nerve VII) resulting in sudden unilateral facial muscle weakness.",
+            "Bell's Palsy: an acute, isolated, idiopathic Lower Motor Neuron (LMN) paralysis of the facial nerve (Cranial Nerve VII) resulting in sudden unilateral facial muscle weakness.",
             "Etiology: Reactivation of latent Herpes Simplex Virus Type 1 (HSV-1) or Herpes Zoster Virus (HZV) in the geniculate ganglion, causing inflammatory neural edema and compression within the narrow bony labyrinthine segment of the fallopian canal.",
             "Upper Motor Neuron (UMN) vs Lower Motor Neuron (LMN) Facial Paralysis: UMN lesions (stroke, tumor above facial nucleus in pons) SPARE the upper face (forehead can still wrinkle) due to bilateral cortical motor representation; LMN lesions paralyze the ENTIRE half of the face (forehead unwrinkled, eye cannot close).",
             "Bell's Phenomenon: When the patient attempts to close the paralyzed eye, the eye fails to close and the eyeball rolls reflexively upward and outward, exposing the white sclera.",
@@ -449,7 +449,7 @@ Left Facial Nucleus (Lower)            Right Facial Nucleus (Lower)
         "category": "Neurology & Infectious Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Meningitis is an acute, life-threatening inflammation of the leptomeninges (pia mater and arachnoid mater) and the subarachnoid space containing cerebrospinal fluid (CSF).",
+            "Meningitis: an acute, life-threatening inflammation of the leptomeninges (pia mater and arachnoid mater) and the subarachnoid space containing cerebrospinal fluid (CSF).",
             "Etiological agents: Acute Pyogenic / Bacterial (Neisseria meningitidis, Streptococcus pneumoniae, Listeria monocytogenes in neonates/elderly); Aseptic / Viral (Enteroviruses: Coxsackie, Echovirus; HSV-2, Mumps); Chronic (Mycobacterium tuberculosis, Cryptococcus neoformans in HIV).",
             "Classic Clinical Triad: High Fever + Severe Headache + Nuchal Rigidity (Neck Stiffness); present in >85% of acute bacterial meningitis.",
             "Pathognomonic Meningeal Signs: Kernig's Sign (resistance and pain on passive extension of the knee with hip flexed at 90°) and Brudzinski's Sign (passive flexion of the neck induces involuntary reflex flexion of hips and knees).",
@@ -580,7 +580,7 @@ VASCULITIS & THROMBOSIS OF CEREBRAL VESSELS     OBSTRUCTION OF CSF OUTFLOW AT AR
         "category": "Critical Care & Emergency Medicine",
         "reading_time": "16 min read",
         "key_points": [
-            "Shock is a state of acute circulatory collapse characterized by inadequate tissue perfusion and cellular hypoxia, leading to cellular dysfunction, anaerobic metabolism, lactic acidosis, and multi-organ failure.",
+            "Shock: a state of acute circulatory collapse characterized by inadequate tissue perfusion and cellular hypoxia, leading to cellular dysfunction, anaerobic metabolism, lactic acidosis, and multi-organ failure.",
             "Hemodynamic determinants: Blood Pressure = Cardiac Output (CO) x Systemic Vascular Resistance (SVR). Mean Arterial Pressure (MAP) = Diastolic BP + 1/3 (Systolic - Diastolic BP). Target MAP during resuscitation is ≥ 65 mmHg.",
             "Classification: 1. Hypovolemic (hemorrhage, dehydration: Low CO, High SVR, Low CVP), 2. Cardiogenic (MI, arrhythmias: Low CO, High SVR, High CVP), 3. Distributive / Septic (vasodilation: High CO early, Low SVR, Low/Normal CVP), 4. Obstructive (PE, cardiac tamponade, tension pneumothorax).",
             "Anaphylactic Shock: Type I IgE-mediated hypersensitivity; Drug of choice is immediate **Intramuscular Adrenaline (Epinephrine 1:1,000, 0.5 mg IM into anterolateral thigh)**.",

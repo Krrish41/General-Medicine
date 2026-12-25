@@ -17,13 +17,13 @@ CHAPTERS = [
         "category": "Infectious Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Enteric fever is an acute multi-system bacterial septicemia caused by Salmonella enterica serovar Typhi (commonest, severe) and Paratyphi A, B, and C (milder).",
-            "Transmission is via the feco-oral route through contaminated food and water; primary reservoir is infected humans and asymptomatic chronic biliary carriers.",
+            "Enteric fever: an acute multi-system bacterial septicemia caused by Salmonella enterica serovar Typhi (commonest, severe) and Paratyphi A, B, and C (milder).",
+            "Transmission: via the feco-oral route through contaminated food and water; primary reservoir is infected humans and asymptomatic chronic biliary carriers.",
             "Pathogenetic cascade: Ingestion ──► Penetration of M-cells in Peyer's patches ──► Primary transient bacteremia ──► Reticuloendothelial replication (liver, spleen, bone marrow) ──► Secondary sustained bacteremia (onset of clinical fever) ──► Hyperplasia and ulceration of Peyer's patches (risk of fatal hemorrhage and perforation in 3rd week).",
             "Classical physical findings: Step-ladder remittent fever, Relative Bradycardia (Faget's sign / Sphygmothermic dissociation), Rose Spots on the trunk (2-4 mm blanching erythematous macules), and Splenomegaly.",
             "Diagnostic Schedule (BASU Mnemonic): 1st week = Blood culture (80-90% positive, gold standard); 2nd week = Agglutination / Antigen (Widal test); 3rd week = Stool culture; 4th week = Urine culture.",
             "Drug of Choice: Oral Ciprofloxacin (500-750 mg BD for 10-14 days) or Ceftriaxone (2.0 g IV OD for 10-14 days for quinolone-resistant strains); Azithromycin 1g Day 1 then 500mg/day for uncomplicated cases.",
-            "Chronic carrier state defined as fecal or urinary excretion of S. typhi > 1 year; primary site of persistent carriage is the gall bladder (treated with Ciprofloxacin for 4 weeks; cholecystectomy required if gallstones present)."
+            "Chronic carrier state: defined as fecal or urinary excretion of S. typhi > 1 year; primary site of persistent carriage is the gall bladder (treated with Ciprofloxacin for 4 weeks; cholecystectomy required if gallstones present)."
         ],
         "clinical_pearl": "Faget's sign (Relative Bradycardia) is a cardinal clinical hallmark of Typhoid fever. Under normal physiological conditions (Liebermeister's rule), the pulse rate rises by approximately 10 beats per minute for every 1°F rise in body temperature. In typhoid fever, a high body temperature (e.g., 103°F - 104°F) is accompanied by an inappropriately normal or slow pulse rate (70-80 bpm). Always consider Typhoid, Legionella, Yellow fever, or Chlamydia when relative bradycardia is observed!",
         "sections": [
@@ -170,10 +170,10 @@ Severe Intestinal Hemorrhage    Intestinal Perforation & Peritonitis
         "category": "Infectious Diseases",
         "reading_time": "15 min read",
         "key_points": [
-            "Syphilis is a chronic systemic sexually transmitted disease caused by the spirochete Treponema pallidum subspecies pallidum, known as the 'Great Mimicker' due to its protean clinical manifestations.",
+            "Syphilis: a chronic systemic sexually transmitted disease caused by the spirochete Treponema pallidum subspecies pallidum, known as the 'Great Mimicker' due to its protean clinical manifestations.",
             "Acquired Syphilis progresses through 4 stages: Primary (Hard Chancre), Secondary (Maculopapular rash, Condylomata lata, Mucous patches / Snail-track ulcers), Latent (Asymptomatic, serology positive), and Tertiary (Gummatous lesions, Cardiovascular syphilis, Neurosyphilis).",
             "Primary Chancre: Solitary, painless, indurated ulcer with a clean, raw-ham base and rolled margins, accompanied by discrete, non-tender, rubbery regional lymphadenopathy; heals spontaneously in 3-8 weeks.",
-            "Secondary Syphilis is the most infectious stage; oral lesions appear as highly contagious 'mucous patches' and serpiginous 'snail-track ulcers' on the palate, tongue, and buccal mucosa.",
+            "Secondary Syphilis: the most infectious stage; oral lesions appear as highly contagious 'mucous patches' and serpiginous 'snail-track ulcers' on the palate, tongue, and buccal mucosa.",
             "Tertiary Syphilis hallmark: The Gumma, a chronic granulomatous lesion with rubbery, gum-like coagulative necrosis; classically causes painless perforation of the hard palate and nasal septum.",
             "Congenital Syphilis: Transplacental transmission after 16 weeks gestation; Hutchinson's Triad (Hutchinson's notched incisors, Interstitial keratitis, 8th nerve deafness); Mulberry (Moon's) molars.",
             "Diagnostic workup: Darkfield microscopy of lesion exudate (corkscrew motility); Non-treponemal screening tests (VDRL, RPR); Treponemal confirmatory tests (FTA-ABS, TPHA, TP-PA).",
@@ -333,10 +333,10 @@ Lifelong latent dormancy        • Benign Gummatous Syphilis (Skin, Bone, Palat
         "category": "Infectious Diseases",
         "reading_time": "14 min read",
         "key_points": [
-            "Diphtheria is an acute, toxin-mediated infectious disease caused by toxigenic Corynebacterium diphtheriae, characterized by local fibrinous pseudomembrane formation in the respiratory tract and potent systemic exotoxin-induced myocarditis and polyneuropathy.",
+            "Diphtheria: an acute, toxin-mediated infectious disease caused by toxigenic Corynebacterium diphtheriae, characterized by local fibrinous pseudomembrane formation in the respiratory tract and potent systemic exotoxin-induced myocarditis and polyneuropathy.",
             "Microbiology of C. diphtheriae: Gram-positive, pleomorphic, club-shaped bacillus arranged in 'Chinese letter' or angular palisade patterns; metachromatic volutin granules visualized via Albert's stain; cultured on Loffler's serum slope and Potassium Tellurite agar.",
             "The Diphtheritic Pseudomembrane: A tough, thick, adherent, dirty grayish-white leather-like fibrinous membrane over the tonsils and pharynx; attempts to dislodge it cause profuse bleeding.",
-            "Tetanus is a non-communicable, neuro-toxemic disease caused by the neurotoxin (tetanospasmin) produced by Clostridium tetani in an anaerobic wound.",
+            "Tetanus: a non-communicable, neuro-toxemic disease caused by the neurotoxin (tetanospasmin) produced by Clostridium tetani in an anaerobic wound.",
             "Microbiology of C. tetani: Gram-positive, anaerobic, motile, spore-forming bacillus with terminal round spores producing a pathognomonic 'drumstick' appearance.",
             "Pathophysiology of Tetanospasmin: Retrograde intra-axonal transport to spinal cord motor neurons ──► Cleavage of synaptobrevin (VAMP) ──► Blocks exocytosis of inhibitory neurotransmitters (**GABA & Glycine**) from Renshaw interneurons ──► Uncontrolled alpha-motor neuron hyperactivity, continuous muscle rigidity, and agonizing autonomic spasms.",
             "Cardinal Tetanus Signs: Trismus (Lockjaw), Risus Sardonicus (sardonic grin), Opisthotonos (hyper-extended arching of the spine), and autonomic storm."
@@ -486,7 +486,7 @@ Sustained Tonic Contractions & Agonist-Antagonist Co-Contraction Spasms
         "category": "Infectious Diseases",
         "reading_time": "15 min read",
         "key_points": [
-            "Viral exanthems are eruptive cutaneous rashes occurring as systemic manifestations of viral infections, characteristically accompanied by distinct oral enanthems (e.g., Koplik's spots in Measles).",
+            "Viral exanthems: eruptive cutaneous rashes occurring as systemic manifestations of viral infections, characteristically accompanied by distinct oral enanthems (e.g., Koplik's spots in Measles).",
             "Measles (Rubeola): Paramyxovirus; Triad of '3 Cs' (Cough, Coryza, Conjunctivitis) with high fever; Pathognomonic Koplik's spots appear 1-2 days before the maculopapular rash as tiny, white, salt-grain spots on an erythematous base opposite lower molars.",
             "Rubella (German Measles / 3-Day Measles): Togavirus; Milder exanthem with suboccipital/postauricular lymphadenopathy and Forschheimer spots; Congenital Rubella Syndrome triad: Cataracts, Sensorineural Deafness, and Congenital Heart Defects (PDA, Pulmonary Stenosis).",
             "Mumps (Epidemic Parotitis): Paramyxovirus; Painful, bilateral nonsuppurative enlargement of parotid salivary glands; Complications include orchitis, oophoritis, and aseptic meningitis.",
@@ -646,7 +646,7 @@ Virion assembly & budding ──► Cytopathic lysis & CD4+ T-Lymphocyte Apoptos
         "category": "Endocrinology & Metabolism",
         "reading_time": "16 min read",
         "key_points": [
-            "Diabetes Mellitus (DM) is a chronic metabolic disorder characterized by persistent hyperglycemia resulting from absolute defects in insulin secretion (Type 1), peripheral insulin resistance with relative insulin deficiency (Type 2), or gestational hormonal antagonism.",
+            "Diabetes Mellitus (DM): a chronic metabolic disorder characterized by persistent hyperglycemia resulting from absolute defects in insulin secretion (Type 1), peripheral insulin resistance with relative insulin deficiency (Type 2), or gestational hormonal antagonism.",
             "ADA Diagnostic Criteria: Fasting Plasma Glucose (FPG) ≥ 126 mg/dL (7.0 mmol/L), 2-hour post-75g Oral Glucose Tolerance Test (OGTT) ≥ 200 mg/dL (11.1 mmol/L), HbA1c ≥ 6.5% (48 mmol/mol), or Random Plasma Glucose ≥ 200 mg/dL with classic osmotic symptoms.",
             "Classic osmotic symptom triad: Polyuria (osmotic glucosuric diuresis), Polydipsia (thirst center activation by hyperosmolality), and Polyphagia with paradoxical Weight Loss (cellular starvation).",
             "Microvascular Triad (Capillary basement membrane thickening): Retinopathy (cotton-wool spots, neovascularization), Nephropathy (Kimmelstiel-Wilson nodular glomerulosclerosis, microalbuminuria), and Neuropathy (distal symmetrical 'glove-and-stocking' sensory polyneuropathy).",
