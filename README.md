@@ -51,8 +51,8 @@ Every medical topic in this monograph strictly adheres to the university 15-mark
    - Procedural & Interventional Care (Paracentesis, Dialysis, EVBL, Pacemaker)
    - Complication protocols
 8. **Dental & Maxillofacial Considerations** (AHA antibiotic prophylaxis, bleeding/platelet cutoffs, chairside emergency management)
-9. **High-Yield Examiner Viva Pearls**
-10. **Must-Draw Algorithms, Flowcharts & Schematics**
+9. **Viva questions**
+10. **Labelled algorithms and flowcharts**
 
 ## Complete Syllabus Coverage (21 Chapters)
 
@@ -85,7 +85,7 @@ Every medical topic in this monograph strictly adheres to the university 15-mark
 - **Chapter 20**: Shock Syndromes & Cardiopulmonary Resuscitation (BLS / ACLS) *(Hypovolemic, Cardiogenic, Septic, Anaphylactic IM adrenaline, 30:2 CPR)*
 
 ### Part V: Rapid Revision
-- **Chapter 21**: Rapid Revision Master Cheat Sheet: High-Yield Clinical Matrices, Emergency Dosages & Chairside Protocols *(High-yield matrices, formulas, scores, and exam night pearls)*
+- **Chapter 21**: Cheat sheet: Key Tables, Emergency Doses & Chairside Steps
 
 ## Dental Chairside Emergency & Surgical Cutoffs
 
@@ -105,7 +105,7 @@ Every medical topic in this monograph strictly adheres to the university 15-mark
 | Clinical Presentation & Physical Signs | 3 | Detailed systemic examination (Inspection, Palpation, Percussion, Auscultation) and named bedside clinical signs. |
 | Diagnostic Workup & Criteria | 2 | Specific criteria sets (Duke, Jones, ADA, Child-Pugh), laboratory investigations, imaging, and biopsy/culture protocols. |
 | Comprehensive Management & Dental Precautions | 3 | Emergency resuscitation (ABCs), first-line drug classes with generic names, exact dosages, and dental considerations (prophylaxis, bleeding cutoffs). |
-| Must-Draw Diagrams & Flowcharts | 2 | Neat, labeled clinical algorithm, anatomical schematic, or biochemical flowchart. |
+| Labelled Diagrams & Flowcharts | 2 | Neat, labeled clinical algorithm, anatomical schematic, or biochemical flowchart. |
 
 ## Books behind the notes
 

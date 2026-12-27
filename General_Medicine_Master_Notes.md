@@ -45,7 +45,7 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 ### Definition, Classification & Viral Taxonomy
 
-**Definition**: Acute viral hepatitis is a systemic infection predominantly affecting the liver parenchyma, caused by hepatotropic viruses leading to hepatocellular necrosis, inflammation, and clinical jaundice.
+> **Acute viral hepatitis:** A systemic infection predominantly affecting the liver parenchyma, caused by hepatotropic viruses leading to hepatocellular necrosis, inflammation, and clinical jaundice.
 
 ### Hepatotropic Viruses Classification
 | Virus | Family | Genome | Transmission | Incubation | Carrier State / Chronicity |
@@ -211,7 +211,7 @@ Schematic of the 42 nm HBV Dane particle showing outer HBsAg envelope, inner HBc
 
 ### Definition, Classification & Etiology
 
-**Definition**: Acute Liver Failure (ALF) is a rapid deterioration of liver function resulting in altered mental status (hepatic encephalopathy) and coagulopathy (INR ≥ 1.5) in an individual with no prior history of liver disease or underlying cirrhosis.
+> **Acute Liver Failure (ALF):** A rapid deterioration of liver function resulting in altered mental status (hepatic encephalopathy) and coagulopathy (INR ≥ 1.5) in an individual with no prior history of liver disease or underlying cirrhosis.
 
 ### O'Grady Classification of Acute Liver Failure
 | Category | Jaundice to Encephalopathy Onset | Common Etiologies | Cerebral Edema Risk | Prognosis without Transplant |
@@ -230,7 +230,7 @@ Schematic of the 42 nm HBV Dane particle showing outer HBsAg envelope, inner HBc
 
 ### Pathophysiology of Hepatic Encephalopathy & Cerebral Edema
 
-Hepatic encephalopathy (HE) is a neuropsychiatric syndrome caused by biochemical failure of the liver to clear gut-derived neurotoxins:
+> **Hepatic Encephalopathy (HE):** A neuropsychiatric syndrome caused by biochemical failure of the liver to clear gut-derived neurotoxins.
 
 ```
 Gut microbiota deaminate proteins & urea
@@ -369,10 +369,7 @@ Biochemical flowchart of colonic ammonia production, hepatic urea cycle bypass, 
 
 ### Definition, Classification & Etiological Spectrum
 
-**Definition**: Cirrhosis is a chronic, diffuse, progressive pathological entity defined by a pathological triad:
-1. Diffuse hepatocellular degeneration and necrosis.
-2. Extensive collagenous interstitial **fibrosis** (bridging portoportal and portocentral septa).
-3. Parenchymal nodular regeneration replacing normal lobular architecture.
+> **Cirrhosis:** A chronic, diffuse, progressive pathological entity defined by a pathological triad: diffuse hepatocellular degeneration and necrosis; extensive collagenous interstitial **fibrosis** (bridging portoportal and portocentral septa); and parenchymal nodular regeneration replacing normal lobular architecture.
 
 ### Morphological Classification
 * **Micronodular Cirrhosis (Laennec's)**: Nodules uniform and small (< 3 mm in diameter). Classically seen in chronic alcohol abuse, hemochromatosis, and biliary obstruction.
@@ -531,7 +528,7 @@ Anatomical diagram of portal venous circulation showing the 4 portosystemic coll
 
 ### Definition, Classifications & Epidemiology
 
-**Definition**: Protein-Energy Malnutrition (PEM) is a pathological state of undernutrition resulting from varying degrees of deficient intake of protein and energy substrates, frequently compounded by recurrent infectious diarrheas.
+> **Protein-Energy Malnutrition (PEM):** A pathological state of undernutrition resulting from varying degrees of deficient intake of protein and energy substrates, frequently compounded by recurrent infectious diarrheas.
 
 ### Wellcome Trust Working Party Classification
 | Category | Weight for Age (% of Expected) | Bilateral Pitting Edema |
@@ -676,12 +673,14 @@ Hand-drawn comparison diagram displaying the 'Moon face', pedal edema, and flaky
 
 ### Dysphagia: Definition, Terminology & Classification
 
-**Definition**: Dysphagia is the sensation of sticking, impedance, or obstruction to the normal transit of food or liquids from the mouth into the stomach.
+> **Dysphagia:** The sensation of sticking, impedance, or obstruction to the normal transit of food or liquids from the mouth into the stomach.
 
 ### Clinical Terminology
-* **Odynophagia**: Painful swallowing, classically associated with severe mucosal ulceration (Candida, HSV, CMV esophagitis, or radiation).
-* **Phagophobia**: Fear of swallowing (observed in Rabies, Tetanus, and severe pharyngeal paralysis).
-* **Globus Hystericus**: Sensation of a lump in the throat unrelated to swallowing, without organic esophageal pathology.
+> **Odynophagia:** Painful swallowing, classically associated with severe mucosal ulceration (Candida, HSV, CMV esophagitis, or radiation).
+
+> **Phagophobia:** Fear of swallowing (observed in Rabies, Tetanus, and severe pharyngeal paralysis).
+
+> **Globus Hystericus:** Sensation of a lump in the throat unrelated to swallowing, without organic esophageal pathology.
 
 ### Etiological Classification of Dysphagia
 ```
@@ -828,7 +827,7 @@ Schematic of the Barium Swallow showing the smooth 'Bird-beak' tapering of Achal
 
 ### Definition, Epidemiology & Molecular Mimicry
 
-**Definition**: Acute Rheumatic Fever (ARF) is a non-suppurative, delayed systemic autoimmune inflammatory disease affecting collagen connective tissues, predominantly the heart, joints, central nervous system, skin, and subcutaneous tissues, occurring as a delayed complication of pharyngeal infection with *Streptococcus pyogenes* (Group A Beta-Hemolytic Streptococcus).
+> **Acute Rheumatic Fever (ARF):** A non-suppurative, delayed systemic autoimmune inflammatory disease affecting collagen connective tissues, predominantly the heart, joints, central nervous system, skin, and subcutaneous tissues, occurring as a delayed complication of pharyngeal infection with *Streptococcus pyogenes* (Group A Beta-Hemolytic Streptococcus).
 
 ### Epidemiology
 * Peak incidence: Children aged 5 to 15 years (rare < 3 years and adults).
@@ -1007,7 +1006,7 @@ Histological schematic of the Aschoff nodule showing central fibrinoid necrosis,
 
 ### Definition, Classification & Microbiology
 
-**Definition**: Infective Endocarditis (IE) is an invasive microbial colonization of the cardiac endocardium, predominantly involving heart valves (native or prosthetic), chordae tendineae, or mural endocardium, characterized by the pathognomonic development of **vegetations** and associated with persistent bacteremia, valve destruction, septic embolization, and immune complex phenomena.
+> **Infective Endocarditis (IE):** An invasive microbial colonization of the cardiac endocardium, predominantly involving heart valves (native or prosthetic), chordae tendineae, or mural endocardium, characterized by the pathognomonic development of **vegetations** and associated with persistent bacteremia, valve destruction, septic embolization, and immune complex phenomena.
 
 ### Classification: Acute vs Subacute Infective Endocarditis
 | Parameter | Acute Infective Endocarditis | Subacute Infective Endocarditis (SBE) |
@@ -1191,7 +1190,7 @@ Schematic of the heart showing vegetation on the mitral valve, accompanied by an
 
 ### Definition, Classification & Pathophysiology
 
-**Definition**: Myocardial Infarction (MI) is defined pathologically as myocardial cell death (coagulative necrosis) attributable to prolonged, severe ischemia.
+> **Myocardial Infarction (MI):** Pathologically, myocardial cell death (coagulative necrosis) attributable to prolonged, severe ischemia.
 
 ### Universal Classification of Myocardial Infarction (Fourth Universal Definition)
 * **Type 1 MI**: Spontaneous MI related to atherosclerotic plaque rupture, ulceration, fissure, or dissection with intraluminal coronary thrombosis.
@@ -1373,7 +1372,7 @@ ECG wave evolution diagram showing the progression: normal baseline ──► hy
 
 ### Heart Failure: Definition, Classifications & Hemodynamics
 
-**Definition**: Heart Failure (HF) is a pathophysiological state in which an abnormality of cardiac function is responsible for the failure of the heart to pump blood at a rate commensurate with the requirements of the metabolizing tissues, or can do so only from an abnormally elevated filling pressure.
+> **Heart Failure (HF):** A pathophysiological state in which an abnormality of cardiac function is responsible for the failure of the heart to pump blood at a rate commensurate with the requirements of the metabolizing tissues, or can do so only from an abnormally elevated filling pressure.
 
 ### Classification Systems
 1. **By Ejection Fraction (European Society of Cardiology - ESC)**:
@@ -1435,7 +1434,7 @@ Secreted by ventricular cardiomyocytes in response to excessive wall stretch and
 
 ### Systemic Hypertension: Definition, JNC Classification & Crisis
 
-**Definition**: Systemic hypertension is a chronic, persistent elevation of systemic arterial blood pressure requiring therapeutic intervention to mitigate cardiovascular, cerebrovascular, and renal morbidity.
+> **Systemic hypertension:** A chronic, persistent elevation of systemic arterial blood pressure requiring therapeutic intervention to mitigate cardiovascular, cerebrovascular, and renal morbidity.
 
 ### JNC-7 / WHO Blood Pressure Classification (Adults ≥ 18 Years)
 | Category | Systolic Blood Pressure (mmHg) | Diastolic Blood Pressure (mmHg) |
@@ -1525,7 +1524,7 @@ Hemodynamic Frank-Starling curve comparing the normal myocardium against the dep
 
 ### Definition, Classifications & Hemodynamic Principles
 
-**Definition**: Congenital Heart Disease (CHD) refers to any structural abnormality of the heart or intrathoracic great vessels that develops during embryological cardiogenesis and is present at birth.
+> **Congenital Heart Disease (CHD):** Any structural abnormality of the heart or intrathoracic great vessels that develops during embryological cardiogenesis and is present at birth.
 
 ### Major Hemodynamic Classification
 ```
@@ -1667,7 +1666,7 @@ Schematic of the 4 anatomical defects of Tetralogy of Fallot (infundibular PS, p
 
 ### Definition, Microbiology & Epidemiology
 
-**Definition**: Enteric fever is an acute, life-threatening systemic febrile illness characterized by prolonged bacteremia, reticuloendothelial inflammation, ulceration of intestinal lymphoid tissue (Peyer's patches), and constitutional symptoms, caused by *Salmonella enterica* serovars.
+> **Enteric fever:** An acute, life-threatening systemic febrile illness characterized by prolonged bacteremia, reticuloendothelial inflammation, ulceration of intestinal lymphoid tissue (Peyer's patches), and constitutional symptoms, caused by *Salmonella enterica* serovars.
 
 ### Microbiology
 * Gram-negative, flagellated, non-spore-forming, motile, facultative anaerobic bacilli belonging to the family Enterobacteriaceae.
@@ -1825,7 +1824,7 @@ Timeline diagram illustrating the BASU schedule of diagnostic yields (Blood cult
 
 ### Microbiology, Taxonomy & Transmission
 
-**Definition**: Syphilis is an infectious, multi-system chronic treponematosis caused by *Treponema pallidum*, transmitted predominantly by sexual intercourse or transplacentally from mother to fetus, characterized by episodic active clinical episodes interspersed with prolonged asymptomatic latent periods.
+> **Syphilis:** An infectious, multi-system chronic treponematosis caused by *Treponema pallidum*, transmitted predominantly by sexual intercourse or transplacentally from mother to fetus, characterized by episodic active clinical episodes interspersed with prolonged asymptomatic latent periods.
 
 ### Microbiology of Treponema pallidum
 * Slender, tightly coiled, helically shaped spirochete (6 to 15 mcm long, 0.1 to 0.2 mcm wide).
@@ -1993,7 +1992,7 @@ Schematic of Hutchinson's teeth showing the screwdriver-shaped notched central i
 
 ### Diphtheria: Microbiology, Pathogenesis & Clinical Features
 
-**Definition**: Diphtheria is an acute, highly communicable bacterial infection caused by toxigenic strains of *Corynebacterium diphtheriae*, manifesting as localized pseudomembranous respiratory inflammation accompanied by systemic exotoxin-mediated damage to the myocardium, nervous system, and kidneys.
+> **Diphtheria:** An acute, highly communicable bacterial infection caused by toxigenic strains of *Corynebacterium diphtheriae*, manifesting as localized pseudomembranous respiratory inflammation accompanied by systemic exotoxin-mediated damage to the myocardium, nervous system, and kidneys.
 
 ### Microbiology & Laboratory Diagnostics
 * Gram-positive, non-encapsulated, non-motile, non-sporing, pleomorphic club-shaped rods.
@@ -2038,7 +2037,7 @@ Schematic of Hutchinson's teeth showing the screwdriver-shaped notched central i
 
 ### Tetanus: Microbiology, Pathogenesis & Spasm Cascade
 
-**Definition**: Tetanus (Lockjaw) is an acute, non-communicable neuro-toxemic disorder caused by the contamination of wounds by the spores of *Clostridium tetani*, characterized by persistent tonic muscle contraction with superimposed painful paroxysmal spasms.
+> **Tetanus (Lockjaw):** An acute, non-communicable neuro-toxemic disorder caused by the contamination of wounds by the spores of *Clostridium tetani*, characterized by persistent tonic muscle contraction with superimposed painful paroxysmal spasms.
 
 ### Microbiology
 * Gram-positive, obligate anaerobic, motile bacillus.
@@ -2165,7 +2164,7 @@ Microscopic drawing of Corynebacterium diphtheriae showing Chinese-letter angula
 
 ### HIV & AIDS: Virology, Target Cells & Immunopathogenesis
 
-**Definition**: Acquired Immunodeficiency Syndrome (AIDS) is the terminal, life-threatening clinical stage of infection with the Human Immunodeficiency Virus (HIV), characterized by profound, progressive depletion of CD4+ T-helper lymphocytes, crippling cell-mediated immunity and resulting in opportunistic infections and secondary malignancies.
+> **Acquired Immunodeficiency Syndrome (AIDS):** The terminal, life-threatening clinical stage of infection with the Human Immunodeficiency Virus (HIV), characterized by profound, progressive depletion of CD4+ T-helper lymphocytes, crippling cell-mediated immunity and resulting in opportunistic infections and secondary malignancies.
 
 ### Virology & Target Binding
 * Enveloped, positive-sense single-stranded RNA retrovirus belonging to the *Lentivirus* genus.
@@ -2316,7 +2315,7 @@ Schematic of the lateral border of the tongue illustrating the corrugated appear
 
 ### Definition, Classification & ADA Diagnostic Criteria
 
-**Definition**: Diabetes Mellitus (DM) is a group of metabolic diseases characterized by chronic hyperglycemia resulting from defects in insulin secretion, insulin action, or both, leading to long-term microvascular and macrovascular complications.
+> **Diabetes Mellitus (DM):** A group of metabolic diseases characterized by chronic hyperglycemia resulting from defects in insulin secretion, insulin action, or both, leading to long-term microvascular and macrovascular complications.
 
 ### Classification (American Diabetes Association - ADA)
 1. **Type 1 Diabetes Mellitus (T1DM: 5–10%)**:
@@ -2366,7 +2365,7 @@ MICROVASCULAR COMPLICATIONS                                     MACROVASCULAR CO
 
 ### Diabetic Ketoacidosis (DKA): Pathogenesis & Management
 
-**Definition**: DKA is an acute, life-threatening emergency occurring predominantly in Type 1 DM, characterized by the triad of: **Hyperglycemia + Metabolic Acidosis + Ketonemia**.
+> **Diabetic Ketoacidosis (DKA):** An acute, life-threatening emergency occurring predominantly in Type 1 DM, characterized by the triad of: **Hyperglycemia + Metabolic Acidosis + Ketonemia**.
 
 ### Pathophysiological Cascade
 ```
@@ -2488,7 +2487,7 @@ Biochemical flowchart showing the lipolytic cascade of diabetic ketoacidosis: in
 
 ### Definition, Classification & Etiological Risk Factors
 
-**Definition**: Leukemias are a group of neoplastic diseases characterized by the unrestrained clonal proliferation of white blood cell precursors in the bone marrow, crowding out normal erythroid, megakaryocytic, and myeloid elements, with spillover of immature malignant cells into the peripheral bloodstream and widespread organ infiltration.
+> **Leukemias:** A group of neoplastic diseases characterized by the unrestrained clonal proliferation of white blood cell precursors in the bone marrow, crowding out normal erythroid, megakaryocytic, and myeloid elements, with spillover of immature malignant cells into the peripheral bloodstream and widespread organ infiltration.
 
 ### Broad Pathological Classification
 ```
@@ -2676,7 +2675,7 @@ Glomerular diseases present clinically as either **Nephrotic Syndrome** (podocyt
 
 ### Chronic Kidney Disease (CKD): Staging & Pathophysiology
 
-**Definition**: CKD is defined as kidney damage (e.g., albuminuria) or an estimated GFR < 60 mL/min/1.73m² persisting for **greater than 3 months**, irrespective of cause.
+> **Chronic Kidney Disease (CKD):** Kidney damage (e.g., albuminuria) or an estimated GFR < 60 mL/min/1.73m² persisting for **greater than 3 months**, irrespective of cause.
 
 ### KDIGO Staging of Chronic Kidney Disease
 | CKD Stage | Description | eGFR Range (mL/min/1.73m²) | Clinical Management Focus |
@@ -2699,7 +2698,7 @@ Glomerular diseases present clinically as either **Nephrotic Syndrome** (podocyt
 
 ### Uremic Stomatitis & Oral Manifestations of Renal Disease
 
-Uremic stomatitis is an intraoral manifestation appearing in advanced renal failure (Blood Urea Nitrogen > 100 mg/dL):
+> **Uremic Stomatitis:** An intraoral manifestation appearing in advanced renal failure (Blood Urea Nitrogen > 100 mg/dL).
 
 ```
 High circulating systemic blood urea concentrations
@@ -2837,7 +2836,7 @@ Left Facial Nucleus (Lower)            Right Facial Nucleus (Lower)
 
 ### Bell's Palsy: Etiopathogenesis & Topodiagnostic Signs
 
-**Definition**: Bell's Palsy is an acute, unilateral, lower motor neuron paralysis of the facial nerve of unknown etiology, representing the single most common cause of facial paralysis (>70% of all cases).
+> **Bell's Palsy:** An acute, unilateral, lower motor neuron paralysis of the facial nerve of unknown etiology, representing the single most common cause of facial paralysis (>70% of all cases).
 
 ### Pathogenesis
 * Primary trigger: Reactivation of latent **Herpes Simplex Virus Type 1 (HSV-1)** or **Varicella Zoster Virus (VZV)** within the geniculate ganglion.
@@ -2935,7 +2934,7 @@ Anatomical schematic illustrating bilateral cortical upper motor neuron innervat
 
 ### Definition, Microbiology & Routes of Infection
 
-**Definition**: Acute meningitis is an infection and inflammatory reaction involving the arachnoid membrane, pia mater, and the cerebrospinal fluid (CSF) circulating within the subarachnoid space and ventricular system.
+> **Acute meningitis:** An infection and inflammatory reaction involving the arachnoid membrane, pia mater, and the cerebrospinal fluid (CSF) circulating within the subarachnoid space and ventricular system.
 
 ### Major Bacterial Pathogens by Age Group
 | Age Group | Commonest Bacterial Pathogens |
@@ -3071,7 +3070,7 @@ Schematic illustrating the physical demonstration of Kernig's sign (knee extensi
 
 ### Definition, Classification & Hemodynamic Profiles
 
-**Definition**: Shock is a life-threatening, generalized maldistribution of blood flow resulting in failure of the microcirculation to deliver adequate oxygen and nutrients to meet the metabolic demands of vital tissues, leading to cellular hypoxia, anaerobic glycolysis, intracellular lactic acidosis, and irreversible multi-organ failure.
+> **Shock:** A life-threatening, generalized maldistribution of blood flow resulting in failure of the microcirculation to deliver adequate oxygen and nutrients to meet the metabolic demands of vital tissues, leading to cellular hypoxia, anaerobic glycolysis, intracellular lactic acidosis, and irreversible multi-organ failure.
 
 ### Hemodynamic Profiles of Shock States
 | Shock Category | Cardiac Output (CO) | Preload (CVP / PCWP) | Afterload (SVR) | Mixed Venous Oxygen (ScvO2) | Skin Temperature & Perfusion |
