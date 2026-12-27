@@ -29,7 +29,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Definition, Classification & Etiological Risk Factors",
-                "content": """**Definition**: Leukemias are a group of neoplastic diseases characterized by the unrestrained clonal proliferation of white blood cell precursors in the bone marrow, crowding out normal erythroid, megakaryocytic, and myeloid elements, with spillover of immature malignant cells into the peripheral bloodstream and widespread organ infiltration.
+                "content": """> **Leukemias:** A group of neoplastic diseases characterized by the unrestrained clonal proliferation of white blood cell precursors in the bone marrow, crowding out normal erythroid, megakaryocytic, and myeloid elements, with spillover of immature malignant cells into the peripheral bloodstream and widespread organ infiltration.
 
 ### Broad Pathological Classification
 ```
@@ -211,7 +211,7 @@ ACUTE MYELOID LEUKEMIA         CHRONIC MYELOGENOUS LEUKEMIA     ACUTE LYMPHOBLAS
             },
             {
                 "title": "2. Chronic Kidney Disease (CKD): Staging & Pathophysiology",
-                "content": """**Definition**: CKD is defined as kidney damage (e.g., albuminuria) or an estimated GFR < 60 mL/min/1.73m² persisting for **greater than 3 months**, irrespective of cause.
+                "content": """> **Chronic Kidney Disease (CKD):** Kidney damage (e.g., albuminuria) or an estimated GFR < 60 mL/min/1.73m² persisting for **greater than 3 months**, irrespective of cause.
 
 ### KDIGO Staging of Chronic Kidney Disease
 | CKD Stage | Description | eGFR Range (mL/min/1.73m²) | Clinical Management Focus |
@@ -234,7 +234,7 @@ ACUTE MYELOID LEUKEMIA         CHRONIC MYELOGENOUS LEUKEMIA     ACUTE LYMPHOBLAS
             },
             {
                 "title": "3. Uremic Stomatitis & Oral Manifestations of Renal Disease",
-                "content": """Uremic stomatitis is an intraoral manifestation appearing in advanced renal failure (Blood Urea Nitrogen > 100 mg/dL):
+                "content": """> **Uremic Stomatitis:** An intraoral manifestation appearing in advanced renal failure (Blood Urea Nitrogen > 100 mg/dL).
 
 ```
 High circulating systemic blood urea concentrations
@@ -367,7 +367,7 @@ Left Facial Nucleus (Lower)            Right Facial Nucleus (Lower)
             },
             {
                 "title": "3. Bell's Palsy: Etiopathogenesis & Topodiagnostic Signs",
-                "content": """**Definition**: Bell's Palsy is an acute, unilateral, lower motor neuron paralysis of the facial nerve of unknown etiology, representing the single most common cause of facial paralysis (>70% of all cases).
+                "content": """> **Bell's Palsy:** An acute, unilateral, lower motor neuron paralysis of the facial nerve of unknown etiology, representing the single most common cause of facial paralysis (>70% of all cases).
 
 ### Pathogenesis
 * Primary trigger: Reactivation of latent **Herpes Simplex Virus Type 1 (HSV-1)** or **Varicella Zoster Virus (VZV)** within the geniculate ganglion.
@@ -460,7 +460,7 @@ Left Facial Nucleus (Lower)            Right Facial Nucleus (Lower)
         "sections": [
             {
                 "title": "1. Definition, Microbiology & Routes of Infection",
-                "content": """**Definition**: Acute meningitis is an infection and inflammatory reaction involving the arachnoid membrane, pia mater, and the cerebrospinal fluid (CSF) circulating within the subarachnoid space and ventricular system.
+                "content": """> **Acute meningitis:** An infection and inflammatory reaction involving the arachnoid membrane, pia mater, and the cerebrospinal fluid (CSF) circulating within the subarachnoid space and ventricular system.
 
 ### Major Bacterial Pathogens by Age Group
 | Age Group | Commonest Bacterial Pathogens |
@@ -592,7 +592,7 @@ VASCULITIS & THROMBOSIS OF CEREBRAL VESSELS     OBSTRUCTION OF CSF OUTFLOW AT AR
         "sections": [
             {
                 "title": "1. Definition, Classification & Hemodynamic Profiles",
-                "content": """**Definition**: Shock is a life-threatening, generalized maldistribution of blood flow resulting in failure of the microcirculation to deliver adequate oxygen and nutrients to meet the metabolic demands of vital tissues, leading to cellular hypoxia, anaerobic glycolysis, intracellular lactic acidosis, and irreversible multi-organ failure.
+                "content": """> **Shock:** A life-threatening, generalized maldistribution of blood flow resulting in failure of the microcirculation to deliver adequate oxygen and nutrients to meet the metabolic demands of vital tissues, leading to cellular hypoxia, anaerobic glycolysis, intracellular lactic acidosis, and irreversible multi-organ failure.
 
 ### Hemodynamic Profiles of Shock States
 | Shock Category | Cardiac Output (CO) | Preload (CVP / PCWP) | Afterload (SVR) | Mixed Venous Oxygen (ScvO2) | Skin Temperature & Perfusion |

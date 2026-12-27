@@ -28,7 +28,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Definition, Classification & Viral Taxonomy",
-                "content": """**Definition**: Acute viral hepatitis is a systemic infection predominantly affecting the liver parenchyma, caused by hepatotropic viruses leading to hepatocellular necrosis, inflammation, and clinical jaundice.
+                "content": """> **Acute viral hepatitis:** A systemic infection predominantly affecting the liver parenchyma, caused by hepatotropic viruses leading to hepatocellular necrosis, inflammation, and clinical jaundice.
 
 ### Hepatotropic Viruses Classification
 | Virus | Family | Genome | Transmission | Incubation | Carrier State / Chronicity |
@@ -189,7 +189,7 @@ Host Cytotoxic CD8+ T-Lymphocytes recognize viral epitopes
         "sections": [
             {
                 "title": "1. Definition, Classification & Etiology",
-                "content": """**Definition**: Acute Liver Failure (ALF) is a rapid deterioration of liver function resulting in altered mental status (hepatic encephalopathy) and coagulopathy (INR ≥ 1.5) in an individual with no prior history of liver disease or underlying cirrhosis.
+                "content": """> **Acute Liver Failure (ALF):** A rapid deterioration of liver function resulting in altered mental status (hepatic encephalopathy) and coagulopathy (INR ≥ 1.5) in an individual with no prior history of liver disease or underlying cirrhosis.
 
 ### O'Grady Classification of Acute Liver Failure
 | Category | Jaundice to Encephalopathy Onset | Common Etiologies | Cerebral Edema Risk | Prognosis without Transplant |
@@ -208,7 +208,7 @@ Host Cytotoxic CD8+ T-Lymphocytes recognize viral epitopes
             },
             {
                 "title": "2. Pathophysiology of Hepatic Encephalopathy & Cerebral Edema",
-                "content": """Hepatic encephalopathy (HE) is a neuropsychiatric syndrome caused by biochemical failure of the liver to clear gut-derived neurotoxins:
+                "content": """> **Hepatic Encephalopathy (HE):** A neuropsychiatric syndrome caused by biochemical failure of the liver to clear gut-derived neurotoxins.
 
 ```
 Gut microbiota deaminate proteins & urea
@@ -342,10 +342,7 @@ Increased Intracranial Pressure (ICP) ──► Brainstem Herniation (Leading ca
         "sections": [
             {
                 "title": "1. Definition, Classification & Etiological Spectrum",
-                "content": """**Definition**: Cirrhosis is a chronic, diffuse, progressive pathological entity defined by a pathological triad:
-1. Diffuse hepatocellular degeneration and necrosis.
-2. Extensive collagenous interstitial **fibrosis** (bridging portoportal and portocentral septa).
-3. Parenchymal nodular regeneration replacing normal lobular architecture.
+                "content": """> **Cirrhosis:** A chronic, diffuse, progressive pathological entity defined by a pathological triad: diffuse hepatocellular degeneration and necrosis; extensive collagenous interstitial **fibrosis** (bridging portoportal and portocentral septa); and parenchymal nodular regeneration replacing normal lobular architecture.
 
 ### Morphological Classification
 * **Micronodular Cirrhosis (Laennec's)**: Nodules uniform and small (< 3 mm in diameter). Classically seen in chronic alcohol abuse, hemochromatosis, and biliary obstruction.
@@ -499,7 +496,7 @@ Calculated using a logarithmic formula incorporating: **Serum Bilirubin, Serum C
         "sections": [
             {
                 "title": "1. Definition, Classifications & Epidemiology",
-                "content": """**Definition**: Protein-Energy Malnutrition (PEM) is a pathological state of undernutrition resulting from varying degrees of deficient intake of protein and energy substrates, frequently compounded by recurrent infectious diarrheas.
+                "content": """> **Protein-Energy Malnutrition (PEM):** A pathological state of undernutrition resulting from varying degrees of deficient intake of protein and energy substrates, frequently compounded by recurrent infectious diarrheas.
 
 ### Wellcome Trust Working Party Classification
 | Category | Weight for Age (% of Expected) | Bilateral Pitting Edema |
@@ -639,12 +636,14 @@ Focuses on reversing immediate life threats without overwhelming metabolic reser
         "sections": [
             {
                 "title": "1. Dysphagia: Definition, Terminology & Classification",
-                "content": """**Definition**: Dysphagia is the sensation of sticking, impedance, or obstruction to the normal transit of food or liquids from the mouth into the stomach.
+                "content": """> **Dysphagia:** The sensation of sticking, impedance, or obstruction to the normal transit of food or liquids from the mouth into the stomach.
 
 ### Clinical Terminology
-* **Odynophagia**: Painful swallowing, classically associated with severe mucosal ulceration (Candida, HSV, CMV esophagitis, or radiation).
-* **Phagophobia**: Fear of swallowing (observed in Rabies, Tetanus, and severe pharyngeal paralysis).
-* **Globus Hystericus**: Sensation of a lump in the throat unrelated to swallowing, without organic esophageal pathology.
+> **Odynophagia:** Painful swallowing, classically associated with severe mucosal ulceration (Candida, HSV, CMV esophagitis, or radiation).
+
+> **Phagophobia:** Fear of swallowing (observed in Rabies, Tetanus, and severe pharyngeal paralysis).
+
+> **Globus Hystericus:** Sensation of a lump in the throat unrelated to swallowing, without organic esophageal pathology.
 
 ### Etiological Classification of Dysphagia
 ```

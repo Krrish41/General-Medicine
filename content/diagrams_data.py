@@ -387,7 +387,7 @@ FLASHCARDS = {
     "chap14_viral_exanthems_and_hiv": [
         {"q": "What are Koplik's spots and when do they appear?", "a": "Pathognomonic bluish-white salt-like specks on an erythematous base opposite lower molars; appear 1-2 days before the generalized measles rash."},
         {"q": "What CD4 count defines the transition from HIV infection to clinical AIDS?", "a": "CD4 T-lymphocyte count < 200 cells/mm³ (or presence of an AIDS-defining condition such as PCP or Kaposi sarcoma)."},
-        {"q": "Name 3 high-yield oral manifestations that raise clinical suspicion of undiagnosed HIV.", "a": "1. Pseudomembranous Oral Candidiasis (thrush), 2. Oral Hairy Leukoplakia (EBV on lateral tongue), 3. Kaposi Sarcoma (HHV-8 purplish palate lesions)."}
+        {"q": "Name 3 oral manifestations that raise clinical suspicion of undiagnosed HIV.", "a": "1. Pseudomembranous Oral Candidiasis (thrush), 2. Oral Hairy Leukoplakia (EBV on lateral tongue), 3. Kaposi Sarcoma (HHV-8 purplish palate lesions)."}
     ],
     "chap15_diabetes_and_dka": [
         {"q": "What diagnostic triad defines Diabetic Ketoacidosis (DKA)?", "a": "1. Hyperglycemia (blood glucose > 250 mg/dL), 2. Ketosis (ketonemia / ketonuria), 3. Metabolic acidosis (arterial pH < 7.30, serum bicarbonate < 18 mEq/L)."},

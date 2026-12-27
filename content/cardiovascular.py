@@ -29,7 +29,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Definition, Epidemiology & Molecular Mimicry",
-                "content": """**Definition**: Acute Rheumatic Fever (ARF) is a non-suppurative, delayed systemic autoimmune inflammatory disease affecting collagen connective tissues, predominantly the heart, joints, central nervous system, skin, and subcutaneous tissues, occurring as a delayed complication of pharyngeal infection with *Streptococcus pyogenes* (Group A Beta-Hemolytic Streptococcus).
+                "content": """> **Acute Rheumatic Fever (ARF):** A non-suppurative, delayed systemic autoimmune inflammatory disease affecting collagen connective tissues, predominantly the heart, joints, central nervous system, skin, and subcutaneous tissues, occurring as a delayed complication of pharyngeal infection with *Streptococcus pyogenes* (Group A Beta-Hemolytic Streptococcus).
 
 ### Epidemiology
 * Peak incidence: Children aged 5 to 15 years (rare < 3 years and adults).
@@ -203,7 +203,7 @@ Decades of recurrent low-grade inflammation cause progressive valvular fibrosis:
         "sections": [
             {
                 "title": "1. Definition, Classification & Microbiology",
-                "content": """**Definition**: Infective Endocarditis (IE) is an invasive microbial colonization of the cardiac endocardium, predominantly involving heart valves (native or prosthetic), chordae tendineae, or mural endocardium, characterized by the pathognomonic development of **vegetations** and associated with persistent bacteremia, valve destruction, septic embolization, and immune complex phenomena.
+                "content": """> **Infective Endocarditis (IE):** An invasive microbial colonization of the cardiac endocardium, predominantly involving heart valves (native or prosthetic), chordae tendineae, or mural endocardium, characterized by the pathognomonic development of **vegetations** and associated with persistent bacteremia, valve destruction, septic embolization, and immune complex phenomena.
 
 ### Classification: Acute vs Subacute Infective Endocarditis
 | Parameter | Acute Infective Endocarditis | Subacute Infective Endocarditis (SBE) |
@@ -382,7 +382,7 @@ All dental procedures that involve:
         "sections": [
             {
                 "title": "1. Definition, Classification & Pathophysiology",
-                "content": """**Definition**: Myocardial Infarction (MI) is defined pathologically as myocardial cell death (coagulative necrosis) attributable to prolonged, severe ischemia.
+                "content": """> **Myocardial Infarction (MI):** Pathologically, myocardial cell death (coagulative necrosis) attributable to prolonged, severe ischemia.
 
 ### Universal Classification of Myocardial Infarction (Fourth Universal Definition)
 * **Type 1 MI**: Spontaneous MI related to atherosclerotic plaque rupture, ulceration, fissure, or dissection with intraluminal coronary thrombosis.
@@ -558,7 +558,7 @@ GOLD STANDARD                                                YES                
         "sections": [
             {
                 "title": "1. Heart Failure: Definition, Classifications & Hemodynamics",
-                "content": """**Definition**: Heart Failure (HF) is a pathophysiological state in which an abnormality of cardiac function is responsible for the failure of the heart to pump blood at a rate commensurate with the requirements of the metabolizing tissues, or can do so only from an abnormally elevated filling pressure.
+                "content": """> **Heart Failure (HF):** A pathophysiological state in which an abnormality of cardiac function is responsible for the failure of the heart to pump blood at a rate commensurate with the requirements of the metabolizing tissues, or can do so only from an abnormally elevated filling pressure.
 
 ### Classification Systems
 1. **By Ejection Fraction (European Society of Cardiology - ESC)**:
@@ -620,7 +620,7 @@ Secreted by ventricular cardiomyocytes in response to excessive wall stretch and
             },
             {
                 "title": "4. Systemic Hypertension: Definition, JNC Classification & Crisis",
-                "content": """**Definition**: Systemic hypertension is a chronic, persistent elevation of systemic arterial blood pressure requiring therapeutic intervention to mitigate cardiovascular, cerebrovascular, and renal morbidity.
+                "content": """> **Systemic hypertension:** A chronic, persistent elevation of systemic arterial blood pressure requiring therapeutic intervention to mitigate cardiovascular, cerebrovascular, and renal morbidity.
 
 ### JNC-7 / WHO Blood Pressure Classification (Adults ≥ 18 Years)
 | Category | Systolic Blood Pressure (mmHg) | Diastolic Blood Pressure (mmHg) |
@@ -706,7 +706,7 @@ Secreted by ventricular cardiomyocytes in response to excessive wall stretch and
         "sections": [
             {
                 "title": "1. Definition, Classifications & Hemodynamic Principles",
-                "content": """**Definition**: Congenital Heart Disease (CHD) refers to any structural abnormality of the heart or intrathoracic great vessels that develops during embryological cardiogenesis and is present at birth.
+                "content": """> **Congenital Heart Disease (CHD):** Any structural abnormality of the heart or intrathoracic great vessels that develops during embryological cardiogenesis and is present at birth.
 
 ### Major Hemodynamic Classification
 ```

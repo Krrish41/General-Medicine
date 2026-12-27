@@ -201,7 +201,7 @@ EXAM_RUBRIC_CRITERIA = [
         "criteria": "Emergency resuscitation (ABCs), first-line drug classes with generic names, exact dosages, and dental considerations (prophylaxis, bleeding cutoffs)."
     },
     {
-        "section": "6. Must-Draw Diagrams & Flowcharts",
+        "section": "6. Labelled Diagrams & Flowcharts",
         "weight": "2 Marks",
         "criteria": "Neat, labeled clinical algorithm, anatomical schematic, or biochemical flowchart."
     }

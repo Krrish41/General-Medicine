@@ -29,7 +29,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Definition, Microbiology & Epidemiology",
-                "content": """**Definition**: Enteric fever is an acute, life-threatening systemic febrile illness characterized by prolonged bacteremia, reticuloendothelial inflammation, ulceration of intestinal lymphoid tissue (Peyer's patches), and constitutional symptoms, caused by *Salmonella enterica* serovars.
+                "content": """> **Enteric fever:** An acute, life-threatening systemic febrile illness characterized by prolonged bacteremia, reticuloendothelial inflammation, ulceration of intestinal lymphoid tissue (Peyer's patches), and constitutional symptoms, caused by *Salmonella enterica* serovars.
 
 ### Microbiology
 * Gram-negative, flagellated, non-spore-forming, motile, facultative anaerobic bacilli belonging to the family Enterobacteriaceae.
@@ -183,7 +183,7 @@ Severe Intestinal Hemorrhage    Intestinal Perforation & Peritonitis
         "sections": [
             {
                 "title": "1. Microbiology, Taxonomy & Transmission",
-                "content": """**Definition**: Syphilis is an infectious, multi-system chronic treponematosis caused by *Treponema pallidum*, transmitted predominantly by sexual intercourse or transplacentally from mother to fetus, characterized by episodic active clinical episodes interspersed with prolonged asymptomatic latent periods.
+                "content": """> **Syphilis:** An infectious, multi-system chronic treponematosis caused by *Treponema pallidum*, transmitted predominantly by sexual intercourse or transplacentally from mother to fetus, characterized by episodic active clinical episodes interspersed with prolonged asymptomatic latent periods.
 
 ### Microbiology of Treponema pallidum
 * Slender, tightly coiled, helically shaped spirochete (6 to 15 mcm long, 0.1 to 0.2 mcm wide).
@@ -345,7 +345,7 @@ Lifelong latent dormancy        • Benign Gummatous Syphilis (Skin, Bone, Palat
         "sections": [
             {
                 "title": "1. Diphtheria: Microbiology, Pathogenesis & Clinical Features",
-                "content": """**Definition**: Diphtheria is an acute, highly communicable bacterial infection caused by toxigenic strains of *Corynebacterium diphtheriae*, manifesting as localized pseudomembranous respiratory inflammation accompanied by systemic exotoxin-mediated damage to the myocardium, nervous system, and kidneys.
+                "content": """> **Diphtheria:** An acute, highly communicable bacterial infection caused by toxigenic strains of *Corynebacterium diphtheriae*, manifesting as localized pseudomembranous respiratory inflammation accompanied by systemic exotoxin-mediated damage to the myocardium, nervous system, and kidneys.
 
 ### Microbiology & Laboratory Diagnostics
 * Gram-positive, non-encapsulated, non-motile, non-sporing, pleomorphic club-shaped rods.
@@ -390,7 +390,7 @@ Lifelong latent dormancy        • Benign Gummatous Syphilis (Skin, Bone, Palat
             },
             {
                 "title": "4. Tetanus: Microbiology, Pathogenesis & Spasm Cascade",
-                "content": """**Definition**: Tetanus (Lockjaw) is an acute, non-communicable neuro-toxemic disorder caused by the contamination of wounds by the spores of *Clostridium tetani*, characterized by persistent tonic muscle contraction with superimposed painful paroxysmal spasms.
+                "content": """> **Tetanus (Lockjaw):** An acute, non-communicable neuro-toxemic disorder caused by the contamination of wounds by the spores of *Clostridium tetani*, characterized by persistent tonic muscle contraction with superimposed painful paroxysmal spasms.
 
 ### Microbiology
 * Gram-positive, obligate anaerobic, motile bacillus.
@@ -512,7 +512,7 @@ Sustained Tonic Contractions & Agonist-Antagonist Co-Contraction Spasms
             },
             {
                 "title": "2. HIV & AIDS: Virology, Target Cells & Immunopathogenesis",
-                "content": """**Definition**: Acquired Immunodeficiency Syndrome (AIDS) is the terminal, life-threatening clinical stage of infection with the Human Immunodeficiency Virus (HIV), characterized by profound, progressive depletion of CD4+ T-helper lymphocytes, crippling cell-mediated immunity and resulting in opportunistic infections and secondary malignancies.
+                "content": """> **Acquired Immunodeficiency Syndrome (AIDS):** The terminal, life-threatening clinical stage of infection with the Human Immunodeficiency Virus (HIV), characterized by profound, progressive depletion of CD4+ T-helper lymphocytes, crippling cell-mediated immunity and resulting in opportunistic infections and secondary malignancies.
 
 ### Virology & Target Binding
 * Enveloped, positive-sense single-stranded RNA retrovirus belonging to the *Lentivirus* genus.
@@ -658,7 +658,7 @@ Virion assembly & budding ──► Cytopathic lysis & CD4+ T-Lymphocyte Apoptos
         "sections": [
             {
                 "title": "1. Definition, Classification & ADA Diagnostic Criteria",
-                "content": """**Definition**: Diabetes Mellitus (DM) is a group of metabolic diseases characterized by chronic hyperglycemia resulting from defects in insulin secretion, insulin action, or both, leading to long-term microvascular and macrovascular complications.
+                "content": """> **Diabetes Mellitus (DM):** A group of metabolic diseases characterized by chronic hyperglycemia resulting from defects in insulin secretion, insulin action, or both, leading to long-term microvascular and macrovascular complications.
 
 ### Classification (American Diabetes Association - ADA)
 1. **Type 1 Diabetes Mellitus (T1DM: 5–10%)**:
@@ -708,7 +708,7 @@ MICROVASCULAR COMPLICATIONS                                     MACROVASCULAR CO
             },
             {
                 "title": "3. Diabetic Ketoacidosis (DKA): Pathogenesis & Management",
-                "content": """**Definition**: DKA is an acute, life-threatening emergency occurring predominantly in Type 1 DM, characterized by the triad of: **Hyperglycemia + Metabolic Acidosis + Ketonemia**.
+                "content": """> **Diabetic Ketoacidosis (DKA):** An acute, life-threatening emergency occurring predominantly in Type 1 DM, characterized by the triad of: **Hyperglycemia + Metabolic Acidosis + Ketonemia**.
 
 ### Pathophysiological Cascade
 ```
